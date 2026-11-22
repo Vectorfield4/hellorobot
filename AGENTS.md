@@ -244,8 +244,9 @@ and `гуманоиды` are the same tag.
 
 ### 7. Publish
 
-WordPress MCP (`ewpa/create-post` with `status`) when the session has it, otherwise
-`wp-publish --config <site>.json --file docs/wp-<slug>.json` after a `--dry-run`.
+Publish articles through `wp-publish --config <site>.json --file docs/wp-<slug>.json`.
+Run `--dry-run` first. The site config reads `HELLOROBOT_APP_PASSWORD` from the
+environment; do not put the application password in the config or command line.
 Then `wp-record` writes `wp_id` / `wp_url` / `status` back into the article file, and
 `wp-sync-tags` assigns the frontmatter tags.
 

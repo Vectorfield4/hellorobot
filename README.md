@@ -95,10 +95,11 @@ phone. See [docs/products.md](docs/products.md).
 for `hellorobot.ru`. Install by copying it into `wp-content/mu-plugins/`; see
 [wp/README.md](wp/README.md) for prerequisites and curl checks.
 
-## WordPress MCP (optional)
+## WordPress REST API credentials
 
-To use the OpenCode WordPress MCP server, set the environment variable `HELLOROBOT_APP_PASSWORD`
-to an application password for the WP admin user (username `admin` by default):
+Article publishing uses the local `wp-publish` skill and the WordPress REST API.
+Set `HELLOROBOT_APP_PASSWORD` to an application password for the WP admin user
+(username `admin` by default):
 
 ```bash
 # Windows (user-level)
