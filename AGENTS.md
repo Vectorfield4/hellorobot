@@ -249,6 +249,7 @@ Run `--dry-run` first. The site config reads `HELLOROBOT_APP_PASSWORD` from the
 environment; do not put the application password in the config or command line.
 Then `wp-record` writes `wp_id` / `wp_url` / `status` back into the article file, and
 `wp-sync-tags` assigns the frontmatter tags.
+For edits to an already published post, use `wp-update` and target it by `wp_id` or slug.
 
 Finally record the source in the daily log — this is what survives a forgotten
 frontmatter edit:
