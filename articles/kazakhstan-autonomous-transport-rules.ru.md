@@ -39,4 +39,4 @@ status: draft
 
 Следующий шаг — не новые правила, а цифры с полигонов. От них зависит, останется ли беспилотник экспериментом в трёх городах или выйдет на междугородные маршруты, где экономия на водителе становится заметной.
 
-Источники: https://kz.kursiv.media/2026-11-27/rmnm-v-kazakhstane-zarabotali-pravila-dlya-bespilotnykh-avtomobiley ; https://kapital.kz/tehnology/155695/v-kazahstane-utverdili-pravila-dlya-raboty-bespilotnyh-avto.html ; https://www.zakon.kz/pravo/6538938-perevozka-passazhirov-bespilotnymi-avto-uverzhdeny-pravila.html
+Источники: https://kz.kursiv.media/2026-11-27/rmnm-v-kazakhstane-zarabotali-pravila-dlya-bespilotnykh-avtomobiley ; https://kapital.kz/tehnology/155695/v-kazahstane-utverdili-pravila-dlya-raboty-bespilotnyh-avto.html ; https://www.zakon.kz/pravo/6538938-perevozka-passazhirov-bespilotnymi-avto-uverzhdeny-pravila.html ; https://robottoday.com/industry-briefing/indrive-pony-ai-and-nvidia-to-assess-level-4-robotaxi-services-in-kazakhstan/18495
