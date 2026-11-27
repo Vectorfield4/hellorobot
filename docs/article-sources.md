@@ -37,6 +37,45 @@ global mount, and `--sources` always names the file explicitly.
 | 雷锋网 Leiphone (zh) | RSS | https://www.leiphone.com/feed | ✅ |
 | 量子位 Qbitai (zh) | RSS | https://www.qbitai.com/feed | ✅ |
 | 中国AGV网 (zh) | HTML | https://www.chinaagv.com/ | ✅ (без дат) |
+| Lenta.ru Наука и техника (ru) | RSS | https://lenta.ru/rss/news/science | ✅ |
+| iXBT.com (ru) | RSS | https://www.ixbt.com/export/news.rss | ✅ |
+| 3DNews (ru) | RSS | https://3dnews.ru/news/rss/ | ✅ |
+| N+1 (ru) | RSS | https://nplus1.ru/rss | ✅ |
+| Onliner Технологии (be) | RSS | https://tech.onliner.by/feed | ✅ |
+| Dev.by (be) | RSS | https://dev.by/rss | ✅ |
+| Kursiv Media Казахстан (kz) | RSS | https://www.kursiv.kz/rss/ | ✅ |
+| The Astana Times (kz) | RSS | https://astanatimes.com/feed/ | ✅ (en) |
+| Gazeta.uz (uz) | RSS | https://gazeta.uz/ru/rss/ | ✅ |
+| Spot.uz (uz) | RSS | https://spot.uz/ru/rss/ | ✅ |
+| Kursiv Media Узбекистан (uz) | RSS | https://uz.kursiv.media/feed/ | ✅ |
+| 24.kg (kg) | RSS | https://24.kg/rss/ | ✅ |
+| Trend.az (az) | RSS | https://www.trend.az/rss/ | ✅ |
+
+### СНГ: что проверено и что отвалилось
+
+Проверено 2026-11-27 теми же настройками (`User-Agent: opencode-skills/1.0`,
+таймаут 15 с). Тринадцать изданий СНГ из шести стран отдают рабочий RSS без ключей:
+
+| Страна | Издание | Фиды | Робототехника в ленте |
+|---|---|---|---|
+| RU | Lenta.ru | `rss/news/science` — 200 записей | есть, но половина — военные дроны |
+| RU | iXBT.com | `export/news.rss` — 50 | есть, 1–2 на выпуск |
+| RU | 3DNews | `news/rss/` — 60 | есть, самая плотная RU-лента |
+| RU | N+1 | `rss` — 10 | редко, зато наука и железо |
+| BY | Onliner | `tech.onliner.by/feed` — 18 | редко |
+| BY | Dev.by | `rss` — 30 | редко, IT-повестка |
+| KZ | Kursiv Media | `rss/` — 100 | 1–2 на выпуск, бизнес и регуляторика |
+| KZ | The Astana Times | `feed/` — 10 | редко, англоязычная витрина |
+| UZ | Gazeta.uz, Spot.uz, Kursiv UZ | 20+20+100 | редко, но Узбекистан виден |
+| KG | 24.kg | `rss/` — 50 | редко |
+| AZ | Trend.az | `rss/` — 25 | редко |
+
+Отвалились: Kommersant (406), TASS section (отдаёт общий поток), RoboGeek и
+RoboHunter (404/пустой канал), Hi-Tech Mail (404), Overclockers (404), BelTA
+(200, но 0 робототехники за прогон), Armrobotics.am (живой, но последняя запись
+января 2026), армянские и азербайджанские ленты Itel.am / ArmInfo / Mediamax /
+Azertag / Oxu.az (403/500 — WAF). Sputnik KZ/BY/KG/TJ отдают по 100 записей, но
+это общий поток с военной повесткой, поэтому в список не добавлены.
 | Robotics 24/7 | HTML | https://www.robotics247.com/ | ❌ (нет RSS) |
 | KUKA | JSON API (`json-list`) | https://www.kuka.com/en-us/api/news/GetPublications | ✅ |
 | ABB (press releases) | JSON API (`json-list`) | https://www.abb.com/conf/abbcommon/services/newsbank.json | ✅ |

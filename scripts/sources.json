@@ -5,7 +5,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "arXiv cs.AI",
@@ -37,7 +37,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Wired (all)",
@@ -61,7 +61,7 @@
     "type": "rss",
     "lang": "en",
     "country": null,
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Hacker News",
@@ -69,7 +69,7 @@
     "type": "hn",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Google News (en)",
@@ -141,7 +141,7 @@
     "type": "rss",
     "lang": "en",
     "country": "GB",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Comau",
@@ -173,7 +173,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Symbotic",
@@ -181,7 +181,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Serve Robotics",
@@ -189,7 +189,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Ambi Robotics",
@@ -197,7 +197,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Bear Robotics",
@@ -205,7 +205,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Amazon Robotics",
@@ -213,7 +213,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Clearpath Robotics",
@@ -221,7 +221,7 @@
     "type": "rss",
     "lang": "en",
     "country": "CA",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Robotiq",
@@ -237,7 +237,7 @@
     "type": "rss",
     "lang": "en",
     "country": "DE",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Robotnik",
@@ -245,7 +245,7 @@
     "type": "rss",
     "lang": "en",
     "country": "ES",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Nomagic",
@@ -253,7 +253,7 @@
     "type": "rss",
     "lang": "en",
     "country": "PL",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Rainbow Robotics",
@@ -261,7 +261,7 @@
     "type": "rss",
     "lang": "en",
     "country": "KR",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Palladyne AI",
@@ -269,7 +269,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Teradyne",
@@ -285,7 +285,7 @@
     "type": "rss",
     "lang": "en",
     "country": "US",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "Viam",
@@ -449,7 +449,7 @@
     "baseUrl": "https://www.denso-wave.com/ja/robot/info",
     "lang": "ja",
     "country": "JP",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "中国机器人网",
@@ -477,7 +477,7 @@
     "type": "rss",
     "lang": "zh",
     "country": "CN",
-    "weight": 1.0
+    "weight": 1
   },
   {
     "name": "量子位 Qbitai",
@@ -495,6 +495,110 @@
     "baseUrl": "https://www.chinaagv.com/news",
     "lang": "zh",
     "country": "CN",
-    "weight": 1.0
+    "weight": 1
+  },
+  {
+    "name": "Lenta.ru Наука и техника",
+    "url": "https://lenta.ru/rss/news/science",
+    "type": "rss",
+    "lang": "ru",
+    "country": "RU",
+    "weight": 1
+  },
+  {
+    "name": "iXBT.com",
+    "url": "https://www.ixbt.com/export/news.rss",
+    "type": "rss",
+    "lang": "ru",
+    "country": "RU",
+    "weight": 1
+  },
+  {
+    "name": "3DNews",
+    "url": "https://3dnews.ru/news/rss/",
+    "type": "rss",
+    "lang": "ru",
+    "country": "RU",
+    "weight": 0.9
+  },
+  {
+    "name": "N+1",
+    "url": "https://nplus1.ru/rss",
+    "type": "rss",
+    "lang": "ru",
+    "country": "RU",
+    "weight": 1
+  },
+  {
+    "name": "Onliner Технологии",
+    "url": "https://tech.onliner.by/feed",
+    "type": "rss",
+    "lang": "ru",
+    "country": "BY",
+    "weight": 0.9
+  },
+  {
+    "name": "Dev.by",
+    "url": "https://dev.by/rss",
+    "type": "rss",
+    "lang": "ru",
+    "country": "BY",
+    "weight": 0.8
+  },
+  {
+    "name": "Kursiv Media Казахстан",
+    "url": "https://www.kursiv.kz/rss/",
+    "type": "rss",
+    "lang": "ru",
+    "country": "KZ",
+    "weight": 1
+  },
+  {
+    "name": "The Astana Times",
+    "url": "https://astanatimes.com/feed/",
+    "type": "rss",
+    "lang": "en",
+    "country": "KZ",
+    "weight": 0.9
+  },
+  {
+    "name": "Gazeta.uz",
+    "url": "https://gazeta.uz/ru/rss/",
+    "type": "rss",
+    "lang": "ru",
+    "country": "UZ",
+    "weight": 0.8
+  },
+  {
+    "name": "Spot.uz",
+    "url": "https://spot.uz/ru/rss/",
+    "type": "rss",
+    "lang": "ru",
+    "country": "UZ",
+    "weight": 0.8
+  },
+  {
+    "name": "Kursiv Media Узбекистан",
+    "url": "https://uz.kursiv.media/feed/",
+    "type": "rss",
+    "lang": "ru",
+    "country": "UZ",
+    "weight": 0.8
+  },
+  {
+    "name": "24.kg",
+    "url": "https://24.kg/rss/",
+    "type": "rss",
+    "lang": "ru",
+    "country": "KG",
+    "weight": 0.7
+  },
+  {
+    "name": "Trend.az",
+    "url": "https://www.trend.az/rss/",
+    "type": "rss",
+    "lang": "ru",
+    "country": "AZ",
+    "weight": 0.7
   }
 ]

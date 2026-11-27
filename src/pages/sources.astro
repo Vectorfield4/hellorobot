@@ -1,0 +1,127 @@
+---
+import BaseLayout from "../app/layouts/BaseLayout.astro";
+import {
+  groupSourcesByCountry,
+  type SourceGroup,
+  sourcesSummary,
+  sourceTypeLabel,
+} from "../shared/data/sources";
+
+const groups = groupSourcesByCountry();
+const summary = sourcesSummary();
+const cisGroups: SourceGroup[] = groups.filter((group) => group.cis);
+const worldGroups: SourceGroup[] = groups.filter((group) => !group.cis);
+---
+
+<BaseLayout
+  title="Источники новостей — hellorobot"
+  description="Откуда hellorobot берёт новости робототехники: ленты компаний и изданий из СНГ, Европы, США и Азии."
+>
+  <main style="padding: 2rem; max-width: 60rem; margin: 0 auto;">
+    <p style="margin: 0 0 1.5rem;">
+      <a href="/" style="color: var(--color-accent);">&larr; Новости робототехники</a>
+    </p>
+
+    <h1 style="margin: 0 0 0.75rem;">Источники новостей</h1>
+    <p style="margin: 0 0 1.25rem; line-height: 1.6;">
+      hellorobot читает {summary.total} лент из {summary.countries} стран на {summary.languages} языках.
+      Это пресс-центры производителей, отраслевые издания и национальные технологические
+      редакции — не один агрегатор. Список ниже собран из того же файла, который читает
+      сборщик новостей, поэтому страница не расходится с реальностью.
+    </p>
+
+    <ul
+      style="display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; list-style: none; padding: 0; margin: 0 0 2rem;"
+    >
+      <li><strong>{summary.total}</strong> источников</li>
+      <li><strong>{summary.countries}</strong> стран</li>
+      <li><strong>{summary.cisSources}</strong> из СНГ</li>
+      <li><strong>{summary.cisCountries}</strong> стран СНГ</li>
+    </ul>
+
+    <section aria-labelledby="cis-heading" style="margin-bottom: 2.5rem;">
+      <h2 id="cis-heading" style="margin: 0 0 0.5rem;">СНГ</h2>
+      <p style="margin: 0 0 1.25rem; color: #555; line-height: 1.6;">
+        Российские, белорусские, казахстанские, узбекистанские, киргизские и азербайджанские
+        ленты. Здесь новости часто выходят раньше, чем их перескажут мировые издания, и
+        приходят на русском — без перевода и потери деталей.
+      </p>
+      <div style="display: grid; gap: 1.5rem;">
+        {
+          cisGroups.map((group) => (
+            <section>
+              <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">
+                {group.label} <span style="color: #777; font-weight: 400;">· {group.sources.length}</span>
+              </h3>
+              <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 0.35rem;">
+                {group.sources.map((source) => (
+                  <li
+                    style="display: flex; gap: 0.75rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid #eee;"
+                  >
+                    <a
+                      href={source.url}
+                      rel="noopener noreferrer nofollow"
+                      target="_blank"
+                      style="color: var(--color-accent); flex: 1;"
+                    >
+                      {source.name}
+                    </a>
+                    <span style="font-size: 0.75rem; color: #666; white-space: nowrap;">
+                      {sourceTypeLabel(source.type)} · {(source.lang || "—").toUpperCase()}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))
+        }
+      </div>
+    </section>
+
+    <section aria-labelledby="world-heading">
+      <h2 id="world-heading" style="margin: 0 0 0.5rem;">Остальной мир</h2>
+      <p style="margin: 0 0 1.25rem; color: #555; line-height: 1.6;">
+        США, Европа и Азия: вендорские пресс-центры, научные журналы и отраслевые
+        редакции. Японские и китайские ленты идут отдельным потоком — их перевод
+        дороже, поэтому они не теряются в общем списке.
+      </p>
+      <div style="display: grid; gap: 1.5rem;">
+        {
+          worldGroups.map((group) => (
+            <section>
+              <h3 style="margin: 0 0 0.5rem; font-size: 1rem;">
+                {group.label} <span style="color: #777; font-weight: 400;">· {group.sources.length}</span>
+              </h3>
+              <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 0.35rem;">
+                {group.sources.map((source) => (
+                  <li
+                    style="display: flex; gap: 0.75rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid #eee;"
+                  >
+                    <a
+                      href={source.url}
+                      rel="noopener noreferrer nofollow"
+                      target="_blank"
+                      style="color: var(--color-accent); flex: 1;"
+                    >
+                      {source.name}
+                    </a>
+                    <span style="font-size: 0.75rem; color: #666; white-space: nowrap;">
+                      {sourceTypeLabel(source.type)} · {(source.lang || "—").toUpperCase()}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))
+        }
+      </div>
+    </section>
+
+    <p style="margin: 2rem 0 0; color: #555; line-height: 1.6;">
+      Сбор идёт по открытым RSS/Atom-лентам и HTML-страницам без API-ключей. Если лента
+      замолкает, источник не удаляется молча: он либо чинится, либо честно выпадает из
+      следующего прогона. Армянские и молдавские ленты пока не подключены — их сайты
+      закрыты WAF или отдают 404.
+    </p>
+  </main>
+</BaseLayout>

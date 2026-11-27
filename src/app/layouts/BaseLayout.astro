@@ -45,6 +45,11 @@ const locale = Astro.currentLocale ?? "ru";
     <div class="scroll-hint" aria-hidden="true"></div>
     <noscript><div><img src="https://mc.yandex.ru/watch/113824202" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <slot />
+    <footer class="site-footer">
+      <a href="/sources">Источники новостей</a>
+      <span aria-hidden="true">·</span>
+      <a href="/privacy">Обработка данных</a>
+    </footer>
     <script is:inline>
       (function () {
         function isPaginated() {
@@ -290,6 +295,19 @@ const locale = Astro.currentLocale ?? "ru";
 <style is:global>
   :root { --color-bg: #ffffff; --color-fg: #111111; --color-accent: #0066cc; }
   [data-theme="dark"] { --color-bg: #111111; --color-fg: #ffffff; --color-accent: #66aaff; }
+  .site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem;
+    max-width: 60rem;
+    margin: 0.75rem auto 0;
+    padding: 0 2rem;
+    font-size: 0.8rem;
+    color: #5a6b7d;
+  }
+  .site-footer a { color: #5a6b7d; }
+  .site-footer a:hover { color: var(--color-accent); }
   html {
     overscroll-behavior-x: none;
     overscroll-behavior-y: none;

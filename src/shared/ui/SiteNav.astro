@@ -1,7 +1,7 @@
 ---
 interface Props {
   /** Раздел, на котором стоит человек: он остаётся ссылкой, но без подчёркивания. */
-  current: "news" | "catalog";
+  current: "news" | "catalog" | "sources";
 }
 
 const { current } = Astro.props;
@@ -10,6 +10,7 @@ const { current } = Astro.props;
 <nav aria-label="Разделы сайта" class="site-nav">
   <a href="/" aria-current={current === "news" ? "page" : undefined}>Новости робототехники</a>
   <a href="/robots" aria-current={current === "catalog" ? "page" : undefined}>Каталог роботов</a>
+  <a href="/sources" aria-current={current === "sources" ? "page" : undefined}>Источники</a>
 </nav>
 
 <style>
