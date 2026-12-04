@@ -42,13 +42,16 @@ global mount, and `--sources` always names the file explicitly.
 | 3DNews (ru) | RSS | https://3dnews.ru/news/rss/ | ✅ |
 | N+1 (ru) | RSS | https://nplus1.ru/rss | ✅ |
 | Фонд «Сколково» — новости (ru) | HTML | https://sk.ru/news/ | ❌ (`html-list` fetch failed on 2026-12-04; use manually, do not add to `sources.json` until fetch works) |
+| ПАО «Магнит» — годовой отчёт 2025, роботизация РЦ «Коломна» | PDF / manual primary source | https://ar2025.magnit.com/downloads/ru/MAGNIT_AR_2025.pdf#page=65 | ❌ (project detail confirmed in annual report; not a current feed) |
 | Onliner Технологии (be) | RSS | https://tech.onliner.by/feed | ✅ |
 | Dev.by (be) | RSS | https://dev.by/rss | ✅ |
 | Kursiv Media Казахстан (kz) | RSS | https://www.kursiv.kz/rss/ | ✅ |
 | The Astana Times (kz) | RSS | https://astanatimes.com/feed/ | ✅ (en) |
+| Комитет науки Минобрнауки Казахстана — Allur R&D center | HTML / manual primary source | https://www.gov.kz/org/science/press/news/details/1258303?lang=ru | ❌ (dated July 15, 2026; research center and prototype demonstration, not a feed) |
 | Gazeta.uz (uz) | RSS | https://gazeta.uz/ru/rss/ | ✅ |
 | Spot.uz (uz) | RSS | https://spot.uz/ru/rss/ | ✅ |
 | Kursiv Media Узбекистан (uz) | RSS | https://uz.kursiv.media/feed/ | ✅ |
+| Министерство экономики и финансов Узбекистана — Eco Drip Lux | HTML / manual primary source | https://gov.uz/oz/imv/news/view/255362 | ❌ (dated Dec 2, 2026; official report on installed KUKA welders; source archive/parser probe returned no candidates) |
 | 24.kg (kg) | RSS | https://24.kg/rss/ | ✅ |
 | Trend.az (az) | RSS | https://www.trend.az/rss/ | ✅ |
 | Moldpres (md) | RSS | https://moldpres.md/config/rss.php?lang=rus | ✅ (11 items on 2026-12-03; no robotics stories in sample) |
