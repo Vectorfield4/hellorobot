@@ -1,9 +1,7 @@
-import { createHash } from "node:crypto";
+import { createHash, randomBytes } from "node:crypto";
 import { createReadStream } from "node:fs";
-import { mkdir, open, readFile, rename, rm, stat, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, rm, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
-
-const MAX_OBJECT_BYTES = 64 * 1024 * 1024;
 
 function safeRelativePath(value) {
   const normalized = value.replaceAll("\\", "/");
@@ -46,66 +44,20 @@ function readManifest(filePath) {
     });
 }
 
-function callRpc(client, method, request, metadata) {
-  return new Promise((resolve, reject) => {
-    client[method](request, metadata, (error, value) => (error ? reject(error) : resolve(value)));
-  });
-}
-
-async function downloadObject(raw, metadata, version, destination, validateFile, keepCase) {
-  const temporary = `${destination}.partial-${process.pid}`;
-  const handle = await open(temporary, "w");
-  const hash = createHash("sha256");
-  let sizeBytes = 0;
-  let sequence = 0;
+async function downloadObject(client, version, destination, validateFile) {
+  const temporary = `${destination}.verified-${process.pid}-${randomBytes(8).toString("hex")}`;
   try {
-    const stream = raw[keepCase ? "GetObject" : "getObject"](
-      { [keepCase ? "version_id" : "versionId"]: version.versionId },
-      metadata,
-    );
-    for await (const chunk of stream) {
-      if (Number(chunk.sequence) !== sequence++)
-        throw new Error(`Out-of-order chunks for ${version.datasetId}`);
-      const bytes = Buffer.from(chunk.data);
-      sizeBytes += bytes.length;
-      if (sizeBytes > Number(version.sizeBytes) || sizeBytes > MAX_OBJECT_BYTES) {
-        stream.cancel();
-        throw new Error(`Oversized Data Service object: ${version.datasetId}`);
-      }
-      hash.update(bytes);
-      await handle.write(bytes);
-    }
-    await handle.sync();
-  } catch (error) {
-    await handle.close();
-    await rm(temporary, { force: true });
-    throw error;
-  }
-  await handle.close();
-  const sha256 = hash.digest("hex");
-  if (sizeBytes !== Number(version.sizeBytes) || sha256 !== version.sha256) {
-    await rm(temporary, { force: true });
-    throw new Error(`Size or SHA-256 mismatch for ${version.datasetId}`);
-  }
-  try {
+    await client.exportVersion(version.versionId, temporary);
     if (validateFile) await validateFile(temporary);
+    await rename(temporary, destination);
+    return { sizeBytes: Number(version.sizeBytes), sha256: version.sha256 };
   } catch (error) {
     await rm(temporary, { force: true });
     throw error;
   }
-  await rename(temporary, destination);
-  return { sizeBytes, sha256 };
 }
 
-export async function syncDataServiceObjects({
-  cacheRoot,
-  catalog,
-  raw,
-  metadata,
-  items,
-  validate,
-  keepCase = false,
-}) {
+export async function syncDataServiceObjects({ cacheRoot, client, items, validate }) {
   const manifestPath = path.join(cacheRoot, "manifest.json");
   const previous = await readManifest(manifestPath);
   const objects = {};
@@ -119,22 +71,8 @@ export async function syncDataServiceObjects({
     const rawVersion = item.version
       ? item.version
       : item.versionId
-        ? await callRpc(
-            catalog,
-            keepCase ? "GetDatasetVersion" : "getDatasetVersion",
-            {
-              [keepCase ? "version_id" : "versionId"]: item.versionId,
-            },
-            metadata,
-          )
-        : await callRpc(
-            catalog,
-            keepCase ? "GetCurrentDatasetVersion" : "getCurrentDatasetVersion",
-            {
-              [keepCase ? "dataset_id" : "datasetId"]: item.datasetId,
-            },
-            metadata,
-          );
+        ? await client.getDatasetVersion(item.versionId)
+        : await client.getCurrentDatasetVersion(item.datasetId);
     const version = {
       versionId: rawVersion.versionId ?? rawVersion.version_id,
       datasetId: item.datasetId,
@@ -155,12 +93,10 @@ export async function syncDataServiceObjects({
     if (!matches) {
       await mkdir(path.dirname(destination), { recursive: true });
       await downloadObject(
-        raw,
-        metadata,
+        client,
         version,
         destination,
         validate && ((filePath) => validate(item, filePath)),
-        keepCase,
       );
       summary.downloaded += 1;
       summary.downloadedBytes += Number(version.sizeBytes);

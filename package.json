@@ -1,6 +1,6 @@
 {
   "name": "hellorobot",
-  "version": "1.15.40",
+  "version": "1.15.41",
   "private": true,
   "type": "module",
   "engines": {
@@ -11,7 +11,7 @@
     "build": "tsc -b && node scripts/build-with-data-service.mjs",
     "sync:data-service-proto": "node scripts/sync-data-service-proto.mjs",
     "preview": "astro preview",
-    "test": "vitest run",
+    "test": "vitest run && node --test scripts/lib/data-service-object-sync.test.mjs",
     "test:watch": "vitest",
     "lint": "biome check .",
     "format": "biome format --write .",
@@ -29,8 +29,7 @@
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.4",
     "@biomejs/biome": "^2",
-    "@grpc/grpc-js": "^1.14.7",
-    "@grpc/proto-loader": "^0.8.1",
+    "@vectorfield4/data-service-client": "file:vendor/vectorfield4-data-service-client-0.1.0.tgz",
     "@stylexjs/unplugin": "^0.19.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",

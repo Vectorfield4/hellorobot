@@ -1,3 +1,4 @@
+// @ts-check
 import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import react from "@astrojs/react";
@@ -7,11 +8,15 @@ import { defineConfig } from "astro/config";
 
 // @astrojs/sitemap writes sitemap-index.xml + sitemap-N.xml, but nothing
 // points search engines at them: robots.txt is emitted here, after the build.
+/** @returns {import('astro').AstroIntegration} */
 const robotsIntegration = () => ({
   name: "robots-txt",
   hooks: {
-    "astro:build:done": async ({ dir, site }: { dir: URL; site?: URL }) => {
-      const baseUrl = site?.href ?? "https://hellorobot.ru/";
+    "astro:build:done": async ({ dir }) => {
+      const configuredSite = new URL(process.env.PUBLIC_SITE_URL ?? "https://hellorobot.ru");
+      const baseUrl = configuredSite.href.endsWith("/")
+        ? configuredSite.href
+        : `${configuredSite.href}/`;
       const robotsContent = `User-agent: *\nAllow: /\n\nSitemap: ${new URL("sitemap-index.xml", baseUrl).href}\n`;
       await writeFile(new URL("robots.txt", dir), robotsContent, "utf-8");
     },

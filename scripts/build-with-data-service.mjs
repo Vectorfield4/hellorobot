@@ -2,29 +2,17 @@ import { spawn } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import dataServiceClient from "@vectorfield4/data-service-client";
 import { syncDataServiceObjects } from "./lib/data-service-object-sync.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const snapshotDirectory = path.join(root, ".data-service");
+const snapshotDirectory = process.env.DATA_SERVICE_SNAPSHOT_DIR || path.join(root, ".data-service");
+const { DataClient } = dataServiceClient;
 
 if (process.env.DATA_SERVICE_ADDR) {
-  const grpc = await import("@grpc/grpc-js");
-  const protoLoader = await import("@grpc/proto-loader");
-  const protoPath = path.join(root, "proto", "data", "v1", "data.proto");
-  const definition = protoLoader.loadSync(protoPath, {
-    keepCase: true,
-    longs: String,
-    enums: String,
-    defaults: true,
-    oneofs: true,
+  const client = new DataClient(process.env.DATA_SERVICE_ADDR, {
+    token: process.env.DATA_SERVICE_TOKEN,
   });
-  const proto = grpc.loadPackageDefinition(definition).data.v1;
-  const credentials = grpc.credentials.createInsecure();
-  const metadata = new grpc.Metadata();
-  if (process.env.DATA_SERVICE_TOKEN)
-    metadata.set("authorization", `Bearer ${process.env.DATA_SERVICE_TOKEN}`);
-  const catalog = new proto.CatalogService(process.env.DATA_SERVICE_ADDR, credentials);
-  const raw = new proto.RawObjectService(process.env.DATA_SERVICE_ADDR, credentials);
   const items = [
     {
       datasetId: "hellorobot/source-catalog/global-news-v1",
@@ -44,13 +32,11 @@ if (process.env.DATA_SERVICE_ADDR) {
   ];
 
   try {
+    await client.ready;
     await syncDataServiceObjects({
       cacheRoot: snapshotDirectory,
-      catalog,
-      raw,
-      metadata,
+      client,
       items,
-      keepCase: true,
       validate: async (item, filePath) => {
         const parsed = JSON.parse(await readFile(filePath, "utf8"));
         if (
@@ -63,8 +49,7 @@ if (process.env.DATA_SERVICE_ADDR) {
       },
     });
   } finally {
-    catalog.close();
-    raw.close();
+    client.close();
   }
   process.env.DATA_SERVICE_SNAPSHOT_DIR = snapshotDirectory;
 }

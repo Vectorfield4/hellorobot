@@ -10,6 +10,8 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true,
     "resolveJsonModule": true,
+    "allowJs": true,
+    "checkJs": true,
     "isolatedModules": true,
     "noEmit": true,
     "skipLibCheck": true,
@@ -17,5 +19,5 @@
     "paths": { "@/*": ["src/*"] },
     "types": ["vite/client"]
   },
-  "include": ["src", "test", "astro.config.ts", "vitest.config.ts"]
+  "include": ["src", "test", "astro.config.mjs", "vitest.config.ts"]
 }
