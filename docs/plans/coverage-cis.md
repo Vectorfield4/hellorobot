@@ -165,7 +165,11 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [ ] Теги совпадают с `src/shared/config/productTags.ts`.
 - [ ] `source_url` ведёт на первоисточник, а не на агрегатор.
 
-## 7. Definition of done для недели
+## 7. Regional rerun (2026-12-05)
+
+The 13 configured feeds across RU, BY, KZ, UZ, KG and AZ returned 702 candidates; the cap retained 60 with no retries. Story triage returned 60 clusters, all within the Nov 29–Dec 5 window, with no archive matches. Manual review of all 60 cluster titles found no fresh local robotics deployment or measured pilot that passed the article gate. Keep the existing Horizont, Moldova and other country watchlist decisions unchanged; no draft was added from this run. Raw and triage files are local ignored artifacts (`candidates-cis-2026-12-05*`, `cis-triage-2026-12-05.json`).
+
+## 8. Definition of done для недели
 
 - [ ] у каждой из шести стран с лентами (RU, BY, KZ, UZ, KG, AZ) есть хотя бы одна статья за месяц;
 - [x] Армения остаётся watchlist; Молдова имеет рабочую низкоприоритетную RSS-ленту и также остаётся watchlist;
