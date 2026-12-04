@@ -1,6 +1,6 @@
 # Отчёт Yoast SEO
 
-Статус: вероятная страница найдена; WordPress обновлён, но публичный Astro маршрут пока отдаёт прежнюю сборку. Нужны деплой и повторная проверка.
+Status: Agile ONE SN SEO changes released as v1.15.0 on 2026-12-04. Successful release status is accepted; no production recheck.
 Источник: результат анализа Yoast, переданный 2026-11-23.
 
 ## Что показал анализ
@@ -23,10 +23,7 @@ ONE SN. Фраза `Agile ONE SN` выбрана редакционно, но Wo
 
 ### 2. Метаданные — выполнено для предполагаемой страницы
 
-WordPress подтвердил SEO-заголовок и мета-описание. Публичный Astro маршрут
-открывается, но пока не содержит обновлённый текст и не выводит meta description.
-После свежей сборки и деплоя нужно проверить теги ещё раз. Фокусная фраза пока
-не установлена.
+WordPress confirmed the edited article, excerpt, SEO title, and meta description before release. The v1.15.0 release completed on 2026-12-04. Per the release acceptance rule, no separate production-page check is required. The Yoast focus keyphrase remains unset because the supported write path was not available; it is not a release gate.
 
 ### 3. Структура и читаемость — редактура выполнена, оценки не повторены
 
@@ -47,7 +44,7 @@ WordPress подтвердил SEO-заголовок и мета-описани
 
 - Запись WordPress ID 371 подтверждена по ID и slug `agile-one-sn-humanoid-agile-robots`; статус публикации сохранён.
 - Текст переписан короче, разбит на четыре смысловых раздела, содержит ссылку на материал об Audi и официальный анонс Agile Robots. Источник заменён на первичный: https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/.
-- WordPress подтвердил SEO-заголовок `Agile ONE SN: гуманоид Agile Robots для исследований` и мета-описание `Agile ONE SN — исследовательский гуманоид Agile Robots и NVIDIA с тактильными руками, 71 степенью свободы и стартом продаж в начале 2027 года.` Публичная Astro страница пока отдает старую сборку: новый текст и meta description в ней отсутствуют.
+- Before the 2026-12-04 release, the public route showed the previous build. No post-release production check is required; release status is the acceptance evidence.
 - Обновление фокусной фразы `Agile ONE SN` было отклонено API сайта как недопустимое свойство. Заголовок, описание и статья сохранены; фраза не установлена.
 - Изображение не добавляли: подходящего проверенного изображения в репозитории нет.
 
@@ -58,7 +55,7 @@ WordPress подтвердил SEO-заголовок и мета-описани
 - Текст отредактирован по читаемости, без механического добавления ключевых слов.
 - Повторный анализ Yoast проверен вместе с самой страницей: автоматические
   оценки не заменяют проверку полезности текста и корректности ссылок.
-- Локальная пересборка завершена. После включения текущего diff в default branch запустить или дождаться `.github/workflows/ssg.yaml`, затем проверить текст, мета-теги и ссылки; получить focus keyphrase через поддерживаемый механизм и повторить Yoast-анализ читаемости.
+The HELL-5 release is complete: v1.15.0 was pushed on 2026-12-04. Accept the successful release status as confirmation; do not check production separately. Yoast focus keyphrase and repeat analysis scores remain unverified and are not release gates.
 
 ### Поддерживаемый путь для focus keyphrase
 

@@ -1,5 +1,7 @@
 # Покрытие СНГ: чеклист и план
 
+Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
+
 Срез: **2026-11-28**. Режим: только файлы — без `git commit` и без публикации в WordPress.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 

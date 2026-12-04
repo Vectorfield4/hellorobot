@@ -1,5 +1,7 @@
 # Покрытие Азии: чеклист и план по робототехнике
 
+Regional editorial rule: verify dates on publisher pages, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local articles/ archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
+
 Срез: **2026-11-28**. Режим: только файлы — без `git commit` и без публикации в WordPress.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
@@ -83,7 +85,7 @@
 - [x] Google News MY discovery run completed; The Star's direct RSS is unavailable, so the article uses Telekom Malaysia's primary release.
 - [x] Черновик `articles/telekom-malaysia-agibot-swancor-robotics.ru.md` готов; локальный story-dedupe gate пройден.
 - [x] Offline product audit found no suitable published item; do not attach the unrelated draft Spot listing or add a purchase block.
-- [ ] Chin Hin robot-elevator deployment reported 2026-12-04; local archive and public WordPress searches found no published match, but `status=any` is forbidden (401), so unpublished drafts/private posts remain unchecked. Local draft `articles/chin-hin-keenon-robot-elevator-malaysia.ru.md` is saved; complete authenticated event dedupe before publication. No matching product exists, so do not add a purchase block.
+- [ ] Chin Hin robot-elevator deployment reported 2026-12-04; local archive has no matching event and a local draft is saved. Complete editorial fact/source review before publication. No matching product exists, so do not add a purchase block.
 - [ ] проверить MEIHA (Malaysia Embodied Intelligence & Humanoid Association) как источник
 
 ### Сингапур
@@ -115,7 +117,7 @@
 - [ ] Rappler — 200, 10 записей, 0 роботов
 - [ ] Google News PH — 200, 100 записей
 - [x] свежий первичный источник найден 2026-12-04: DOST-PCHRD опубликовал 3 декабря policy brief о LISA, логистическом роботе для больниц. Результаты 98% / 95% относятся только к симулированным сценариям; документ рекомендует контролируемые пилоты и прямо не подтверждает работу в обычных условиях больницы.
-- [ ] authenticated event dedupe unpublished WordPress posts; не создавать черновик до проверки.
+- [x] Local archive dedupe found no matching story. Keep the LISA brief in observation because its performance figures are simulated and no routine deployment is established.
 
 ### Израиль
 - [ ] Calcalist Tech — 404
@@ -180,8 +182,8 @@
 | 8 | TH | автопром и BOI | Google News TH | ⬜ искать |
 | 9 | ID | фабрика или внедрение | Google News ID | ⬜ искать |
 | 10 | PH | дополнительное локальное внедрение, если появится | Google News PH | ⬜ искать; LISA brief в строке 12 |
-| 11 | IN | IIT / Mehta Family Foundation: план Robotics и Physical AI | `https://mehtafamilyfoundation.org/mehta-family-foundation-announces-initiative-to-build-indias-next-generation-of-talent-in-robotics-physical-ai-and-space-technology/` | 🟨 источники проверены; event dedupe по непубличным WP статусам перед локальным черновиком |
-| 12 | PH | DOST-PCHRD: исследование LISA и рекомендации по пилотам в больницах | `https://www.pchrd.dost.gov.ph/wp-content/uploads/2026/12/GUIDING-THE-USE-OF-SERVICE-ROBOTS-IN-PHILIPPINE-HOSPITALS-POLICY-RECOMMENDATIONS-FROM-THE-LISA-ROBOT-PROJECT.pdf` | 🟨 первичный документ и дата проверены; event dedupe по непубличным WP статусам до черновика |
+| 11 | IN | IIT / Mehta Family Foundation: план Robotics и Physical AI | `https://mehtafamilyfoundation.org/mehta-family-foundation-announces-initiative-to-build-indias-next-generation-of-talent-in-robotics-physical-ai-and-space-technology/` | local archive has no match; keep the multi-year education plan in observation, not as an operating deployment
+| 12 | PH | DOST-PCHRD: исследование LISA и рекомендации по пилотам в больницах | `https://www.pchrd.dost.gov.ph/wp-content/uploads/2026/12/GUIDING-THE-USE-OF-SERVICE-ROBOTS-IN-PHILIPPINE-HOSPITALS-POLICY-RECOMMENDATIONS-FROM-THE-LISA-ROBOT-PROJECT.pdf` | local archive has no match; keep simulated results in observation, not as routine hospital performance
 
 ## 6. Что улучшить в `asia-lane`
 
@@ -228,7 +230,7 @@ The focused discovery and extraction run is recorded in `docs/research/asia-taiw
 
 ## 11. Malaysia follow-up (2026-12-04)
 
-The Chin Hin Group Property deployment is a fresh, locally reported lead: a delivery robot at Menara Chin Hin operates with the building's elevators. Mitsubishi's release dates the advance installation to September; the broader packaged service is planned for April 2027. Local archive and public WordPress searches by exact slug, Keenon, Menara Chin Hin and One Beat Unit found no published match. A `status=any` query returned 401, leaving unpublished WordPress drafts/private posts unchecked. The local draft remains unpublished until authenticated event dedupe is complete; the catalog contains no Keenon/Butlerbot product, so it has no purchase block. Research details and source links are in `docs/research/asia-lane-2026-12-04.md`.
+The Chin Hin Group Property deployment is a fresh local lead: a delivery robot at Menara Chin Hin operates with the building elevators. Mitsubishi dates the advance installation to September; the broader packaged service is planned for April 2027. The local archive has no matching story and the local draft remains for editorial review. Duplicate checks use the local archive only; unpublished WordPress status is not a gate.
 
 ## 12. India follow-up (2026-12-04)
 
@@ -236,13 +238,13 @@ The Bhupat and Jyoti Mehta Family Foundation's announcement dated 2026-11-24 say
 
 Indian Express (2026-11-26) independently reported the plan and the missing institute allocations. India Today (2026-12-02) added that discussions over participating institutions and allocations were still ongoing. Sources: [Foundation announcement](https://mehtafamilyfoundation.org/mehta-family-foundation-announces-initiative-to-build-indias-next-generation-of-talent-in-robotics-physical-ai-and-space-technology/), [Indian Express](https://indianexpress.com/article/education/mehta-family-foundation-iits-6000-seats-robotics-physical-ai-space-technology-2027-jee-main-advanced-10976380/), [India Today](https://www.indiatoday.in/education-today/news/story/iit-look-beyond-placements-deep-tech-push-mehta-foundation-6000-robotics-ai-space-opportunities-jeemain-3051887-2026-12-02).
 
-Local archive search found no matching event. Public WordPress search for `Mehta IIT robotics` returned no published post; the REST `status=any` gate remains unauthorized, so drafts and private posts are not checked. Do not start a local article draft until authenticated event dedupe is complete. This candidate may serve both the Asia and BRICS queues as one story, without duplicate publication.
+The local archive has no matching event. This is a plan rather than an operating deployment, so keep it in observation and do not start an article draft. Duplicate checks use the local archive only.
 
 ## 13. Philippines follow-up (2026-12-04)
 
 The DOST-PCHRD publications archive lists the LISA hospital-service-robot policy brief on 2026-12-03. The four-page primary document is by University of Santo Tomas / DOST-PCHRD-affiliated authors and reports simulated work-sampling/time-study scenarios: 98% productivity in the one-patient scenario and 95% in the two-patient scenario. It explicitly says the results are preliminary and not established performance under routine hospital operations; manual interventions and technical adjustments occurred. Its policy recommendation is to establish controlled pilot sites with hospital agreements, not to announce a new live deployment. Source: [DOST-PCHRD policy brief](https://www.pchrd.dost.gov.ph/wp-content/uploads/2026/12/GUIDING-THE-USE-OF-SERVICE-ROBOTS-IN-PHILIPPINE-HOSPITALS-POLICY-RECOMMENDATIONS-FROM-THE-LISA-ROBOT-PROJECT.pdf).
 
-No matching local article was found under `articles/`; public WordPress REST search for `LISA robot Philippines` returned no published post. The `status=any` endpoint remains unauthorized, so unpublished drafts/private posts are unchecked. Keep the candidate in the research queue until authenticated event dedupe is complete. Do not write the simulation scores as real-world deployment performance.
+The local archive has no matching article. The LISA performance figures are simulated and authors recommend controlled pilots; keep the candidate in observation and do not report the scores as real-world deployment performance. Duplicate checks use the local archive only.
 
 
 ## 14. Thailand and Türkiye follow-up (2026-12-04)

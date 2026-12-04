@@ -1,5 +1,7 @@
 # Покрытие БРИКС: чеклист и план по робототехнике
 
+Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
+
 Срез: **2026-11-28**. Режим: только файлы — без `git commit` и без публикации в WordPress.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
@@ -174,7 +176,7 @@
 | 3 | AE | Dubai Police: роботизированные патрули | `https://gulfnews.com/uae/dubai/dubai-police-showcases-smart-traffic-and-robotic-patrol-technology-1.500754923` | ⬜ к статье |
 | 4 | AE | Lunate: ETF на робототехнику | `https://en.aletihad.ae/news/business/4707113/lunate-s-latest-etf-offers-exposure-to-41-companies-relevant` | ⬜ к статье |
 | 5 | AE | GITEX World RobotiX, 8–11 декабря | `https://mena.entrepreneur.com/business-news/gitex-global-to-debut-world-robotix-with-humanoids-exoskeletons-and-industrial-robots-in-dubai` | ⬜ календарь |
-| 6 | IN | IIT / Mehta Family Foundation: план 6 000 мест в робототехнике и смежных программах | `https://mehtafamilyfoundation.org/mehta-family-foundation-announces-initiative-to-build-indias-next-generation-of-talent-in-robotics-physical-ai-and-space-technology/` | 🟨 подтверждено; authenticated event dedupe перед локальным черновиком |
+| 6 | IN | IIT / Mehta Family Foundation: план 6 000 мест в робототехнике и смежных программах | `https://mehtafamilyfoundation.org/mehta-family-foundation-announces-initiative-to-build-indias-next-generation-of-talent-in-robotics-physical-ai-and-space-technology/` | 🟨 подтверждено; local archive dedupe перед локальным черновиком |
 | 7 | BR | робототехника в Бразилии | нет проверенного первоисточника | ⬜ искать |
 | 8 | ID | робототехника в Индонезии | нет проверенного первоисточника | ⬜ искать |
 | 9 | SA | робототехника в Саудовской Аравии | нет проверенного первоисточника | ⬜ искать |

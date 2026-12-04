@@ -1,5 +1,7 @@
 # WooCommerce: каталог, заказ, связка с новостями
 
+Status: user accepts WooCommerce as working. WooCommerce and order checks are out of scope; checklists below are historical notes, not active tasks.
+
 Статус: локальная и live storefront реализации доступны; базовые API-проверки проходят, но контролируемый заказ и письма ещё не проверены.
 Ветка: `feat/woocommerce`.
 

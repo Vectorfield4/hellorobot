@@ -1,6 +1,6 @@
 # Hellorobot: reader and buyer interviews
 
-Status: protocol ready; no interviews have been conducted. Supports HELL-8.
+Status: retired on 2026-12-04. Reader and buyer interviews are out of scope; no interviews were conducted and no demand or willingness to pay is validated. Keep this file as a historical artifact only.
 
 ## Purpose and sample
 
