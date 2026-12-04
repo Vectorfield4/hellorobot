@@ -168,6 +168,7 @@ are in `scripts/sources.json` as `json-list` (below).
 | Publisher | Use and limits |
 |---|---|
 | [MEIHA (Malaysia)](https://meiha.org/news) | Specialist page with dated embodied-AI and humanoid-robotics updates. Reviewed 2026-12-05: entries point to government, company and IFR sources; use it to discover leads, then verify facts and dates against those originals. No RSS/Atom feed was verified, so it is not in the automated source config. |
+| [DOST-PCHRD publications archive (Philippines)](https://www.pchrd.dost.gov.ph/publications/) | Direct health-research source. Reviewed 2026-12-05: the archive lists two Dec 3 policy publications about the LISA hospital logistics robot. Candidate RSS endpoints could not be verified as usable; keep it for manual discovery and primary-document checks, not the automated source config. The published results are simulated and do not establish routine hospital deployment. |
 
 ## Japanese and Chinese publishers
 

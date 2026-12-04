@@ -119,6 +119,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [ ] Rappler — 200, 10 записей, 0 роботов
 - [x] Google News PH — 200, 100 записей в первичном probe; 17 кандидатов в сыром прогоне 2026-12-05.
 - [x] свежий первичный источник найден 2026-12-04: DOST-PCHRD опубликовал 3 декабря policy brief о LISA, логистическом роботе для больниц. Результаты 98% / 95% относятся только к симулированным сценариям; документ рекомендует контролируемые пилоты и прямо не подтверждает работу в обычных условиях больницы.
+- [x] Источник обновлён 2026-12-05: архив публикаций DOST-PCHRD содержит два документа о LISA от 3 декабря; оставить для ручного поиска и проверки первоисточников. Рабочий RSS/Atom не подтверждён, в автоматический список не добавлять.
 - [x] Local archive dedupe found no matching story. Keep the LISA brief in observation because its performance figures are simulated and no routine deployment is established.
 
 ### Израиль
