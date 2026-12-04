@@ -169,9 +169,9 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 
 The 13 configured feeds across RU, BY, KZ, UZ, KG and AZ returned 702 candidates; the cap retained 60 with no retries. Story triage returned 60 clusters, all within the Nov 29–Dec 5 window, with no archive matches. Manual review of all 60 cluster titles found no fresh local robotics deployment or measured pilot that passed the article gate. Keep the existing Horizont, Moldova and other country watchlist decisions unchanged; no draft was added from this run. Raw and triage files are local ignored artifacts (`candidates-cis-2026-12-05*`, `cis-triage-2026-12-05.json`).
 
-## 8. Definition of done для недели
+## 8. Coverage reporting and closure
 
-- [ ] у каждой из шести стран с лентами (RU, BY, KZ, UZ, KG, AZ) есть хотя бы одна статья за месяц;
-- [x] Армения остаётся watchlist; Молдова имеет рабочую низкоприоритетную RSS-ленту и также остаётся watchlist;
-- [ ] доля статей из СНГ в архиве выше 10% (сейчас 3 из 111);
-- [ ] `npm run lint`, `npm run test`, `npm run build` проходят после каждой партии.
+- [ ] Report qualifying coverage for RU, BY, KZ, UZ, KG and AZ by a stated period. A country with no qualifying article remains a documented gap/watchlist item; there is no per-country article quota.
+- [x] Armenia remains on the watchlist; Moldova has a working low-priority RSS feed and also remains on the watchlist.
+- [ ] The 10% CIS archive share is an indicative benchmark, not an article quota. The Nov 28, 2026 baseline is 3 of 111 articles; recalculate in March 2027 with the reporting period and denominator stated.
+- [ ] Continue the existing source, date, archive-deduplication and editorial checks for each new candidate; do not close unsupported country items.

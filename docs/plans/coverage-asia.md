@@ -221,12 +221,12 @@ The regional discovery lane is now implemented. Candidate relevance, publisher r
 - [ ] Для Индии, Индонезии и Филиппин проверять локальность сюжета.
 - [ ] Теги — из `src/shared/config/productTags.ts`.
 
-## 8. Definition of done
+## 8. Coverage reporting and closure
 
-- [ ] у каждой из пяти стран «второго эшелона» (IN, MY, SG, TW, IL) есть хотя бы одна статья;
-- [x] `asia-lane` покрывает не только ja/zh, но и страновые запросы through the separate regional feed file;
-- [ ] целевая доля Азии в архиве выше 40%; baseline на 2026-11-28 — 32 из 111 статей. Пересчитать с указанными периодом и знаменателем в марте 2027.
-- [x] Архивный `source_url` scan found no articles sourced directly from `news.google.com`; discovery links are not used as article sources.
+- [ ] Report qualifying stories by country with a stated date range; zero qualifying stories remains a coverage gap/watchlist item, not a reason to lower the editorial bar or manufacture an article quota.
+- [x] `asia-lane` covers both ja/zh and country-scoped queries through the separate regional feed file.
+- [ ] The 40% archive share is an indicative portfolio benchmark, not an article or country acceptance quota. The Nov 28, 2026 baseline is 32 of 111 articles; recalculate in March 2027 with the reporting period and denominator stated.
+- [x] Archive `source_url` scan found no articles sourced directly from `news.google.com`; discovery links are not used as article sources.
 
 ## 9. Свежий прогон регионального lane (2026-12-04)
 

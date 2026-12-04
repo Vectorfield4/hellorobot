@@ -202,12 +202,12 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [ ] `source_url` — первоисточник; Google News только для поиска.
 - [ ] Тело источника не короче 300 слов или подтверждено вторым источником.
 
-## 7. Definition of done
+## 7. Coverage reporting and closure
 
-- [ ] у каждой из пяти стран «ядра» вне RU/CN (IN, BR, ZA, AE, ID) есть хотя бы одна статья;
-- [ ] для IN, BR, ZA, AE, ID, SA, EG заведены Google News-запросы или нативные ленты;
-- [ ] доля БРИКС в архиве выше 25% (сейчас RU+CN дают 21 из 111);
-- [ ] ни одна статья не сделана из агрегаторной ссылки без перехода на издателя.
+- [ ] Report qualifying coverage for IN, BR, ZA, AE and ID by a stated period. A country with no qualifying article remains a documented gap/watchlist item; there is no per-country article quota.
+- [x] Google News discovery queries or native feeds are configured for IN, BR, ZA, AE, ID, SA and EG.
+- [ ] The 25% BRICS archive share is an indicative benchmark, not an article quota. The Nov 28, 2026 baseline is 21 of 111 articles (RU and CN); recalculate in March 2027 with the reporting period and denominator stated.
+- [ ] Keep source URLs on publishers or primary sources; Google News remains discovery only. Verify each new article against the local archive and editorial gates.
 
 ## 8. Свежий прогон регионального lane (2026-12-04)
 
