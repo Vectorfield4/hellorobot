@@ -19,6 +19,8 @@ global mount, and `--sources` always names the file explicitly.
 
 Manual primary source added 2026-12-05: СТВ's original Horizont robotics report (2026-11-29), https://ctv.by/news/obshestvo/ot-umnyh-cehov-do-bespilotnyh-tramvaev-kak-roboty-i-ii-menyayut-belorusskie-zavody. Not an automated feed; the short report leaves the claimed 20% productivity increase without a baseline or measurement method.
 
+Manual discovery sources added 2026-12-05: Media-Polesye's local reporting on two robotic BELAZ haul trucks at the Sitnitskoye test site (2026-10-27), https://media-polesye.com/news/pod-mikashevichami-ispytyvayut-robotizirovannye-belazy/; and BELAZ's official Telegram channel, https://t.me/s/belazplant/220. These are Q1 follow-up sources, not fresh December candidates. No verified RSS feed or parser was found; do not add them to automated feeds without a live probe.
+
 | Source | Type | URL | Parsing set up |
 |---|---|---|---|
 | arXiv cs.RO | RSS | http://rss.arxiv.org/rss/cs.RO | ✅ |

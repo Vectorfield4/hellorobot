@@ -9,6 +9,7 @@
 - Recheck Armenia and Moldova publishers for successful recent feeds. Keep Tajikistan and Turkmenistan on manual discovery until a source passes a recent-item check.
 - Dec 5 source follow-up: Armenpress High Technologies yielded a named ARPI robotics/physical-AI center story dated Nov 24, outside the freshness window; keep for Q1. Clasa Viitorului's official center page yielded a fresh Nov 30 SumoBot results report; the Moldova draft is `articles/moldova-sumobot-challenge-2026.ru.md`, explicitly categorized as educational activity rather than deployment or pilot. Its HTML source is recorded for manual discovery only; no automated feed/parser was verified.
 - Review candidate country sources and story leads before adding them to `scripts/sources.json` or drafting.
+- Q1 Belarus watch: Media-Polesye's 2026-10-27 report says two robotic BELAZ complexes are hauling overburden at the Sitnitskoye test site, while later quarry use remains conditional on trial success. BELAZ's official Telegram account confirms testing at the site. No local archive match; no December draft because the report is stale. Recheck for a dated test result or operating status in January/February. Manual source URLs are in `docs/article-sources.md`; no automated feed was verified.
 
 ## Q1 2027
 

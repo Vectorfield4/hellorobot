@@ -4,6 +4,8 @@
 
 The official STV page was found after the earlier search; its date is 2026-11-29 17:16: https://ctv.by/news/obshestvo/ot-umnyh-cehov-do-bespilotnyh-tramvaev-kak-roboty-i-ii-menyayut-belorusskie-zavody. It describes an operating transfer robot, automated stress testing, and over 40 robots/automated systems. The reported 20% productivity increase has no stated baseline or measurement method. Local archive search found no event match. The existing reprints trace to STV, so they are not independent confirmation. Keep in observation pending a more detailed primary source or independent evidence; no draft.
 
+Q1 watch: Media-Polesye's 2026-10-27 local report says two robotic BELAZ haul trucks were transporting overburden during trials at Sitnitskoye; mine-wide use is conditional on successful trials. BELAZ's official Telegram channel confirms robotic-complex tests at the site. Archive search found no match. The report is outside the seven-day window; check for a fresh test result or operating status in January/February. Do not treat the trials as completed commercial deployment.
+
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
 Обновлено: **2026-12-05**. Чеклист дополнен результатами CIS-прогона 13 лент, источниками для RU/KZ/UZ и уточнением незакрытого первоисточника по BY. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
