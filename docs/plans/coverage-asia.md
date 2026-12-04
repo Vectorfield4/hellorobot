@@ -78,6 +78,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [ ] Google News IN: `q=robotics+India`, `hl=en-IN`, `gl=IN` — 200, 100 записей
 - [x] сюжет: Humyn Labs — $47 млн на данные для роботов (18.11.2026)
 - [x] сюжет проверен 2026-12-04: Mehta Family Foundation и несколько IIT планируют нарастить академическую вместимость примерно на 6 000 студентов за 8–10 лет; около 5 000 мест относятся к Robotics / Physical AI, 1 000 — к космическим технологиям. Первые наборы ожидаются в 2027 году. Не выдавать план за уже открытые места или действующую программу конкретного IIT.
+- [x] 2026-12-05: AIIMS Delhi performed robot-guided DBS for Parkinson's on Nov 25. Indian Express (Nov 29), PTI/ThePrint (Nov 28) and The Tribune (Nov 29) report the procedure and workshop; local archive search found no matching event. Draft `articles/aiims-robotic-guided-dbs-parkinsons-india.ru.md` keeps the "first in India" wording attributed to PTI and makes no claim of improved long-term outcomes.
 - [ ] статья: Humyn Labs — в очереди (пересечение с БРИКС)
 
 ### Малайзия
@@ -190,6 +191,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | 13 | MY | робот Keenon вызывает лифты Menara Chin Hin | `https://www.thestar.com.my/business/business-news/2026/12/04/chin-hin-group-property-deploys-autonomous-delivery-robot-at-headquarters` | черновик готов, локальный dedupe gate пройден; Mitsubishi подтверждает установку, широкая услуга планируется на апрель 2027 |
 | 14 | ID | установка da Vinci 5 в центре Harapan Kita, первая в Юго-Восточной Азии | `https://www.kemkes.go.id/eng/presiden-prabowo-resmikan-gedung-harapan-kitatokushukai-perkuat-layanan-jantung-berteknologi-modern`; подтверждение: `https://setkab.go.id/en/president-prabowo-inaugurates-harapan-kita-tokushukai-building-strengthening-national-cardiac-healthcare-services/` | черновик `articles/indonesia-harapan-kita-da-vinci-5.ru.md`; два правительственных источника подтверждают установку, операции на этой системе не заявлены |
 | 15 | TR | MCBÜ Hafsa Sultan Hospital: 100 роботических операций за восемь месяцев | `https://www.haberler.com/saglik/hafsa-sultan-hastanesi-robotik-cerrahide-8-ayda-20491324-haberi/` | Haberler / İHA, 2026-12-04; четыре клинических направления, план добавить торакальную хирургию. Черновик `articles/turkey-hafsa-sultan-100-robotic-operations.ru.md` прошёл архивную дедупликацию; клинический эффект не выводится из числа случаев |
+| 16 | IN | AIIMS Delhi: робот-ассистированная DBS при болезни Паркинсона | `https://indianexpress.com/article/cities/delhi/parkinsons-handbrake-how-aiims-surgeons-used-ai-to-map-the-brains-faulty-signals-10982941/` | 2026-11-29; PTI / ThePrint (Nov 28) и The Tribune (Nov 29) corroborate. Local event dedupe passed; draft `articles/aiims-robotic-guided-dbs-parkinsons-india.ru.md` attributes the national-first claim and does not infer better outcomes |
 
 ## 6. Что улучшить в `asia-lane`
 
