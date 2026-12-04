@@ -272,3 +272,7 @@ The deployment is 17 days old as of this search. Focused searches found no newer
 ## Product check for the 2026-12-04 Primaya draft
 
 The offline product audit found no suitable published product for this story. `медицина`, `Индонезия` and `хирургические роботы` have no product match; the only match for broad `робототехника` is a draft Boston Dynamics Spot listing, which is unrelated to surgical robotics. Do not attach that product or add a purchase block. Keep the article as a draft for editorial review.
+
+## Japanese / Chinese language-lane baseline (2026-12-05)
+
+The separate `ja`/`zh` run fetched 558 items, retained 60 under the cap, and needed no retries. Triage produced 58 story clusters; 10 matched the local published archive and 40 entered the shortlist. No new draft was selected. A raw-pool Iris Ohyama / NTT West joint-validation lead resolves to the [NTT West primary release](https://www.ntt-west.co.jp/news/2611/261116a.html), dated Nov 16 on the source page. Its date is outside the Nov 29–Dec 5 freshness window, so keep it as a watch lead only. This baseline does not close the January repeat-run item. Local run data is ignored under `docs/research/candidates-ja-zh-2026-12-05*` and `docs/research/ja-zh-triage-2026-12-05.json`.
