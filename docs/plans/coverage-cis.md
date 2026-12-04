@@ -1,5 +1,9 @@
 # Покрытие СНГ: чеклист и план
 
+## Belarus source follow-up — 2026-12-05
+
+The official STV page was found after the earlier search; its date is 2026-11-29 17:16: https://ctv.by/news/obshestvo/ot-umnyh-cehov-do-bespilotnyh-tramvaev-kak-roboty-i-ii-menyayut-belorusskie-zavody. It describes an operating transfer robot, automated stress testing, and over 40 robots/automated systems. The reported 20% productivity increase has no stated baseline or measurement method. Local archive search found no event match. The existing reprints trace to STV, so they are not independent confirmation. Keep in observation pending a more detailed primary source or independent evidence; no draft.
+
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
 Обновлено: **2026-12-05**. Чеклист дополнен результатами CIS-прогона 13 лент, источниками для RU/KZ/UZ и уточнением незакрытого первоисточника по BY. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
@@ -62,7 +66,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [x] Onliner Технологии — `https://tech.onliner.by/feed`
 - [x] Dev.by — `https://dev.by/rss`
 - [x] Лид для наблюдения, 2026-11-29: БЕЛТА опубликована 29 ноября и приводит данные о заявленном росте производительности на 20% при парке свыше 40 роботов, но прямо указывает эфир СТВ как источник. Текст БЕЛТА совпадает с коротким пересказом KV.by; ссылка СТВ ведёт на главную, отдельный сюжет не разрешён. Локальный архив не содержит совпадения. Независимого подтверждения и материала первоисточника объёмом от 300 слов нет; черновик не создавать.
-- [x] Повторная проверка первоисточника 2026-12-05: поиск по сайту/видеоматериалам СТВ не обнаружил прямую страницу исходного сюжета. BELTA, SB.BY, 1.ru и dev.by продолжают ссылаться на эфир СТВ; это не независимые подтверждения. Сюжет оставить в наблюдении до доступной записи СТВ или независимого подтверждения.
+- [x] Проверка первоисточника 2026-12-05: найдена исходная страница СТВ от 29.11.2026 17:16 — https://ctv.by/news/obshestvo/ot-umnyh-cehov-do-bespilotnyh-tramvaev-kak-roboty-i-ii-menyayut-belorusskie-zavody. Страница описывает робота-перекладчика между монтажом компонентов, тестированием и упаковкой, автоматизированный стресс-тест и заявленный рост производительности на 20%; методика и база сравнения не указаны. Совпадений в локальном архиве нет. Из-за короткого первичного материала и неподтверждённой методики показатель не представлять как измеренный эффект; оставить лид в наблюдении до независимого подтверждения или более подробного первичного материала.
 - [ ] найти профильную ленту по робототехнике (Onliner и Dev.by дают IT, не роботов)
 - [ ] проверить БЕЛАЗ, «Гомсельмаш», ПВТ как источники кейсов
 - [ ] первая статья из белорусской ленты: сейчас ноль

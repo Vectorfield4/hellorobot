@@ -17,6 +17,8 @@ global mount, and `--sources` always names the file explicitly.
 
 ## Sources
 
+Manual primary source added 2026-12-05: СТВ's original Horizont robotics report (2026-11-29), https://ctv.by/news/obshestvo/ot-umnyh-cehov-do-bespilotnyh-tramvaev-kak-roboty-i-ii-menyayut-belorusskie-zavody. Not an automated feed; the short report leaves the claimed 20% productivity increase without a baseline or measurement method.
+
 | Source | Type | URL | Parsing set up |
 |---|---|---|---|
 | arXiv cs.RO | RSS | http://rss.arxiv.org/rss/cs.RO | ✅ |
