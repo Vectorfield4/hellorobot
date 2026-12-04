@@ -129,6 +129,8 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 ### Турция
 - [x] Daily Sabah — 200, 0 записей в RSS.
 - [x] Google News TR: `q=robotik`, `hl=tr`, `gl=TR` — 200, 100 записей; региональный прогон 2026-12-04 выполнен.
+- [x] Hafsa Sultan Hastanesi: источник Haberler / İhlas Haber Ajansı от 2026-12-04 сообщает о 100-й роботической операции примерно через 8 месяцев после запуска установки в четырёх клинических направлениях. Архивная дедупликация пройдена; черновик не трактует 100 случаев как доказательство сравнительного клинического эффекта.
+- [x] İHA: публичный экспорт RSS не подтверждён; собственные материалы агентства указывают на XML/RSS-сервисы для издателей и B2B-подписчиков. Не добавлять закрытый/подписной поток; найденный материал получен через Haberler с атрибуцией İHA.
 - [x] Проверен призыв министерства от 2026-11-23 о грантах для гуманоидов: это программа разработки, не внедрение; по дате он также вне семидневного окна. Оставить в наблюдении, не создавать новостной черновик.
 - [ ] средний приоритет
 
@@ -187,6 +189,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | 12 | PH | DOST-PCHRD: исследование LISA и рекомендации по пилотам в больницах | `https://www.pchrd.dost.gov.ph/wp-content/uploads/2026/12/GUIDING-THE-USE-OF-SERVICE-ROBOTS-IN-PHILIPPINE-HOSPITALS-POLICY-RECOMMENDATIONS-FROM-THE-LISA-ROBOT-PROJECT.pdf` | local archive has no match; keep simulated results in observation, not as routine hospital performance
 | 13 | MY | робот Keenon вызывает лифты Menara Chin Hin | `https://www.thestar.com.my/business/business-news/2026/12/04/chin-hin-group-property-deploys-autonomous-delivery-robot-at-headquarters` | черновик готов, локальный dedupe gate пройден; Mitsubishi подтверждает установку, широкая услуга планируется на апрель 2027 |
 | 14 | ID | установка da Vinci 5 в центре Harapan Kita, первая в Юго-Восточной Азии | `https://www.kemkes.go.id/eng/presiden-prabowo-resmikan-gedung-harapan-kitatokushukai-perkuat-layanan-jantung-berteknologi-modern`; подтверждение: `https://setkab.go.id/en/president-prabowo-inaugurates-harapan-kita-tokushukai-building-strengthening-national-cardiac-healthcare-services/` | черновик `articles/indonesia-harapan-kita-da-vinci-5.ru.md`; два правительственных источника подтверждают установку, операции на этой системе не заявлены |
+| 15 | TR | MCBÜ Hafsa Sultan Hospital: 100 роботических операций за восемь месяцев | `https://www.haberler.com/saglik/hafsa-sultan-hastanesi-robotik-cerrahide-8-ayda-20491324-haberi/` | Haberler / İHA, 2026-12-04; четыре клинических направления, план добавить торакальную хирургию. Черновик `articles/turkey-hafsa-sultan-100-robotic-operations.ru.md` прошёл архивную дедупликацию; клинический эффект не выводится из числа случаев |
 
 ## 6. Что улучшить в `asia-lane`
 
