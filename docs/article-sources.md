@@ -41,6 +41,7 @@ global mount, and `--sources` always names the file explicitly.
 | iXBT.com (ru) | RSS | https://www.ixbt.com/export/news.rss | ✅ |
 | 3DNews (ru) | RSS | https://3dnews.ru/news/rss/ | ✅ |
 | N+1 (ru) | RSS | https://nplus1.ru/rss | ✅ |
+| Фонд «Сколково» — новости (ru) | HTML | https://sk.ru/news/ | ❌ (`html-list` fetch failed on 2026-12-04; use manually, do not add to `sources.json` until fetch works) |
 | Onliner Технологии (be) | RSS | https://tech.onliner.by/feed | ✅ |
 | Dev.by (be) | RSS | https://dev.by/rss | ✅ |
 | Kursiv Media Казахстан (kz) | RSS | https://www.kursiv.kz/rss/ | ✅ |
