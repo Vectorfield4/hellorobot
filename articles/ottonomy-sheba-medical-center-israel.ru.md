@@ -1,7 +1,7 @@
 ---
 title: "Робот Ottonomy начал работать в больнице Sheba в Израиле"
 slug: ottonomy-sheba-medical-center-israel
-date: 2026-12-04
+date: 2026-11-17
 tags: ["робототехника", "медицина", "Израиль", "мобильные роботы"]
 source_url: https://www.sec.gov/Archives/edgar/data/1782265/000149315226052829/ex99-1.htm
 status: draft

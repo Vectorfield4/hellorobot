@@ -2,7 +2,7 @@
 
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
-Срез: **2026-11-28**. Режим: только файлы — без `git commit` и без публикации в WordPress.
+Обновлено: **2026-12-04**. Чеклист учитывает девятистрановой прогон и follow-up. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
 ## 1. Состав БРИКС в 2026 году
@@ -27,7 +27,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 
 **10 стран-партнёров** (2025): Беларусь, Боливия, Куба, Казахстан, Малайзия, Нигерия, Таиланд, Уганда, Узбекистан, Вьетнам. Партнёры не голосуют, но дают сюжеты и источники; в этом плане они идут отдельным блоком.
 
-## 2. Текущее состояние
+## 2. Базовый срез архива на 2026-11-28
 
 | Страна | Лент в `sources.json` | Статей в архиве* | Статус | Главный пробел |
 |---|---:|---:|---|---|
@@ -51,9 +51,9 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 |---|---:|---:|---|
 | BY | 2 | 0 | 🟡 ленты есть, статей нет |
 | KZ | 2 | 1 | ✅ есть |
-| UZ | 3 | 0 | 🟡 ленты есть, статей нет |
-| MY | 0 | 0 | ❌ есть свежий сюжет |
-| TH | 0 | 0 | ❌ нет |
+| UZ | 3 | 0 | 🟡 ленты есть; подготовлен черновик по партнёру BRICS, в опубликованное покрытие не засчитан |
+| MY | 0 | 0 | 🟡 есть черновики свежих сюжетов, локальный dedupe пройден |
+| TH | 0 | 0 | 🟡 есть черновик внедрения, эффект атрибутирован компании |
 | VN | 1 | 2 | ✅ есть |
 | Остальные (BO, CU, NG, UG) | 0 | 0 | ❌ вне фокуса |
 
@@ -181,6 +181,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | 8 | ID | робототехника в Индонезии | нет проверенного первоисточника | ⬜ искать |
 | 9 | SA | робототехника в Саудовской Аравии | нет проверенного первоисточника | ⬜ искать |
 | 10 | EG/ET/IR | локальные кейсы | нет | ⬜ watchlist |
+| 11 | UZ (партнёр) | Eco Drip Lux: сварочные роботы KUKA и рост выпуска систем полива по данным министерства | `https://gov.uz/oz/imv/news/view/255362` | готов черновик в CIS-очереди; цифра атрибутирована источнику, отдельную копию для БРИКС не создавать |
 
 ## 6. Гейты
 

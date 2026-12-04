@@ -2,7 +2,7 @@
 
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
-Срез: **2026-11-28**. Режим: только файлы — без `git commit` и без публикации в WordPress.
+Обновлено: **2026-12-04**. Чеклист дополнен результатами CIS-прогона и проверкой первоисточника Eco Drip Lux. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
 ## 1. Что считаем СНГ
@@ -24,7 +24,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 
 Украина в этот список не входит: проект считает её отдельным направлением, а не частью СНГ.
 
-## 2. Текущее состояние
+## 2. Базовый срез архива на 2026-11-28
 
 | Страна | Лент в `sources.json` | Статей в архиве* | Статус | Главный пробел |
 |---|---:|---:|---|---|

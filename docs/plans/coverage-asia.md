@@ -2,7 +2,7 @@
 
 Regional editorial rule: verify dates on publisher pages, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local articles/ archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
-Срез: **2026-11-28**. Режим: только файлы — без `git commit` и без публикации в WordPress.
+Обновлено: **2026-12-04**. Чеклисты учитывают региональный прогон 9 стран и последующие проверки. Локальные черновики не опубликованы; дата среза архивной таблицы указана отдельно.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
 ## 1. Что считаем Азией
@@ -17,7 +17,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | Западная Азия | TR, IL, SA, AE, QA, KW, IR, JO, LB |
 | Центральная Азия | KZ, UZ, KG, TJ, TM |
 
-## 2. Текущее состояние
+## 2. Базовый срез архива на 2026-11-28
 
 | Страна | Лент в `sources.json` | Статей в архиве* | Статус | Главный пробел |
 |---|---:|---:|---|---|
@@ -85,7 +85,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [x] Google News MY discovery run completed; The Star's direct RSS is unavailable, so the article uses Telekom Malaysia's primary release.
 - [x] Черновик `articles/telekom-malaysia-agibot-swancor-robotics.ru.md` готов; локальный story-dedupe gate пройден.
 - [x] Offline product audit found no suitable published item; do not attach the unrelated draft Spot listing or add a purchase block.
-- [ ] Chin Hin robot-elevator deployment reported 2026-12-04; local archive has no matching event and a local draft is saved. Complete editorial fact/source review before publication. No matching product exists, so do not add a purchase block.
+- [x] Chin Hin robot-elevator deployment reported 2026-12-04; primary Mitsubishi release and two local reports agree on the operating installation. Local archive dedupe gate passes; the Russian draft remains for final editorial review. No matching product exists, so do not add a purchase block.
 - [ ] проверить MEIHA (Malaysia Embodied Intelligence & Humanoid Association) как источник
 
 ### Сингапур
@@ -102,16 +102,16 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [ ] низкий приоритет: много образовательных и спортивных сюжетов
 
 ### Таиланд
-- [ ] Bangkok Post — 200, 0 записей в RSS
-- [ ] Google News TH — 200, 100 записей
-- [ ] искать BOI, промышленные парки, автопром
+- [x] Bangkok Post — 200, 0 записей в RSS; проверить профильную ленту позже, общий RSS пустой.
+- [x] Google News TH — 200, 100 записей; региональный прогон 2026-12-04 выполнен.
+- [x] DEEP Robotics сообщила 2026-11-29 о ежедневных обходах X30 на 200 контрольных точках фабрики Nestlé в Районге. Черновик `articles/deep-robotics-x30-nestle-rayong-inspection.ru.md` проходит локальный story-dedupe gate. Внедрение, клиент и эффект атрибутированы компании; Nestlé не подтверждала проект публично, измеренного результата нет.
 - [ ] низкий приоритет
 
 ### Индонезия
-- [ ] Katadata — 200, 25 записей, 0 роботов; Tek.id — 200, 0 записей
-- [ ] Google News ID: `q=robotik`, `hl=id`, `gl=ID` — 200, 100 записей
-- [ ] сюжеты пока образовательные; ждать фабрику или внедрение
-- [ ] низкий приоритет (пересечение с БРИКС)
+- [x] Katadata — 200, 25 записей, 0 роботов; Tek.id — 200, 0 записей.
+- [x] Google News ID: `q=robotik`, `hl=id`, `gl=ID` — 200, 100 записей; региональный прогон 2026-12-04 выполнен.
+- [x] Primaya сообщила о применении SHURUI у шести пациентов; Warta Ekonomi подтверждает число и разбивку случаев, а октябрьский релиз Primaya — установку системы. Черновик проходит локальный story-dedupe gate; клиническое превосходство не заявляется.
+- [ ] низкий приоритет для новых запусков до появления свежего промышленного кейса (пересечение с БРИКС)
 
 ### Филиппины
 - [ ] Rappler — 200, 10 записей, 0 роботов
@@ -120,15 +120,15 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [x] Local archive dedupe found no matching story. Keep the LISA brief in observation because its performance figures are simulated and no routine deployment is established.
 
 ### Израиль
-- [ ] Calcalist Tech — 404
-- [ ] Google News IL — 200, 100 записей
-- [ ] искать локальные стартапы: хирургия, дроны, сельское хозяйство
+- [x] Calcalist Tech — 404; прямой RSS недоступен.
+- [x] Google News IL — 200, 100 записей; региональный прогон и отдельный поиск выполнены 2026-12-04.
+- [x] Новее источника Gix от 2026-11-17 с сообщением о роботе Ottonomy в Sheba свежего внедрения не найдено. Локальный черновик сохранён как исторический лид, но он старше семидневного окна и не засчитывается в декабрьское покрытие.
 - [ ] средний приоритет: сильная робототехническая сцена
 
 ### Турция
-- [ ] Daily Sabah — 200, 0 записей в RSS
-- [ ] Google News TR: `q=robotik`, `hl=tr`, `gl=TR` — 200, 100 записей
-- [ ] искать промышленные и оборонные кейсы, но без военной повестки
+- [x] Daily Sabah — 200, 0 записей в RSS.
+- [x] Google News TR: `q=robotik`, `hl=tr`, `gl=TR` — 200, 100 записей; региональный прогон 2026-12-04 выполнен.
+- [x] Проверен призыв министерства от 2026-11-23 о грантах для гуманоидов: это программа разработки, не внедрение; по дате он также вне семидневного окна. Оставить в наблюдении, не создавать новостной черновик.
 - [ ] средний приоритет
 
 ### Саудовская Арабия и ОАЭ
@@ -175,15 +175,16 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | 1 | MY | Telekom Malaysia + AGIBOT + Swancor | `https://www.businesstoday.com.my/2026/11/27/tm-may-soon-offer-robotic-solutions-for-homes-and-businesses` | 🟨 черновик написан |
 | 2 | JP | лицо робота с 65 искусственными мышцами | `https://xab.info/en/posts/university-of-tokyo-robot-human-face-65-muscles` | ⬜ к проверке первоисточника |
 | 3 | IN | Humyn Labs: $47 млн | `https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/` | ⬜ к статье |
-| 4 | TW | Foxconn/Quanta/Delta: роботы и компоненты | Google News TW, ссылку раскрыть | ⬜ искать |
-| 5 | SG | складская и портовая робототехника | Google News SG | ⬜ искать |
-| 6 | IL | хирургия, дроны, агро | Google News IL | ⬜ искать |
-| 7 | TR | промышленные кейсы | Google News TR | ⬜ искать |
-| 8 | TH | автопром и BOI | Google News TH | ⬜ искать |
-| 9 | ID | фабрика или внедрение | Google News ID | ⬜ искать |
-| 10 | PH | дополнительное локальное внедрение, если появится | Google News PH | ⬜ искать; LISA brief в строке 12 |
+| 4 | TW | Foxconn/Quanta/Delta: роботы и компоненты | Google News TW, ссылки раскрыты | поиск 2026-12-04 завершён; годного внедрения не найдено, продолжить в следующем прогоне |
+| 5 | SG | складская и портовая робототехника | Google News SG | поиск 2026-12-04 завершён; годного внедрения не найдено, продолжить в следующем прогоне |
+| 6 | IL | робот Ottonomy в Sheba | `https://www.sec.gov/Archives/edgar/data/1782265/000149315226052829/ex99-1.htm` | черновик с датой источника 2026-11-17; старше семидневного окна, в декабрьское покрытие не засчитывать |
+| 7 | TR | промышленные кейсы | Google News TR | поиск завершён; грантовый призыв 2026-11-23 — не внедрение и вне окна, новых квалифицирующих сюжетов не найдено |
+| 8 | TH | X30: обход 200 точек на фабрике Nestlé в Районге | `https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/deep-robotics-robot-dog-automates-200-inspection-points-at-nestle-fact-1522614` | черновик готов, локальный dedupe gate пройден; внедрение и эффект атрибутированы DEEP Robotics |
+| 9 | ID | SHURUI применили у шести пациентов Primaya | `https://www.marketeers.com/primaya-hospital-hadirkan-teknologi-bedah-robotik-satu-sayatan-sudah-digunakan-pada-6-pasien/` | черновик готов, локальный dedupe gate пройден; данные об исходах лечения не заявлены |
+| 10 | PH | дополнительное локальное внедрение, если появится | Google News PH | продолжить поиск в следующем прогоне; LISA brief в строке 12 не подтверждает рутинное внедрение |
 | 11 | IN | IIT / Mehta Family Foundation: план Robotics и Physical AI | `https://mehtafamilyfoundation.org/mehta-family-foundation-announces-initiative-to-build-indias-next-generation-of-talent-in-robotics-physical-ai-and-space-technology/` | local archive has no match; keep the multi-year education plan in observation, not as an operating deployment
 | 12 | PH | DOST-PCHRD: исследование LISA и рекомендации по пилотам в больницах | `https://www.pchrd.dost.gov.ph/wp-content/uploads/2026/12/GUIDING-THE-USE-OF-SERVICE-ROBOTS-IN-PHILIPPINE-HOSPITALS-POLICY-RECOMMENDATIONS-FROM-THE-LISA-ROBOT-PROJECT.pdf` | local archive has no match; keep simulated results in observation, not as routine hospital performance
+| 13 | MY | робот Keenon вызывает лифты Menara Chin Hin | `https://www.thestar.com.my/business/business-news/2026/12/04/chin-hin-group-property-deploys-autonomous-delivery-robot-at-headquarters` | черновик готов, локальный dedupe gate пройден; Mitsubishi подтверждает установку, широкая услуга планируется на апрель 2027 |
 
 ## 6. Что улучшить в `asia-lane`
 
