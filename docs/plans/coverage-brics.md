@@ -79,7 +79,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [x] сюжет: Humyn Labs привлекла $47 млн на данные для роботов (18.11.2026)
 - [x] сюжет проверен: Mehta Family Foundation и несколько IIT планируют около 6 000 мест на горизонте 8–10 лет (5 000 Robotics / Physical AI, 1 000 space tech), с первыми наборами с 2027 года; institute-level allocations пока не названы. Общая заметка и источники — `docs/plans/coverage-asia.md`, раздел India follow-up (2026-12-04). Не создавать отдельную копию статьи для БРИКС.
 - [x] наблюдение, 2026-12-02: NSE filing Patil Automation сообщает о заказе дочерней MII Robotics на ₹9.40 crore за автоматические роботизированные линии, включая сварку наконечника артиллерийского снаряда; исполнение до марта 2027. Покупатель указан только как Indian Mid-Size Company. Локальный архив не содержит совпадения. Это заказ с будущей поставкой, не внедрение или измеренный пилот; черновик не создавать до подтверждения поставки и раскрытия достаточного контекста заказчика.
-- [ ] статья: Humyn Labs — в очереди
+- [x] Article gate resolved 2026-12-05: do not draft Humyn Labs from this lead. TechCrunch's publisher page is dated Nov 18, outside the 7-day freshness window; it covers fundraising and data collection, not a robot deployment or measured pilot. Keep the company on observation for a fresh operating result; this is one shared India lead with the Asia checklist.
 
 ### Китай
 - [x] 8 лент, 18 статей
@@ -174,7 +174,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | # | Страна | Сюжет | Первоисточник | Статус |
 |---|---|---|---|---|
 | 1 | ZA | Lupa Robotics: $1,67 млн на данные о ловкости | `https://techcabal.com/2026/11/23/lupa-robotics-1-67-million-seed-raise` | ⚠ черновик устарел; требуется проверка географии и инвесторов |
-| 2 | IN | Humyn Labs: $47 млн на данные для роботов | `https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/` | ⬜ к статье |
+| 2 | IN | Humyn Labs: $47 млн на данные для роботов | `https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/` | наблюдение: материал от 18.11 старше 7-дневного окна; финансирование и сбор данных не являются внедрением робота |
 | 3 | AE | Dubai Police: роботизированные патрули | `https://gulfnews.com/uae/dubai/dubai-police-showcases-smart-traffic-and-robotic-patrol-technology-1.500754923` | ⬜ к статье |
 | 4 | AE | Lunate: ETF на робототехнику | `https://en.aletihad.ae/news/business/4707113/lunate-s-latest-etf-offers-exposure-to-41-companies-relevant` | ⬜ к статье |
 | 5 | AE | GITEX World RobotiX, 8–11 декабря | `https://mena.entrepreneur.com/business-news/gitex-global-to-debut-world-robotix-with-humanoids-exoskeletons-and-industrial-robots-in-dubai` | ⬜ календарь |

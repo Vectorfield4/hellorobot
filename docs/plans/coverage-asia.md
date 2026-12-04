@@ -79,7 +79,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [x] сюжет: Humyn Labs — $47 млн на данные для роботов (18.11.2026)
 - [x] сюжет проверен 2026-12-04: Mehta Family Foundation и несколько IIT планируют нарастить академическую вместимость примерно на 6 000 студентов за 8–10 лет; около 5 000 мест относятся к Robotics / Physical AI, 1 000 — к космическим технологиям. Первые наборы ожидаются в 2027 году. Не выдавать план за уже открытые места или действующую программу конкретного IIT.
 - [x] 2026-12-05: AIIMS Delhi performed robot-guided DBS for Parkinson's on Nov 25. Indian Express (Nov 29), PTI/ThePrint (Nov 28) and The Tribune (Nov 29) report the procedure and workshop; local archive search found no matching event. Draft `articles/aiims-robotic-guided-dbs-parkinsons-india.ru.md` keeps the "first in India" wording attributed to PTI and makes no claim of improved long-term outcomes.
-- [ ] статья: Humyn Labs — в очереди (пересечение с БРИКС)
+- [x] Article gate resolved 2026-12-05: do not draft Humyn Labs from this lead. TechCrunch's publisher page is dated Nov 18, outside the 7-day freshness window; the story covers fundraising and data collection, not a robot deployment or measured pilot. Keep the company on observation for a fresh operating result; use one shared BRICS/Asia record only.
 
 ### Малайзия
 - [x] сюжет: Telekom Malaysia + AGIBOT + Swancor (27.11.2026)
@@ -179,7 +179,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 |---|---|---|---|---|
 | 1 | MY | Telekom Malaysia + AGIBOT + Swancor | `https://www.businesstoday.com.my/2026/11/27/tm-may-soon-offer-robotic-solutions-for-homes-and-businesses` | 🟨 черновик написан |
 | 2 | JP | лицо робота с 65 искусственными мышцами | `https://xab.info/en/posts/university-of-tokyo-robot-human-face-65-muscles` | ⬜ к проверке первоисточника |
-| 3 | IN | Humyn Labs: $47 млн | `https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/` | ⬜ к статье |
+| 3 | IN | Humyn Labs: $47 млн | `https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/` | наблюдение: материал от 18.11 старше 7-дневного окна; финансирование и сбор данных не являются внедрением робота |
 | 4 | TW | Foxconn/Quanta/Delta: роботы и компоненты | Google News TW, ссылки раскрыты | поиск 2026-12-04 завершён; годного внедрения не найдено, продолжить в следующем прогоне |
 | 5 | SG | складская и портовая робототехника | Google News SG | поиск 2026-12-04 завершён; годного внедрения не найдено, продолжить в следующем прогоне |
 | 6 | IL | робот Ottonomy в Sheba | `https://www.sec.gov/Archives/edgar/data/1782265/000149315226052829/ex99-1.htm` | черновик с датой источника 2026-11-17; старше семидневного окна, в декабрьское покрытие не засчитывать |
