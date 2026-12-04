@@ -7,6 +7,7 @@
 - Identify one primary source each for industrial or medical robotics in RU, BY, KZ and UZ; do not expand coverage with aggregator-only material.
 - Belarus lead to watch, not draft: BELTA's Nov 29 story states 20% productivity growth and 40+ robots at Horizont's Minsk computer plant, but explicitly attributes the figures to an STV broadcast. Its short text matches the KV.by repost, while the STV link resolves only to the homepage. The local archive has no event match; neither independent corroboration nor an accessible primary story with a body of at least 300 words was found.
 - Recheck Armenia and Moldova publishers for successful recent feeds. Keep Tajikistan and Turkmenistan on manual discovery until a source passes a recent-item check.
+- Dec 5 source follow-up: Armenpress High Technologies yielded a named ARPI robotics/physical-AI center story dated Nov 24, outside the freshness window; keep for Q1. Clasa Viitorului's official center page yielded a fresh Nov 30 SumoBot results report; the Moldova draft is `articles/moldova-sumobot-challenge-2026.ru.md`, explicitly categorized as educational activity rather than deployment or pilot. Its HTML source is recorded for manual discovery only; no automated feed/parser was verified.
 - Review candidate country sources and story leads before adding them to `scripts/sources.json` or drafting.
 
 ## Q1 2027

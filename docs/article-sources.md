@@ -52,6 +52,7 @@ global mount, and `--sources` always names the file explicitly.
 | 24.kg (kg) | RSS | https://24.kg/rss/ | ✅ |
 | Trend.az (az) | RSS | https://www.trend.az/rss/ | ✅ |
 | Moldpres (md) | RSS | https://moldpres.md/config/rss.php?lang=rus | ✅ (11 items on 2026-12-03; no robotics stories in sample) |
+| Clasa Viitorului (md) | HTML / manual discovery | https://www.clasaviitorului.md/categorie/cnide/ | ❌ (official center page surfaced dated robotics activity; no RSS endpoint or project parser verified; do not add to automated feeds yet) |
 
 ### СНГ: что проверено и что отвалилось
 

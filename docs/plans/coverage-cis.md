@@ -98,6 +98,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [ ] fallback: Google News AM (`q=ռոբոտ`, `hl=hy`, `gl=AM`) — 200, но выдача маленькая (3 записи)
 - [ ] сюжет для фона: первая дистанционная роботизированная операция в «Славмед» (июль/сентябрь 2026) — не новость дня, только анализ
 - [x] Низкая частота; страна оставлена в watchlist до появления актуального проверяемого сюжета.
+- [x] Source review 2026-12-05: Armenpress High Technologies has a dated official topic page and reported the ARPI national robotics / physical-AI center launch on 2026-11-24, naming its university resources, planned laboratory and first-year enrolment. Outside the Nov 29–Dec 5 freshness window; keep as a Q1 research watch lead, not a December article. No usable topic RSS/parser was verified.
 
 ### Молдова
 - [x] Moldpres RU RSS — `https://moldpres.md/config/rss.php?lang=rus` (11 items in the 2026-12-03 run)
@@ -105,6 +106,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [ ] NOI.md — 404/403; fallback: Google News MD (`q=robotică`, `hl=ro`, `gl=MD`) — 200, but few local robotics stories
 - [ ] низкий приоритет
 - [x] Низкая частота; Moldova stays on the low-priority watchlist despite its working general RSS.
+- [x] Source/story review 2026-12-05: the official Clasa Viitorului center page published 2026-11-30 results for four SumoBot regional finals with 218 student teams. This is educational robotics, not industrial deployment or a measured pilot. A participating school separately confirmed its teams and the Nov 24 competition date; local article archive search found no matching event. Added a caveated draft; keep Moldpres RSS low-weight because its 11-item Dec 3 sample had no robotics story.
 
 ### Таджикистан
 - [ ] Sputnik TJ отдаёт 100 записей, но это общий поток с военной повесткой — в список не добавлен
@@ -154,6 +156,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | 12 | BY | роботы на МПОВТ «Горизонт», заявленный рост производительности на 20% (29.11) | БЕЛТА / СТВ; публикация 1 декабря на `https://www1.ru/news/2026/12/01/bolse-pk-i-noutbukov-roboty-povysili-proizvoditelnost-minskogo-zavoda-gorizont.html` подробнее описывает перенос комплектующих и тестирование, но прямо указывает источник — СТВ; текст SB.BY также атрибутирует цифру эфиру СТВ | наблюдение; расширенный пересказ не является независимым подтверждением; первоисточник СТВ остаётся недоступным как отдельная публикация, локальный архив проверен и совпадений нет; черновик не создавать до появления первоисточника или независимой проверки |
 | 13 | RU | роботизированный склад ТЕХНОНИКОЛЬ в Серпухове начал работу 1 декабря; целевые показатели отдельно атрибутированы как планы/оценки | `https://www.tn.ru/about/press/news/na-zavode-steklovolokna-tekhnonikol-v-serpukhove-zapustili-bespilotnye-pogruzchiki/`; подтверждение: `https://mii.mosreg.ru/sobytiya/novosti-ministerstva/robotizaciya-sklada-v-podmoskove-pozvolit-uvelichit-proizvoditelnost-truda-v-2-5-raza` | черновик `articles/technonicol-serpukhov-autonomous-forklifts.ru.md`; даты обеих страниц и локальный архив проверены |
 | 14 | RU | «Магнит» тестирует роботизированный РЦ в Коломне: более 500 роботов на участке 15,5 тыс. кв. м | `https://sk.ru/news/x5-vkusvill-i-magnit-vozglavili-rejting-innovacionnosti-rossijskih-riteylerov/`; данные проекта: годовой отчёт «Магнита» | черновик `articles/magnit-kolomna-robotized-distribution-center.ru.md`; рейтинг «Сколково» датирован 2026-12-01, архивная дедупликация пройдена. Удвоение производительности оставлено как заявление компании; полный запуск по свежему источнику не подтверждён |
+| 15 | MD | Четыре финала SumoBot Challenge Moldova собрали 218 школьных команд | `https://www.clasaviitorului.md/sumobot-challenge-moldova-2026-218-echipe-patru-competi-ii-regionale-robo-n-ring/` | официальный организатор опубликовал результаты 2026-11-30; участник-лицей отдельно подтверждает участие трёх своих команд и дату события 2026-11-24; архивное совпадение не найдено; черновик `articles/moldova-sumobot-challenge-2026.ru.md` трактует результат как образовательное событие, не техническое измерение или промышленный пилот |
 
 ## 6. Гейты перед статьёй
 
@@ -167,7 +170,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 
 ## 7. Regional rerun (2026-12-05)
 
-The 13 configured feeds across RU, BY, KZ, UZ, KG and AZ returned 702 candidates; the cap retained 60 with no retries. Story triage returned 60 clusters, all within the Nov 29–Dec 5 window, with no archive matches. Manual review of all 60 cluster titles found no fresh local robotics deployment or measured pilot that passed the article gate. Keep the existing Horizont, Moldova and other country watchlist decisions unchanged; no draft was added from this run. Raw and triage files are local ignored artifacts (`candidates-cis-2026-12-05*`, `cis-triage-2026-12-05.json`).
+The 13 configured feeds across RU, BY, KZ, UZ, KG and AZ returned 702 candidates; the cap retained 60 with no retries. Story triage returned 60 clusters, all within the Nov 29–Dec 5 window, with no archive matches. Manual review of all 60 cluster titles found no fresh local robotics deployment or measured pilot. A separate source review then found the official Clasa Viitorului Nov 30 results page for SumoBot Moldova; after the participant-school corroboration and local archive check, one caveated draft was added as educational robotics coverage, not as a deployment or measured pilot. Keep the Horizont, Moldova feed-yield and other country watchlist limits explicit. Raw and triage files are local ignored artifacts (`candidates-cis-2026-12-05*`, `cis-triage-2026-12-05.json`).
 
 ## 8. Coverage reporting and closure
 
