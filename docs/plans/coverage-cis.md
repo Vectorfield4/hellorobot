@@ -71,6 +71,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [x] Gazeta.uz — `https://gazeta.uz/ru/rss/`
 - [x] Spot.uz — `https://spot.uz/ru/rss/`
 - [x] Kursiv Media Узбекистан — `https://uz.kursiv.media/feed/`
+- [x] Минэкономфин Узбекистана: Eco Drip Lux использует сварочных роботов KUKA; страница опубликована 2026-12-02. Дата проверена на первоисточнике, локальный архив проверен на дубль; черновик готов. Выпуск с 20 до 70 систем в день — сообщение министерства, независимое измерение не подтверждено.
 - [ ] статья: Yandex Lavka запускает рободоставку в Ташкенте до конца 2026 года
 - [ ] статья: Нацгвардия испытывает ROBOPATRUL в парках Ташкента
 - [ ] проверить IT Park и Центр технологий будущего в Нурафшане как источник регуляторики
@@ -136,13 +137,14 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | 1 | RU | Сбер: «Грин 2.0», «Юни», курьер | `https://www.ixbt.com/news/2026/11/26/roboty-vyxodiat-v-liudi-sber-predstavil-novogo-grina-akrobata-iuni-i-kurera.html` | ✅ статья в архиве |
 | 2 | RU | «Теледроид» на МКС | `https://tass.ru/kosmos/28349303` | ✅ статья в архиве |
 | 3 | KZ | правила беспилотных перевозок | `https://kz.kursiv.media/2026-11-27/rmnm-v-kazakhstane-zarabotali-pravila-dlya-bespilotnykh-avtomobiley` | ✅ статья в архиве |
-| 4 | UZ | Yandex Lavka: рободоставка в Ташкенте до конца 2026 | `https://uz.kursiv.media/2026-11-05/yandex-uzbekistan` | ⬜ к проверке: вышла ли доставка |
-| 5 | UZ | Нацгвардия: ROBOPATRUL для парков | `https://uz24.uz/ru/articles/za-poryadkom-v-parkax-tashkenta-mogut-nachat-sledit-roboti` | ⬜ к проверке: итоги тендера |
-| 6 | RU | ГОСТ на образовательную робототехнику | `https://ria.ru/20261119/gost-2132817173.html` | ⬜ не новость дня, только если появится продолжение |
-| 7 | AM | первая дистанционная операция «Славмед» | `https://armenpress.am/ru/article/1260690` | ⬜ фон/анализ, не новость |
-| 8 | BY | робототехника в Беларуси | нет свежего сюжета | ⬜ watchlist |
-| 9 | KG | робототехника в Кыргызстане | нет свежего сюжета | ⬜ watchlist |
-| 10 | AZ | робототехника в Азербайджане | нет свежего сюжета | ⬜ watchlist |
+| 4 | UZ | Eco Drip Lux: KUKA и заявленный рост выпуска с 20 до 70 систем в день | `https://gov.uz/oz/imv/news/view/255362` | готов черновик `articles/eco-drip-lux-kuka-irrigation-robots.ru.md`; цифра атрибутирована министерству, локальный архив проверен |
+| 5 | UZ | Yandex Lavka: рободоставка в Ташкенте до конца 2026 | `https://uz.kursiv.media/2026-11-05/yandex-uzbekistan` | ⬜ к проверке: вышла ли доставка |
+| 6 | UZ | Нацгвардия: ROBOPATRUL для парков | `https://uz24.uz/ru/articles/za-poryadkom-v-parkax-tashkenta-mogut-nachat-sledit-roboti` | ⬜ к проверке: итоги тендера |
+| 7 | RU | ГОСТ на образовательную робототехнику | `https://ria.ru/20261119/gost-2132817173.html` | ⬜ не новость дня, только если появится продолжение |
+| 8 | AM | первая дистанционная операция «Славмед» | `https://armenpress.am/ru/article/1260690` | ⬜ фон/анализ, не новость |
+| 9 | BY | робототехника в Беларуси | нет свежего сюжета | ⬜ watchlist |
+| 10 | KG | робототехника в Кыргызстане | нет свежего сюжета | ⬜ watchlist |
+| 11 | AZ | робототехника в Азербайджане | нет свежего сюжета | ⬜ watchlist |
 
 ## 6. Гейты перед статьёй
 
