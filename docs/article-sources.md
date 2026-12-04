@@ -158,6 +158,7 @@ way in, not RSS.
 | Ocado Group | no feed endpoint (`/feed/`, `/newsroom/feed/`, `/rss.xml` 404) |
 | Vecna Robotics, Business Wire | 200 with `application/rss+xml` but zero `<item>` elements |
 | GlobeNewswire "Robotics" subject | feed is valid but carries unrelated releases (health, auctions), not robotics |
+| CNI Agência de Notícias da Indústria (BR) | `noticias.portaldaindustria.com.br/feed/` returned HTTP 404 on 2026-12-04; use the official newsroom pages for manual checks, no feed added |
 
 ABB and KUKA have no feed, but both render their newsroom from a JSON API, so they
 are in `scripts/sources.json` as `json-list` (below).
