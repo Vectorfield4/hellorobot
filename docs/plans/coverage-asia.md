@@ -86,7 +86,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [x] Черновик `articles/telekom-malaysia-agibot-swancor-robotics.ru.md` готов; локальный story-dedupe gate пройден.
 - [x] Offline product audit found no suitable published item; do not attach the unrelated draft Spot listing or add a purchase block.
 - [x] Chin Hin robot-elevator deployment reported 2026-12-04; primary Mitsubishi release and two local reports agree on the operating installation. Local archive dedupe gate passes; the Russian draft remains for final editorial review. No matching product exists, so do not add a purchase block.
-- [ ] проверить MEIHA (Malaysia Embodied Intelligence & Humanoid Association) как источник
+- [x] MEIHA checked 2026-12-05: its dated specialist news page can surface Malaysia humanoid/embodied-AI leads, but articles summarize other sources. Keep it for manual discovery only; verify claims against linked originals. No RSS/Atom feed was verified, so it was not added to automated sources.
 
 ### Сингапур
 - [x] Tech in Asia — 403; CNA — 200, 0 записей в RSS
