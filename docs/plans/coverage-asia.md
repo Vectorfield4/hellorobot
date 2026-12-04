@@ -207,7 +207,7 @@ The regional discovery lane is now implemented. Candidate relevance, publisher r
 
 ## 7. Гейты
 
-- [ ] Японские и китайские ленты не конкурируют с англоязычными за один cap.
+- [x] Japanese/Chinese language feed is isolated from other languages and country runs: `asia-lane.mjs` selects only `ja`/`zh`; separate Dec 5 runs use distinct `sources.json` and `sources-regional.json` pools with independent caps.
 - [ ] Дата у HTML-лент подтверждается на странице статьи, а не по позиции.
 - [ ] Для Google News сначала раскрывается издатель, потом парсится тело.
 - [ ] Не писать статью из выставочного анонса без работающего продукта.
@@ -218,7 +218,7 @@ The regional discovery lane is now implemented. Candidate relevance, publisher r
 
 - [ ] у каждой из пяти стран «второго эшелона» (IN, MY, SG, TW, IL) есть хотя бы одна статья;
 - [x] `asia-lane` покрывает не только ja/zh, но и страновые запросы through the separate regional feed file;
-- [ ] доля Азии в архиве выше 40% (сейчас 32 из 111);
+- [ ] целевая доля Азии в архиве выше 40%; baseline на 2026-11-28 — 32 из 111 статей. Пересчитать с указанными периодом и знаменателем в марте 2027.
 - [x] Архивный `source_url` scan found no articles sourced directly from `news.google.com`; discovery links are not used as article sources.
 
 ## 9. Свежий прогон регионального lane (2026-12-04)
