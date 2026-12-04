@@ -1,0 +1,130 @@
+[
+  {
+    "name": "Google News (IN)",
+    "url": "https://news.google.com/rss/search?q=robotics+India&hl=en-IN&gl=IN&ceid=IN:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "IN",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (BR)",
+    "url": "https://news.google.com/rss/search?q=rob%C3%B3tica&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "type": "rss",
+    "lang": "pt",
+    "country": "BR",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (ZA)",
+    "url": "https://news.google.com/rss/search?q=robotics&hl=en-ZA&gl=ZA&ceid=ZA:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "ZA",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (AE)",
+    "url": "https://news.google.com/rss/search?q=robotics&hl=en-AE&gl=AE&ceid=AE:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "AE",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (SA)",
+    "url": "https://news.google.com/rss/search?q=robotics+Saudi&hl=en-SA&gl=SA&ceid=SA:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "SA",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (EG)",
+    "url": "https://news.google.com/rss/search?q=robotics&hl=en-EG&gl=EG&ceid=EG:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "EG",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (ET)",
+    "url": "https://news.google.com/rss/search?q=robotics&hl=en-ET&gl=ET&ceid=ET:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "ET",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (IR)",
+    "url": "https://news.google.com/rss/search?q=%D8%B1%D8%A8%D8%A7%D8%AA%DB%8C%DA%A9&hl=fa&gl=IR&ceid=IR:fa",
+    "type": "rss",
+    "lang": "fa",
+    "country": "IR",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (ID)",
+    "url": "https://news.google.com/rss/search?q=robotik&hl=id&gl=ID&ceid=ID:id",
+    "type": "rss",
+    "lang": "id",
+    "country": "ID",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (MY)",
+    "url": "https://news.google.com/rss/search?q=robotics&hl=en-MY&gl=MY&ceid=MY:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "MY",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (SG)",
+    "url": "https://news.google.com/rss/search?q=robotics&hl=en-SG&gl=SG&ceid=SG:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "SG",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (TW)",
+    "url": "https://news.google.com/rss/search?q=%E6%A9%9F%E5%99%A8%E4%BA%BA&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "type": "rss",
+    "lang": "zh",
+    "country": "TW",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (TH)",
+    "url": "https://news.google.com/rss/search?q=robotics&hl=en-TH&gl=TH&ceid=TH:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "TH",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (PH)",
+    "url": "https://news.google.com/rss/search?q=robotics&hl=en-PH&gl=PH&ceid=PH:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "PH",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (IL)",
+    "url": "https://news.google.com/rss/search?q=robotics&hl=en-IL&gl=IL&ceid=IL:en",
+    "type": "rss",
+    "lang": "en",
+    "country": "IL",
+    "weight": 0.9
+  },
+  {
+    "name": "Google News (TR)",
+    "url": "https://news.google.com/rss/search?q=robotik&hl=tr&gl=TR&ceid=TR:tr",
+    "type": "rss",
+    "lang": "tr",
+    "country": "TR",
+    "weight": 0.9
+  }
+]

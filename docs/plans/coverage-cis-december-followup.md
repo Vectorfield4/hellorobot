@@ -1,0 +1,20 @@
+# CIS coverage follow-up — December 2026 and Q1 2027
+
+## December
+
+- Record the 2026-12-04 six-country feed run in `docs/research/cis-lane-2026-12-04.md`.
+- Identify one primary source each for industrial or medical robotics in RU, BY, KZ and UZ; do not expand coverage with aggregator-only material.
+- Recheck Armenia and Moldova publishers for successful recent feeds. Keep Tajikistan and Turkmenistan on manual discovery until a source passes a recent-item check.
+- Review candidate country sources and story leads before adding them to `scripts/sources.json` or drafting.
+
+## Q1 2027
+
+- January: repair source coverage and rerun the six-country lane; record per-country usable story yield.
+- February: verify one industrial, education or medical robotics case from each country where primary evidence exists; draft only stories meeting the article source and uniqueness gates.
+- March: assess whether feed additions improve relevant story yield; prune sources that produce mostly unrelated or repeated items and set the next quarter's coverage priorities.
+
+## Acceptance
+
+- Feed changes have a recent-item and parsing check.
+- Candidate articles link directly to a publisher or primary source, pass duplicate checks, and meet the project's evidence threshold.
+- No story is published from this plan alone; normal editorial and publication gates still apply.

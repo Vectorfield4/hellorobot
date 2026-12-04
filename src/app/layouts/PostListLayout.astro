@@ -5,6 +5,7 @@ import BaseLayout from "./BaseLayout.astro";
 
 interface Props {
   title?: string;
+  description?: string;
   initialPosts: {
     id: string;
     slug: string;
@@ -21,6 +22,7 @@ interface Props {
 
 const {
   title = "Новости",
+  description = "\u041d\u043e\u0432\u043e\u0441\u0442\u0438 \u0440\u043e\u0431\u043e\u0442\u043e\u0442\u0435\u0445\u043d\u0438\u043a\u0438: \u0441\u0432\u0435\u0436\u0438\u0435 \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u044b \u0438 \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438.",
   initialPosts,
   totalPages,
   initialPage = 1,
@@ -28,7 +30,7 @@ const {
   paginated = false,
 } = Astro.props;
 ---
-<BaseLayout title={title}>
+<BaseLayout title={title} description={description}>
   <main style="padding: 2rem; max-width: 48rem; margin: 0 auto;">
     <slot name="heading"><NewsTitle as="h2" /></slot>
     <InfinitePosts

@@ -250,6 +250,11 @@ final class HelloRobot_Commerce_Plugin {
 			return self::error( 'product_not_found', 'Товар не найден.', 404 );
 		}
 
+		// Public order submissions may reference only products exposed by the catalog.
+		if ( 'publish' !== $product->get_status() ) {
+			return self::error( 'product_not_found', 'Товар не найден.', 404 );
+		}
+
 		if ( ! $product->is_type( 'simple' ) ) {
 			return self::error( 'unsupported_product_type', 'Заказ возможен только для простого товара.', 422 );
 		}

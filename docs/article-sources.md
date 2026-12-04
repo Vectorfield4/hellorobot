@@ -50,6 +50,7 @@ global mount, and `--sources` always names the file explicitly.
 | Kursiv Media Узбекистан (uz) | RSS | https://uz.kursiv.media/feed/ | ✅ |
 | 24.kg (kg) | RSS | https://24.kg/rss/ | ✅ |
 | Trend.az (az) | RSS | https://www.trend.az/rss/ | ✅ |
+| Moldpres (md) | RSS | https://moldpres.md/config/rss.php?lang=rus | ✅ (11 items on 2026-12-03; no robotics stories in sample) |
 
 ### СНГ: что проверено и что отвалилось
 
@@ -74,7 +75,8 @@ global mount, and `--sources` always names the file explicitly.
 RoboHunter (404/пустой канал), Hi-Tech Mail (404), Overclockers (404), BelTA
 (200, но 0 робототехники за прогон), Armrobotics.am (живой, но последняя запись
 января 2026), армянские и азербайджанские ленты Itel.am / ArmInfo / Mediamax /
-Azertag / Oxu.az (403/500 — WAF). Sputnik KZ/BY/KG/TJ отдают по 100 записей, но
+Azertag / Oxu.az (403/500 — WAF). Moldpres Russian RSS is reachable (11 items
+on 2026-12-03), but that sample had no robotics story. Sputnik KZ/BY/KG/TJ отдают по 100 записей, но
 это общий поток с военной повесткой, поэтому в список не добавлены.
 | Robotics 24/7 | HTML | https://www.robotics247.com/ | ❌ (нет RSS) |
 | KUKA | JSON API (`json-list`) | https://www.kuka.com/en-us/api/news/GetPublications | ✅ |

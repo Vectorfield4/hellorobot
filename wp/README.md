@@ -11,6 +11,17 @@ wp/
   README.md
 ```
 
+## Текущее состояние production (2026-12-04)
+
+Публичный health endpoint ответил HTTP 200: `hellorobot-commerce` 1.0.3,
+WooCommerce 11.2.1, RUB. Store API показывает 42 опубликованных simple-товара,
+но цена каждого сейчас равна 0 RUB. Витрина не показывает цены и предлагает
+уточнить стоимость у менеджера; подтвердите, что нулевые значения соответствуют
+этому сценарию. Маршруты витрины `/robots` и `/robots/hiwonder-spiderbot` на
+`https://hellorobot.ru` возвращают HTTP 200. CORS Store API и order preflight
+отвечают для настроенных доменов. Контролируемый заказ, COD и письмо администратора
+ещё не проверялись; используйте согласованный тестовый товар.
+
 ## Что делает плагин
 
 `POST /wp-json/hellorobot/v1/order` принимает заявку с формы, валидирует её, отсекает
@@ -51,9 +62,10 @@ mu-plugin: заголовок у файла есть, активация нуж�
 
 ## Если плагин не подключается
 
-На этом сайте WordPress числит плагин активным, но не подключает его файл: маршрутов нет,
-заголовков нет, ошибок тоже. При этом файл на диске целый (18849 байт / 564 строки).
-Обход — WPCode-сниппет `HR plugin loader` (PHP, Run Everywhere):
+До 2026-12-04 WordPress числил плагин активным, но не подключал его файл: маршрутов
+не было. Живая проверка 2026-12-04 подтвердила, что health и order routes отвечают.
+Если маршруты снова пропадут, сначала проверьте наличие `X-HR-Diag` и используйте
+WPCode-сниппет `HR plugin loader` (PHP, Run Everywhere):
 
 ```php
 $hr_file = WP_PLUGIN_DIR . '/hr-commerce/hellorobot-commerce.php';
@@ -153,7 +165,7 @@ curl -s -i -X OPTIONS https://hello-robot.ru/wp-json/hellorobot/v1/order \
 
 | Поле | Тип | Правило |
 |---|---|---|
-| `product_id` | int | id simple-товара, иначе 404 `product_not_found` |
+| `product_id` | int | published simple-товара, иначе 404 `product_not_found` |
 | `quantity` | int | 1..99, по умолчанию 1 |
 | `name` | string | 2..100 символов |
 | `phone` | string | `+7…`, `8…` или `7…`; 10 или 11 цифр; пробелы, скобки, дефисы; хранится как `+7XXXXXXXXXX` |

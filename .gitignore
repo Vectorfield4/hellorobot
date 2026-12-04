@@ -1,6 +1,7 @@
 node_modules/
 .opencode/
 dist/
+.data-service/
 *.tsbuildinfo
 candidates.json
 candidates.err

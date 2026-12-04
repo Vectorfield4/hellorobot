@@ -1,0 +1,105 @@
+﻿syntax = "proto3";
+
+package data.v1;
+
+service CatalogService {
+  rpc ListDatasets(ListDatasetsRequest) returns (ListDatasetsResponse);
+  rpc GetDatasetVersion(GetDatasetVersionRequest) returns (DatasetVersion);
+  rpc GetCurrentDatasetVersion(GetCurrentDatasetVersionRequest) returns (DatasetVersion);
+}
+
+service RawObjectService {
+  // The first message declares the object. Following messages contain bounded chunks.
+  rpc PutObject(stream PutObjectRequest) returns (PutObjectResponse);
+  rpc GetObject(GetObjectRequest) returns (stream ObjectChunk);
+  rpc GetCurrentObject(GetCurrentObjectRequest) returns (stream ObjectChunk);
+}
+
+service GeoDataService {
+  rpc ListFeatures(ListGeoFeaturesRequest) returns (ListGeoFeaturesResponse);
+}
+
+message Dataset {
+  string dataset_id = 1;
+  string name = 2;
+  string description = 3;
+  string current_version_id = 4;
+}
+
+message DatasetVersion {
+  string version_id = 1;
+  string dataset_id = 2;
+  string source_id = 3;
+  string schema_version = 4;
+  string sha256 = 5;
+  uint64 size_bytes = 6;
+  int64 retrieved_at_unix_ms = 7;
+  string media_type = 8;
+  string resource_path = 9;
+  string source_uri = 10;
+  string license_id = 11;
+  string geo_normalization_status = 12;
+  string geo_normalization_error = 13;
+  int64 current_checked_at_unix_ms = 14;
+}
+
+message ListDatasetsRequest {
+  uint32 page_size = 1;
+  string page_token = 2;
+  string dataset_prefix = 3;
+}
+message ListDatasetsResponse { repeated Dataset datasets = 1; string next_page_token = 2; }
+message GetDatasetVersionRequest { string version_id = 1; }
+message GetCurrentDatasetVersionRequest { string dataset_id = 1; }
+
+message PutObjectRequest {
+  oneof payload {
+    ObjectMetadata metadata = 1;
+    bytes chunk = 2;
+  }
+  uint64 sequence = 3;
+}
+message ObjectMetadata {
+  string dataset_id = 1;
+  string source_id = 2;
+  string schema_version = 3;
+  string media_type = 4;
+  string idempotency_key = 5;
+  string resource_path = 6;
+  string source_uri = 7;
+  string license_id = 8;
+  uint64 expected_size_bytes = 9;
+  string expected_sha256 = 10;
+}
+message PutObjectResponse { string version_id = 1; string sha256 = 2; uint64 size_bytes = 3; }
+message GetObjectRequest { string version_id = 1; }
+message GetCurrentObjectRequest { string dataset_id = 1; }
+message ObjectChunk { uint64 sequence = 1; bytes data = 2; }
+
+message ListGeoFeaturesRequest {
+  string dataset_id = 1;
+  uint32 page_size = 2;
+  string page_token = 3;
+}
+message GeoFeatureRecord {
+  string version_id = 1;
+  string dataset_id = 2;
+  uint64 ordinal = 3;
+  string feature_id = 4;
+  string region_id = 5;
+  string district_id = 6;
+  string layer = 7;
+  string name = 8;
+  string geometry_type = 9;
+  bytes geometry_json = 10;
+  bytes properties_json = 11;
+  double min_lon = 12;
+  double min_lat = 13;
+  double max_lon = 14;
+  double max_lat = 15;
+  bool has_bounds = 16;
+}
+message ListGeoFeaturesResponse {
+  repeated GeoFeatureRecord features = 1;
+  string next_page_token = 2;
+}

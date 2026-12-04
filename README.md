@@ -34,11 +34,11 @@ order form talk to WordPress at request time.
 
 | Route | What |
 |---|---|
-| `/products` | catalog grid, tag chips, live search |
-| `/products/<slug>` | product card, price, stock, order form, related products and articles |
-| `/products/tag/<tag>` | products by tag |
-| `/products/category/<name>` | products by category |
-| `/products/page/<n>` | catalog pagination |
+| `/robots` | catalog grid, tag chips, live search |
+| `/robots/<slug>` | product detail, price/availability, order form, related products and articles |
+| `/robots/tag/<tag>` | products by tag |
+| `/robots/category/<name>` | products by category |
+| `/robots/page/<n>` | catalog pagination |
 
 Products inherit the blog's tag vocabulary, so an article about humanoids shows humanoid
 robots under "Купить робота". Tag matching lives in `src/shared/config/productTags.ts`

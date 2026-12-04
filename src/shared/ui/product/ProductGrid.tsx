@@ -12,7 +12,8 @@ interface Props {
 const styles = stylex.create({
   grid: {
     display: "grid",
-    gridTemplateColumns: "repeat(auto-fill, minmax(15rem, 1fr))",
+    gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 15rem), 1fr))",
+    minWidth: 0,
     alignItems: "stretch",
     gap: tokens.spaceMd,
     margin: 0,

@@ -1,6 +1,6 @@
 {
   "name": "hellorobot",
-  "version": "1.14.10",
+  "version": "1.14.11",
   "private": true,
   "type": "module",
   "engines": {
@@ -8,7 +8,8 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "tsc -b && astro build",
+    "build": "tsc -b && node scripts/build-with-data-service.mjs",
+    "sync:data-service-proto": "node scripts/sync-data-service-proto.mjs",
     "preview": "astro preview",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -28,6 +29,8 @@
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.4",
     "@biomejs/biome": "^2",
+    "@grpc/grpc-js": "^1.14.7",
+    "@grpc/proto-loader": "^0.8.1",
     "@stylexjs/unplugin": "^0.19.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",

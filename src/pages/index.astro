@@ -14,7 +14,10 @@ const t = createT(astroDictRu);
 const posts = await getPosts();
 const totalPages = Math.ceil(posts.length / PAGE_SIZE);
 ---
-<BaseLayout title={t("home.title")}>
+<BaseLayout
+  title="Новости робототехники — hellorobot"
+  description="Свежие новости робототехники: разработки, исследования, промышленные внедрения и рынок роботов в России и мире."
+>
   <main style="padding: 2rem; max-width: 48rem; margin: 0 auto;">
     <div style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
       <Logo alt={t("home.title")} />
@@ -27,7 +30,7 @@ const totalPages = Math.ceil(posts.length / PAGE_SIZE);
       </nav>
     </div>
 
-    <NewsTitle as="h2" />
+    <NewsTitle as="h1" />
     <LatestPosts client:load first={5} knownSlugs={posts.map((p) => p.slug)} />
     <InfinitePosts client:visible initialPosts={posts.slice(0, PAGE_SIZE)} totalPages={totalPages} />
 

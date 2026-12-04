@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The Japanese/Chinese lane: a separate, capped pool for the feeds that cost double.
+// The Asian robotics lane: a separate, capped pool for high-cost language and country feeds.
 //
 // A run's dump is ~1 800 candidates, of which the ja/zh publishers are ~560. They
 // translate at roughly twice the tokens of an English item, so they must not be
@@ -16,6 +16,7 @@
 // metadata as `stillEmpty` rather than disappearing.
 //
 //   node scripts/asia-lane.mjs [--date 2026-10-27] [--cap 60]
+//   node scripts/asia-lane.mjs --sources scripts/sources-regional.json --countries IN,MY
 //
 // Output: docs/research/candidates-asia-<date>.json (the capped pool),
 // docs/research/candidates-asia-<date>.raw.json (the first, uncapped fetch),
@@ -33,7 +34,7 @@ import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { canonicalUrl, DEFAULT_UNDATED_CAP } from "./triage-candidates.mjs";
 
-/** The lane exists for these two languages; add a code here and nowhere else. */
+/** Default lane: Japanese and Chinese publishers. */
 export const ASIA_LANGS = new Set(["ja", "zh"]);
 
 /** The fetcher is shared code, mounted from the global skills repo. */
@@ -54,6 +55,15 @@ function today() {
 /** The ja/zh slice of a source list, in the order the list has them. */
 export function asiaSources(sources) {
   return sources.filter((source) => ASIA_LANGS.has(source.lang));
+}
+
+/** Select an explicit country slice while preserving source-list order. */
+export function countrySources(sources, countries) {
+  const selected = new Set(
+    countries.map((country) => country.trim().toUpperCase()).filter(Boolean),
+  );
+  if (selected.size === 0) throw new Error("--countries requires at least one country code");
+  return sources.filter((source) => selected.has(String(source.country ?? "").toUpperCase()));
 }
 
 function dayOf(date) {
@@ -228,9 +238,16 @@ export function run(argv = process.argv.slice(2), { runner = null } = {}) {
   mkdirSync(researchDir, { recursive: true });
 
   const sources = JSON.parse(readFileSync(sourcesPath, "utf8"));
-  const asia = asiaSources(sources);
+  const requestedCountries = flags.countries?.split(",") ?? null;
+  const asia = requestedCountries
+    ? countrySources(sources, requestedCountries)
+    : asiaSources(sources);
   if (asia.length === 0) {
-    console.log("no ja/zh sources in the list");
+    console.log(
+      requestedCountries
+        ? `no sources for countries: ${requestedCountries.join(", ")}`
+        : "no ja/zh sources in the list",
+    );
     return {
       date,
       items: [],
@@ -242,7 +259,9 @@ export function run(argv = process.argv.slice(2), { runner = null } = {}) {
     };
   }
 
-  console.log(`${asia.length} ja/zh sources in the lane`);
+  console.log(
+    `${asia.length} sources in the lane${requestedCountries ? ` (${requestedCountries.join(", ")})` : " (ja/zh)"}`,
+  );
   const lane = fetchLane(asia, runner ?? defaultRunner({ researchDir, date }));
   const capped = capCandidates(lane.items, { cap });
 
@@ -256,6 +275,7 @@ export function run(argv = process.argv.slice(2), { runner = null } = {}) {
         date,
         cap,
         lane: asia.map((source) => source.name),
+        countries: [...new Set(asia.map((source) => source.country).filter(Boolean))].sort(),
         fetched: lane.items.length,
         kept: capped.items.length,
         dropped: capped.dropped,

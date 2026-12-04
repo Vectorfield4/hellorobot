@@ -1,6 +1,6 @@
 # WooCommerce: каталог, заказ, связка с новостями
 
-Статус: реализовано на фронте, ждёт WooCommerce на бэкенде.
+Статус: локальная и live storefront реализации доступны; базовые API-проверки проходят, но контролируемый заказ и письма ещё не проверены.
 Ветка: `feat/woocommerce`.
 
 ## Цель
@@ -18,7 +18,7 @@
 | Чтение каталога | WooCommerce Store API, без ключей, на этапе билда |
 | Поиск | живой Store API из браузера + фолбэк на индекс, собранный на билде |
 | Заказ | свой REST-эндпоинт на WP (`mu-plugin`) → `wc_create_order()` |
-| URL | `/products/<slug>`, `/products/tag/<tag>`, `/products/category/<slug>` |
+| URL | `/robots/<slug>`, `/robots/tag/<tag>`, `/robots/category/<category>` |
 | Товары в контенте | блок «Купить робота»: авто по тегам + маркер в тексте поста |
 | Поля заказа | имя, телефон, почта, комментарий, согласие на обработку ПД |
 | Нет в наличии | показывать «под заказ», кнопка заказа работает |
@@ -27,7 +27,7 @@
 ## Ограничения среды
 
 - Деплой — статический FTP (`dist/`), серверного рантайма нет.
-- WooCommerce на `hello-robot.ru` ставит пользователь; до этого каталог работает на фикстурах.
+- WooCommerce установлен на `hello-robot.ru`; статический каталог размещён на `hellorobot.ru`.
 - Store API кросс-доменно режет CORS на запись и на PII: нужен фильтр
   `allowed_http_origins` для `https://hellorobot.ru` (входит в mu-plugin).
 - Слаги русских тегов в WP закодированы в проценты → связка товар ↔ статья по
@@ -57,10 +57,10 @@
 - `api/store.ts` (билд, Node), `api/storeClient.ts` (браузер, поиск), `lib/price.ts`,
   `lib/wooProduct.ts`, `data/products.ts`, `config/productTags.ts`.
 
-### D. Страницы каталога (`src/pages/products/`, `src/shared/ui/product/`)
+### D. Страницы каталога (`src/pages/robots/`, `src/shared/ui/product/`)
 
-- `/products`, `/products/[slug]`, `/products/tag/[tag]`, `/products/category/[slug]`,
-  `/products/page/[n]` + JSON-эндпоинт для подгрузки.
+- `/robots`, `/robots/[slug]`, `/robots/tag/[tag]`, `/robots/category/[category]`,
+  `/robots/page/[n]` + JSON-эндпоинт для подгрузки.
 - `ProductCard`, `ProductGrid`, `ProductPrice`, `StockBadge`, `ProductGallery`, `ProductSearch`.
 
 ### E. Форма заказа (`src/shared/ui/order/`, `src/shared/data/orders.ts`)
@@ -79,8 +79,17 @@
 `npm run lint`, `npm run test`, `npm run build`; после установки WooCommerce —
 `curl` заказа в тестовом режиме и проверка, что заказ виден в WooCommerce.
 
-## Предусловия на стороне пользователя
+## Живая проверка 2026-12-04
 
-1. Установить WooCommerce, включить оплату «Оплата при получении» (или «Ожидание оплаты»).
-2. Загрузить `wp/mu-plugins/hellorobot-commerce.php`.
-3. Создать WC REST-ключи (read/write) → `HELLOROBOT_WC_KEY` / `HELLOROBOT_WC_SECRET`.
+- `https://hello-robot.ru/wp-json/hellorobot/v1/health` вернул HTTP 200: плагин `hellorobot-commerce` версии 1.0.3 загружен, WooCommerce 11.2.1, валюта RUB.
+- Store API вернул 42 товара. Все 42 опубликованы как simple, но поле цены у каждого равно `0` RUB. Публичный список помечает их доступными для покупки. Карточка товара не показывает цену и говорит, что стоимость сообщает менеджер; нужно подтвердить, что нулевые значения WooCommerce согласованы с этим сценарием.
+- CORS чтение Store API проверено с `https://hellorobot.ru`, `https://hello-robot.ru` и их `www`-вариантами; разрешённые origins отражаются в ответе. `OPTIONS` для order endpoint ответил HTTP 200 с разрешёнными `POST` и `Content-Type`.
+- В Astro-домене `https://hellorobot.ru` `/robots` и `/robots/hiwonder-spiderbot` возвращают HTTP 200 и meta description; карточки содержат рабочую форму заявки, ссылку в каталог и related story links. Старый путь `/products` не используется.
+- Тестовый заказ не отправлялся: в рабочем каталоге нет выделенного безопасного тестового товара. Для закрытия нужно подтвердить, что нулевые цены ожидаемы для заявки без онлайн-оплаты, проверить COD/почтовые настройки и выполнить заказ на согласованном тестовом товаре.
+
+## Состояние production и оставшиеся настройки
+
+1. Установка WooCommerce и загрузка плагина подтверждены health endpoint; COD и письмо администратору ещё не проверены.
+2. Цена всех опубликованных товаров в Store API равна 0 RUB. Интерфейс скрывает цену и предлагает уточнить её у менеджера; требуется подтвердить, что это ожидаемо для создаваемого заказа.
+3. Импорт через `scripts/products.mjs` требует WC REST-ключей read/write (`HELLOROBOT_WC_KEY` / `HELLOROBOT_WC_SECRET`); проверка доступности этих ключей остаётся отдельной задачей.
+4. Для controlled order нужен согласованный безопасный товар; текущий каталог не помечает тестовый товар.

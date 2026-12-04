@@ -1,4 +1,5 @@
 import { writeFile } from "node:fs/promises";
+import path from "node:path";
 import react from "@astrojs/react";
 import sitemap from "@astrojs/sitemap";
 import stylex from "@stylexjs/unplugin/vite";
@@ -60,6 +61,22 @@ export default defineConfig({
     resolve: {
       alias: {
         "@": new URL("./src", import.meta.url).pathname,
+        ...(process.env.DATA_SERVICE_SNAPSHOT_DIR
+          ? {
+              [path.resolve("scripts/sources.json")]: path.resolve(
+                process.env.DATA_SERVICE_SNAPSHOT_DIR,
+                "sources.json",
+              ),
+              [path.resolve("src/shared/data/posts.snapshot.json")]: path.resolve(
+                process.env.DATA_SERVICE_SNAPSHOT_DIR,
+                "posts.snapshot.json",
+              ),
+              [path.resolve("src/shared/data/products.snapshot.json")]: path.resolve(
+                process.env.DATA_SERVICE_SNAPSHOT_DIR,
+                "products.snapshot.json",
+              ),
+            }
+          : {}),
       },
     },
   },

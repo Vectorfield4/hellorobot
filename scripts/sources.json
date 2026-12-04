@@ -600,5 +600,13 @@
     "lang": "ru",
     "country": "AZ",
     "weight": 0.7
+  },
+  {
+    "name": "Moldpres (RSS, ru)",
+    "url": "https://moldpres.md/config/rss.php?lang=rus",
+    "type": "rss",
+    "lang": "ru",
+    "country": "MD",
+    "weight": 0.55
   }
 ]

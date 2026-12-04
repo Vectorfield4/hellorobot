@@ -5,4 +5,4 @@ interface Props {
 const { as = "h2" } = Astro.props;
 const Tag = as;
 ---
-<Tag>Новости</Tag>
+<Tag>{as === "h1" ? "Новости робототехники" : "Новости"}</Tag>
