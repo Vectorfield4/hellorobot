@@ -64,6 +64,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [x] 2 статьи
 - [ ] проверить Hyundai/Atlas, Rainbow Robotics, Doosan как источники кейсов
 - [ ] следующий сюжет: внедрение, а не демонстрация
+- [x] 2026-12-03/04: черновик `articles/seoul-hanyang-ai-snow-removal-robot-research.ru.md` по официальному сообщению Сеульской корпорации и подтверждению Yonhap/Newsis. Совместный R&D-проект получил 900 млн вон; площадки только рассматриваются, прототипа, полевого пилота и измеренных результатов пока нет. Статус deployment-coverage не закрывает; после заявленного на 7 декабря соглашения проверить, состоялось ли оно.
 
 ### Вьетнам
 - [x] EVS Robot — `https://www.evsint.com/feed`
@@ -199,6 +200,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | 19 | CN | Распоряжение №63: экспортные лицензии на часть шагающих роботов и профильные технологии | `https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_c1ff61da60e54900b03d5f80359d4e50.html` | источник датирован 2026-11-30; AP независимо описывает критерии и позиции Unitree/UBTech; черновик `articles/china-legged-robot-export-controls.ru.md` уточняет, что это лицензирование определённых категорий, а не общий запрет; вступает в силу 2026-12-29 |
 | 20 | JP | Проверка гуманоидов AGIBOT для офисных и будущих логистических задач Mitsubishi Estate | `https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot` | дата источника 2026-12-02; черновик `articles/mitsubishi-estate-agibot-humanoid-cargo-pilot.ru.md`; текущий этап идёт в офисе, складская фаза запланирована, измеренных результатов пока нет |
 | 21 | CN | Совместное предприятие CNPC и Unitree для R&D в области роботов и нефтегазовых применений | `https://www.xiongan.gov.cn/20261202/8bcdc6fa225e41b8ac030b4adc55f86c.html` | регистрация подтверждается SAMR и Beijing News; черновик `articles/cnpc-unitree-xiongan-joint-venture.ru.md`; публикация фиксирует план исследований, не действующее внедрение или измеренный пилот |
+| 22 | KR | Seoul Facilities Corporation и Hanyang University: совместная разработка AI-робота для уборки снега | `https://www.sisul.or.kr/open_content/main/bbs/bbsMsgDetail.do?bcd=report&msg_seq=1017` | страница учреждения датирована 2026-12-03, текст и Yonhap — 2026-12-04; 900 млн вон господдержки подтверждены Newsis; черновик отмечает, что площадки лишь рассматриваются и результатов пилота нет; подписать соглашение планировали 7 декабря |
 
 ## 6. Что улучшить в `asia-lane`
 
