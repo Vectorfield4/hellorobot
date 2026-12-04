@@ -194,6 +194,8 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | 15 | TR | MCBÜ Hafsa Sultan Hospital: 100 роботических операций за восемь месяцев | `https://www.haberler.com/saglik/hafsa-sultan-hastanesi-robotik-cerrahide-8-ayda-20491324-haberi/` | Haberler / İHA, 2026-12-04; четыре клинических направления, план добавить торакальную хирургию. Черновик `articles/turkey-hafsa-sultan-100-robotic-operations.ru.md` прошёл архивную дедупликацию; клинический эффект не выводится из числа случаев |
 | 16 | IN | AIIMS Delhi: робот-ассистированная DBS при болезни Паркинсона | `https://indianexpress.com/article/cities/delhi/parkinsons-handbrake-how-aiims-surgeons-used-ai-to-map-the-brains-faulty-signals-10982941/` | 2026-11-29; PTI / ThePrint (Nov 28) и The Tribune (Nov 29) corroborate. Local event dedupe passed; draft `articles/aiims-robotic-guided-dbs-parkinsons-india.ru.md` attributes the national-first claim and does not infer better outcomes |
 
+| 17 | SG | HF Helios AI: заказ на данные для обучения строительных роботов | `https://www.prnewswire.com/news-releases/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us3-0-million-robot-training-data-agreement-302957906.html` | черновик `articles/hf-helios-construction-robot-training-data-order-singapore.ru.md`; первый этап $1 млн зависит от поставки и приёмки, последующие $2 млн не гарантированы; внедрение роботов не заявлено |
+
 ## 6. Что улучшить в `asia-lane`
 
 The base language lane in `scripts/asia-lane.mjs` uses `lang: ja|zh` for Japan and China. The separate country-scoped regional lane is implemented and its current status is recorded below:
