@@ -21,7 +21,7 @@ Manual primary source added 2026-12-05: СТВ's original Horizont robotics repo
 
 Manual discovery sources added 2026-12-05: Media-Polesye's local reporting on two robotic BELAZ haul trucks at the Sitnitskoye test site (2026-10-27), https://media-polesye.com/news/pod-mikashevichami-ispytyvayut-robotizirovannye-belazy/; and BELAZ's official Telegram channel, https://t.me/s/belazplant/220. These are Q1 follow-up sources, not fresh December candidates. No verified RSS feed or parser was found; do not add them to automated feeds without a live probe.
 
-Manual Taiwan primary source added 2026-12-05: Precision Machinery Research & Development Center (PMC), https://www.pmc.org.tw/tw/news/show.aspx?kind=15&num=2662. Its Dec 3 report documents the 和技精密 robotic roll-loading project; the article body and on-page date passed a live probe, but no feed or listing parser was verified. Keep it manual until an automated source is tested for fresh, relevant yield.
+Manual Taiwan primary source added 2026-12-05: Precision Machinery Research & Development Center (PMC), https://www.pmc.org.tw/tw/news/show.aspx?kind=15&num=2662. Its Dec 3 report documents the 和技精密 robotic roll-loading project; the article body and on-page date passed a live probe. PMC's current `kind=15` listing at https://www.pmc.org.tw/tw/news/index.aspx?kind=15 surfaces Nov 27 and Nov 20 items but not this report, and no feed or listing parser was verified. Keep the direct article manual until an automated source is tested for fresh, relevant yield.
 
 | Source | Type | URL | Parsing set up |
 |---|---|---|---|
