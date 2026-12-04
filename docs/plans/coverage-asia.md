@@ -75,7 +75,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [ ] Inc42 — 200, 24 записи, 0 роботов в окне
 - [ ] Analytics India Magazine — 200, 50 записей, 1 робот
 - [ ] The Hindu Tech, Economic Times — 200, 0 роботов в окне
-- [ ] Google News IN: `q=robotics+India`, `hl=en-IN`, `gl=IN` — 200, 100 записей
+- [x] Google News IN: `q=robotics+India`, `hl=en-IN`, `gl=IN` — 200, 100 записей в первичном probe; 100 кандидатов в сыром прогоне 2026-12-05.
 - [x] сюжет: Humyn Labs — $47 млн на данные для роботов (18.11.2026)
 - [x] сюжет проверен 2026-12-04: Mehta Family Foundation и несколько IIT планируют нарастить академическую вместимость примерно на 6 000 студентов за 8–10 лет; около 5 000 мест относятся к Robotics / Physical AI, 1 000 — к космическим технологиям. Первые наборы ожидаются в 2027 году. Не выдавать план за уже открытые места или действующую программу конкретного IIT.
 - [x] 2026-12-05: AIIMS Delhi performed robot-guided DBS for Parkinson's on Nov 25. Indian Express (Nov 29), PTI/ThePrint (Nov 28) and The Tribune (Nov 29) report the procedure and workshop; local archive search found no matching event. Draft `articles/aiims-robotic-guided-dbs-parkinsons-india.ru.md` keeps the "first in India" wording attributed to PTI and makes no claim of improved long-term outcomes.
@@ -117,7 +117,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 
 ### Филиппины
 - [ ] Rappler — 200, 10 записей, 0 роботов
-- [ ] Google News PH — 200, 100 записей
+- [x] Google News PH — 200, 100 записей в первичном probe; 17 кандидатов в сыром прогоне 2026-12-05.
 - [x] свежий первичный источник найден 2026-12-04: DOST-PCHRD опубликовал 3 декабря policy brief о LISA, логистическом роботе для больниц. Результаты 98% / 95% относятся только к симулированным сценариям; документ рекомендует контролируемые пилоты и прямо не подтверждает работу в обычных условиях больницы.
 - [x] Local archive dedupe found no matching story. Keep the LISA brief in observation because its performance figures are simulated and no routine deployment is established.
 
