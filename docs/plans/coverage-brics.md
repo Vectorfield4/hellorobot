@@ -77,6 +77,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [x] Google News IN: `q=robotics+India`, `hl=en-IN`, `gl=IN` — 200, 100 записей; региональный прогон 2026-12-04 выполнен
 - [x] сюжет: Humyn Labs привлекла $47 млн на данные для роботов (18.11.2026)
 - [x] сюжет проверен: Mehta Family Foundation и несколько IIT планируют около 6 000 мест на горизонте 8–10 лет (5 000 Robotics / Physical AI, 1 000 space tech), с первыми наборами с 2027 года; institute-level allocations пока не названы. Общая заметка и источники — `docs/plans/coverage-asia.md`, раздел India follow-up (2026-12-04). Не создавать отдельную копию статьи для БРИКС.
+- [x] наблюдение, 2026-12-02: NSE filing Patil Automation сообщает о заказе дочерней MII Robotics на ₹9.40 crore за автоматические роботизированные линии, включая сварку наконечника артиллерийского снаряда; исполнение до марта 2027. Покупатель указан только как Indian Mid-Size Company. Локальный архив не содержит совпадения. Это заказ с будущей поставкой, не внедрение или измеренный пилот; черновик не создавать до подтверждения поставки и раскрытия достаточного контекста заказчика.
 - [ ] статья: Humyn Labs — в очереди
 
 ### Китай
@@ -183,6 +184,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | 10 | EG/ET/IR | локальные кейсы | нет | ⬜ watchlist |
 | 11 | UZ (партнёр) | Eco Drip Lux: сварочные роботы KUKA и рост выпуска систем полива по данным министерства | `https://gov.uz/oz/imv/news/view/255362` | готов черновик в CIS-очереди; цифра атрибутирована источнику, отдельную копию для БРИКС не создавать |
 | 12 | RU | роботизированный склад ТЕХНОНИКОЛЬ в Серпухове начал работу 1 декабря; целевые метрики компании не представлены как достигнутые | `https://mii.mosreg.ru/sobytiya/novosti-ministerstva/robotizaciya-sklada-v-podmoskove-pozvolit-uvelichit-proizvoditelnost-truda-v-2-5-raza` | единый черновик в CIS-очереди; локальный архив проверен, отдельную копию не создавать |
+| 13 | IN | Patil Automation / MII Robotics: заказ на роботизированную линию сварки артиллерийского снаряда, ₹9.40 crore, срок до марта 2027 | `https://nsearchives.nseindia.com/corporate/PAL_02122026133340_PO_order_Intimation_PAL.pdf` | наблюдение; buyer назван только как Indian Mid-Size Company, поставка ещё впереди, черновик не создавать |
 
 ## 6. Гейты
 
