@@ -273,6 +273,10 @@ The deployment is 17 days old as of this search. Focused searches found no newer
 
 The offline product audit found no suitable published product for this story. `медицина`, `Индонезия` and `хирургические роботы` have no product match; the only match for broad `робототехника` is a draft Boston Dynamics Spot listing, which is unrelated to surgical robotics. Do not attach that product or add a purchase block. Keep the article as a draft for editorial review.
 
+## Regional rerun (2026-12-06)
+
+All nine country feeds (IN, MY, SG, TW, TH, ID, PH, IL, TR) returned 595 items; cap 60, no retries. Triage left 53 story clusters, 59 dated within Nov 30–Dec 6, 3 archive matches, and 40 shortlisted. Manual cross-run/event checks confirmed that the Turkish report of 100 MCBÜ robot-assisted operations repeats the Dec 4 Hafsa Sultan draft, and the AIIMS result repeats the Dec 5 India draft. The fresh ARDIA/WEGO MoU reports planned training centres for 2027 and local manufacturing for 2028; the source describes plans, not an active deployment, so keep it on watch. Sidrap's award report mentions a school robotics programme but gives no deployment detail or outcomes. No new draft passed the local-event and evidence gates. No source-list change was warranted by this run. Local candidates and triage remain ignored artifacts under `docs/research/candidates-asia-2026-12-06*` and `docs/research/asia-triage-2026-12-06.json`.
+
 ## Japanese / Chinese language-lane baseline (2026-12-05)
 
 The separate `ja`/`zh` run fetched 558 items, retained 60 under the cap, and needed no retries. Triage produced 58 story clusters; 10 matched the local published archive and 40 entered the shortlist. No new draft was selected. A raw-pool Iris Ohyama / NTT West joint-validation lead resolves to the [NTT West primary release](https://www.ntt-west.co.jp/news/2611/261116a.html), dated Nov 16 on the source page. Its date is outside the Nov 29–Dec 5 freshness window, so keep it as a watch lead only. This baseline does not close the January repeat-run item. Local run data is ignored under `docs/research/candidates-ja-zh-2026-12-05*` and `docs/research/ja-zh-triage-2026-12-05.json`.
