@@ -118,8 +118,9 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [x] Google News AE: `q=robotics`, `hl=en-AE`, `gl=AE` — 200, 100 записей; региональный прогон 2026-12-04 выполнен
 - [x] сюжет: Dubai Police показала роботизированные патрули (20.11.2026)
 - [x] сюжет: Lunate запустила ETF на 41 компанию по робототехнике (19.11.2026)
-- [ ] сюжет: GITEX World RobotiX, 8–11 декабря 2026, Дубай — календарь
-- [ ] статья: Dubai Police — в очереди
+- [x] календарь проверен 2026-12-05 по официальной странице GITEX World RobotiX: 8–11 декабря 2026; до выставки не писать анонс, после неё проверять только подтверждённые новые внедрения и результаты.
+- [x] статья Dubai Police не готовится по текущему лиду: Gulf News датирует показ 20 ноября и описывает робот-патруль DPR02 как связанный с оперативным центром; сюжет старше семидневного окна, поэтому оставить в наблюдении и искать свежую первичную публикацию.
+- [x] Lunate ROBOTS ETF: первичный анонс от 17 ноября и ADX указывают запланированный листинг 8 декабря; до фактической даты оставить в календарном наблюдении, не считать внедрением робота и не готовить статью по анонсу.
 
 ### Индонезия
 - [x] Katadata — 200, 25 записей, 0 роботов; Tek.id — 200, 0 записей
@@ -173,11 +174,11 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 
 | # | Страна | Сюжет | Первоисточник | Статус |
 |---|---|---|---|---|
-| 1 | ZA | Lupa Robotics: $1,67 млн на данные о ловкости | `https://techcabal.com/2026/11/23/lupa-robotics-1-67-million-seed-raise` | ⚠ черновик устарел; требуется проверка географии и инвесторов |
+| 1 | ZA | Lupa Robotics: $1,67 млн на данные о ловкости | `https://techcabal.com/2026/11/23/lupa-robotics-1-67-million-seed-raise` | ⚠ черновик устарел; вне 7-дневного окна и не засчитывается в покрытие; остаются открытыми проверки географии и ведущего инвестора |
 | 2 | IN | Humyn Labs: $47 млн на данные для роботов | `https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/` | наблюдение: материал от 18.11 старше 7-дневного окна; финансирование и сбор данных не являются внедрением робота |
-| 3 | AE | Dubai Police: роботизированные патрули | `https://gulfnews.com/uae/dubai/dubai-police-showcases-smart-traffic-and-robotic-patrol-technology-1.500754923` | ⬜ к статье |
-| 4 | AE | Lunate: ETF на робототехнику | `https://en.aletihad.ae/news/business/4707113/lunate-s-latest-etf-offers-exposure-to-41-companies-relevant` | ⬜ к статье |
-| 5 | AE | GITEX World RobotiX, 8–11 декабря | `https://mena.entrepreneur.com/business-news/gitex-global-to-debut-world-robotix-with-humanoids-exoskeletons-and-industrial-robots-in-dubai` | ⬜ календарь |
+| 3 | AE | Dubai Police: роботизированные патрули | `https://gulfnews.com/uae/dubai/dubai-police-showcases-smart-traffic-and-robotic-patrol-technology-1.500754923` | наблюдение: Gulf News, 20.11.2026; DPR02 описан как связанный с оперативным центром, но сюжет вне 7-дневного окна; нужен свежий первичный факт |
+| 4 | AE | Lunate: ETF на робототехнику | `https://en.aletihad.ae/news/business/4707113/lunate-s-latest-etf-offers-exposure-to-41-companies-relevant` | календарное наблюдение: листинг назначен на 08.12.2026 по данным ADX; проверить факт после даты, не считать внедрением робота |
+| 5 | AE | GITEX World RobotiX, 8–11 декабря | `https://www.gitex.com/robotix` | календарь подтверждён официальной страницей; после события проверить реальные демонстрации и внедрения, не писать по анонсу |
 | 6 | IN | IIT / Mehta Family Foundation: план 6 000 мест в робототехнике и смежных программах | `https://mehtafamilyfoundation.org/mehta-family-foundation-announces-initiative-to-build-indias-next-generation-of-talent-in-robotics-physical-ai-and-space-technology/` | 🟨 подтверждено; local archive dedupe перед локальным черновиком |
 | 7 | BR | робототехника в Бразилии | нет проверенного первоисточника | ⬜ искать |
 | 8 | ID | робототехника в Индонезии | нет проверенного первоисточника | ⬜ искать |
@@ -220,6 +221,10 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 ### Региональный прогон 2026-12-05
 
 Nine BRICS country feeds returned 589 items on the first pass; Egypt recovered after one retry. The cap retained 60; triage produced 44 story clusters, 47 entries in the seven-day window, one local archive match and 40 shortlisted leads. No new candidate cleared the local-source and deployment gates. The Brazilian Kit Candango lead is not a confirmed distribution: [UnB's Nov 11 report](https://noticias.unb.br/pesquisas-estudos-e-projetos/8901-robos-desenvolvidos-na-unb-sao-exibidos-em-missao-academica-na-china) described 200 kits as a planned goal, and [Cientificar's Dec 1 agenda](https://cientificar.com.br/agenda/entrega-kit-candango-robotica-unb/) announced a scheduled ceremony, but no post-event delivery confirmation was found. Keep it on observation; do not draft or count it as deployed. The AIIMS DBS story is cross-listed in row 18 and has one shared Asia draft.
+
+### Backlog review (2026-12-05)
+
+Dubai Police's DPR02 patrol story is dated Nov 20 and describes an exhibition/showcase, so it remains outside the seven-day window even though Gulf News says the robot is linked to police operations rooms. Lunate's primary announcement and ADX listing page place the ETF first trading day on Dec 8; keep it as a dated watch item, not an operating robot story. The official GITEX page confirms World RobotiX on Dec 8–11; after the event, review actual demonstrations or deployments against primary evidence rather than writing from the preview. Lupa Robotics remains a stale draft and does not count as South African coverage while company geography and lead investor are unresolved.
 
 ### Проверка статуса черновика Lupa
 
