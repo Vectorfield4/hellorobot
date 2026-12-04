@@ -111,6 +111,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [x] Katadata — 200, 25 записей, 0 роботов; Tek.id — 200, 0 записей.
 - [x] Google News ID: `q=robotik`, `hl=id`, `gl=ID` — 200, 100 записей; региональный прогон 2026-12-04 выполнен.
 - [x] Primaya сообщила о применении SHURUI у шести пациентов; Warta Ekonomi подтверждает число и разбивку случаев, а октябрьский релиз Primaya — установку системы. Черновик проходит локальный story-dedupe gate; клиническое превосходство не заявляется.
+- [x] Срез 2026-12-04: Минздрав Индонезии сообщил, что da Vinci 5 установлена в центре Harapan Kita и стала первой установкой этой модели в Юго-Восточной Азии; Секретариат кабинета министров подтверждает использование системы в новом корпусе. Даты сообщений проверены на страницах источников; локальный архив не содержит совпадения. Черновик `articles/indonesia-harapan-kita-da-vinci-5.ru.md` фиксирует именно установку и не утверждает, что операции на da Vinci 5 уже проводились.
 - [ ] низкий приоритет для новых запусков до появления свежего промышленного кейса (пересечение с БРИКС)
 
 ### Филиппины
@@ -185,6 +186,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | 11 | IN | IIT / Mehta Family Foundation: план Robotics и Physical AI | `https://mehtafamilyfoundation.org/mehta-family-foundation-announces-initiative-to-build-indias-next-generation-of-talent-in-robotics-physical-ai-and-space-technology/` | local archive has no match; keep the multi-year education plan in observation, not as an operating deployment
 | 12 | PH | DOST-PCHRD: исследование LISA и рекомендации по пилотам в больницах | `https://www.pchrd.dost.gov.ph/wp-content/uploads/2026/12/GUIDING-THE-USE-OF-SERVICE-ROBOTS-IN-PHILIPPINE-HOSPITALS-POLICY-RECOMMENDATIONS-FROM-THE-LISA-ROBOT-PROJECT.pdf` | local archive has no match; keep simulated results in observation, not as routine hospital performance
 | 13 | MY | робот Keenon вызывает лифты Menara Chin Hin | `https://www.thestar.com.my/business/business-news/2026/12/04/chin-hin-group-property-deploys-autonomous-delivery-robot-at-headquarters` | черновик готов, локальный dedupe gate пройден; Mitsubishi подтверждает установку, широкая услуга планируется на апрель 2027 |
+| 14 | ID | установка da Vinci 5 в центре Harapan Kita, первая в Юго-Восточной Азии | `https://www.kemkes.go.id/eng/presiden-prabowo-resmikan-gedung-harapan-kitatokushukai-perkuat-layanan-jantung-berteknologi-modern`; подтверждение: `https://setkab.go.id/en/president-prabowo-inaugurates-harapan-kita-tokushukai-building-strengthening-national-cardiac-healthcare-services/` | черновик `articles/indonesia-harapan-kita-da-vinci-5.ru.md`; два правительственных источника подтверждают установку, операции на этой системе не заявлены |
 
 ## 6. Что улучшить в `asia-lane`
 
