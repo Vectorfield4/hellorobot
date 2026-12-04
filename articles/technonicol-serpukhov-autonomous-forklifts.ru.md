@@ -3,7 +3,7 @@ title: "На заводе ТЕХНОНИКОЛЬ в Серпухове зара�
 slug: technonicol-serpukhov-autonomous-forklifts
 date: 2026-12-01
 tags: ["робототехника", "промышленность", "Россия", "логистика"]
-source_url: https://mii.mosreg.ru/sobytiya/novosti-ministerstva/robotizaciya-sklada-v-podmoskove-pozvolit-uvelichit-proizvoditelnost-truda-v-2-5-raza
+source_url: https://www.tn.ru/about/press/news/na-zavode-steklovolokna-tekhnonikol-v-serpukhove-zapustili-bespilotnye-pogruzchiki/
 status: draft
 ---
 
@@ -17,4 +17,4 @@ status: draft
 
 Представитель ТЕХНОНИКОЛЬ сказала, что компания будет тестировать систему в разных эксплуатационных сценариях и при разной погоде. В опубликованном сообщении также указаны целевые коэффициент отказоустойчивости 0,98 и доступность оборудования не менее 99%. Это заявленные параметры системы, а не приведённая статистика её работы на площадке.
 
-Источник: [Министерство инвестиций, промышленности и науки Московской области, 1 декабря 2026 года](https://mii.mosreg.ru/sobytiya/novosti-ministerstva/robotizaciya-sklada-v-podmoskove-pozvolit-uvelichit-proizvoditelnost-truda-v-2-5-raza).
+Источники: [ТЕХНОНИКОЛЬ, 3 декабря 2026 года](https://www.tn.ru/about/press/news/na-zavode-steklovolokna-tekhnonikol-v-serpukhove-zapustili-bespilotnye-pogruzchiki/); [Министерство инвестиций, промышленности и науки Московской области, 1 декабря 2026 года](https://mii.mosreg.ru/sobytiya/novosti-ministerstva/robotizaciya-sklada-v-podmoskove-pozvolit-uvelichit-proizvoditelnost-truda-v-2-5-raza).

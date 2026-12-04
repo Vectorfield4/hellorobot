@@ -183,7 +183,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | 9 | SA | робототехника в Саудовской Аравии | нет проверенного первоисточника | ⬜ искать |
 | 10 | EG/ET/IR | локальные кейсы | нет | ⬜ watchlist |
 | 11 | UZ (партнёр) | Eco Drip Lux: сварочные роботы KUKA и рост выпуска систем полива по данным министерства | `https://gov.uz/oz/imv/news/view/255362` | готов черновик в CIS-очереди; цифра атрибутирована источнику, отдельную копию для БРИКС не создавать |
-| 12 | RU | роботизированный склад ТЕХНОНИКОЛЬ в Серпухове начал работу 1 декабря; целевые метрики компании не представлены как достигнутые | `https://mii.mosreg.ru/sobytiya/novosti-ministerstva/robotizaciya-sklada-v-podmoskove-pozvolit-uvelichit-proizvoditelnost-truda-v-2-5-raza` | единый черновик в CIS-очереди; локальный архив проверен, отдельную копию не создавать |
+| 12 | RU | роботизированный склад ТЕХНОНИКОЛЬ в Серпухове начал работу 1 декабря; целевые метрики компании не представлены как достигнутые | `https://www.tn.ru/about/press/news/na-zavode-steklovolokna-tekhnonikol-v-serpukhove-zapustili-bespilotnye-pogruzchiki/`; подтверждение: `https://mii.mosreg.ru/sobytiya/novosti-ministerstva/robotizaciya-sklada-v-podmoskove-pozvolit-uvelichit-proizvoditelnost-truda-v-2-5-raza` | единый черновик в CIS-очереди; обе даты страницы и локальный архив проверены, отдельную копию не создавать |
 | 13 | IN | Patil Automation / MII Robotics: заказ на роботизированную линию сварки артиллерийского снаряда, ₹9.40 crore, срок до марта 2027 | `https://nsearchives.nseindia.com/corporate/PAL_02122026133340_PO_order_Intimation_PAL.pdf` | наблюдение; buyer назван только как Indian Mid-Size Company, поставка ещё впереди, черновик не создавать |
 
 ## 6. Гейты
