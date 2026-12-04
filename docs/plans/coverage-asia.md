@@ -195,6 +195,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | 16 | IN | AIIMS Delhi: робот-ассистированная DBS при болезни Паркинсона | `https://indianexpress.com/article/cities/delhi/parkinsons-handbrake-how-aiims-surgeons-used-ai-to-map-the-brains-faulty-signals-10982941/` | 2026-11-29; PTI / ThePrint (Nov 28) и The Tribune (Nov 29) corroborate. Local event dedupe passed; draft `articles/aiims-robotic-guided-dbs-parkinsons-india.ru.md` attributes the national-first claim and does not infer better outcomes |
 
 | 17 | SG | HF Helios AI: заказ на данные для обучения строительных роботов | `https://www.prnewswire.com/news-releases/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us3-0-million-robot-training-data-agreement-302957906.html` | черновик `articles/hf-helios-construction-robot-training-data-order-singapore.ru.md`; первый этап $1 млн зависит от поставки и приёмки, последующие $2 млн не гарантированы; внедрение роботов не заявлено |
+| 18 | CN | PUDU D5 в научной экспедиции на леднике | `https://www.pudurobotics.com/en/news/2026-pudu-d5-scientific-expedition-china-glacier` | черновик `articles/pudu-d5-china-glacier-expedition.ru.md`; ручной event-level dedupe снял ложное совпадение с `pudu-tomo-s-mower` (другая модель и событие); в конце октября D5 перевозил оборудование и ледяные керны, снимал ледяные пещеры; роль описана компанией, метрик нет |
 
 ## 6. Что улучшить в `asia-lane`
 
