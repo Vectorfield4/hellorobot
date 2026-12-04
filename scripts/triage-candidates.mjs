@@ -489,19 +489,37 @@ export function checkDraft(file, articlesDir = "articles") {
   if (!title) throw new Error(`${file} has no frontmatter title`);
   const slug = frontmatterField(raw, "slug");
   const mine = fingerprint({ title, date: null });
-  const matches = knownFromArticles(articlesDir)
+  const comparisons = knownFromArticles(articlesDir)
     .filter((entry) => entry.slug !== slug)
-    .filter((entry) => sameStory(mine, fingerprint({ title: entry.title, date: null })))
-    .map((entry) => ({ slug: entry.slug, title: entry.title }));
+    .map((entry) => {
+      const other = fingerprint({ title: entry.title, date: null });
+      const overlap = jaccard(mine.tokens, other.tokens);
+      const sharedEntity = intersects(mine.entities, other.entities);
+      const sameEvent =
+        overlap >= 0.45 ||
+        (sharedEntity && sharesLargeAmount(mine.numbers, other.numbers)) ||
+        (sharedEntity && intersects(mine.numbers, other.numbers) && overlap >= 0.2);
+      return {
+        slug: entry.slug,
+        title: entry.title,
+        sameEvent,
+        entityOnly: sharedEntity && mine.script !== other.script,
+      };
+    });
+  const matches = comparisons.filter((entry) => entry.sameEvent);
+  const review = comparisons.filter((entry) => entry.entityOnly && !entry.sameEvent);
 
-  const verdict = matches.length > 0 ? "duplicate" : "ok";
+  const verdict = matches.length > 0 ? "duplicate" : review.length > 0 ? "review" : "ok";
   console.log(`${verdict}: ${title}`);
   for (const match of matches) console.log(`  matches ${match.slug}: ${match.title}`);
-  return { verdict, title, slug, matches };
+  for (const match of review)
+    console.log(`  review ${match.slug}: shared entity only — ${match.title}`);
+  return { verdict, title, slug, matches, review };
 }
 
 function findKnown(cluster, known) {
   const url = canonicalUrl(cluster.url);
+  let review = null;
   if (url) {
     for (const entry of known) {
       if (entry.url && canonicalUrl(entry.url) === url) return { slug: entry.slug, match: "url" };
@@ -509,11 +527,26 @@ function findKnown(cluster, known) {
   }
   const fingerprintOfCluster = fingerprint({ title: cluster.title, date: null });
   for (const entry of known) {
-    if (sameStory(fingerprintOfCluster, entry.fingerprint)) {
-      return { slug: entry.slug, match: "story" };
+    const archived = entry.fingerprint;
+    if (!sameStory(fingerprintOfCluster, archived)) continue;
+
+    const overlap = jaccard(fingerprintOfCluster.tokens, archived.tokens);
+    const sharedEntity = intersects(fingerprintOfCluster.entities, archived.entities);
+    const hasEventEvidence =
+      overlap >= 0.45 ||
+      (sharedEntity &&
+        (sharesLargeAmount(fingerprintOfCluster.numbers, archived.numbers) ||
+          (intersects(fingerprintOfCluster.numbers, archived.numbers) && overlap >= 0.2)));
+    if (hasEventEvidence) return { slug: entry.slug, match: "story" };
+
+    // A company name alone across CJK and Russian/Latin titles is only a lead
+    // for manual archive review. It caused unrelated products and events from
+    // the same vendor to disappear from the shortlist.
+    if (!review && fingerprintOfCluster.script !== archived.script && sharedEntity) {
+      review = { slug: entry.slug, match: "review", reason: "cross-script entity-only match" };
     }
   }
-  return null;
+  return review;
 }
 
 /** Union-find over same-story pairs; 2 000 items is ~2M comparisons, cheap enough. */
@@ -657,10 +690,15 @@ export function triage(items, options = {}) {
 
   const archive = (known ?? []).map(knownFingerprint);
   const covered = [];
+  const archiveReview = [];
   const fresh = [];
   for (const cluster of clusters) {
     const hit = archive.length > 0 ? findKnown(cluster, archive) : null;
-    if (hit) covered.push({ ...cluster, covered_by: hit.slug, match: hit.match });
+    if (hit?.match === "review") {
+      const item = { ...cluster, archive_review: { slug: hit.slug, reason: hit.reason } };
+      archiveReview.push(item);
+      fresh.push(item);
+    } else if (hit) covered.push({ ...cluster, covered_by: hit.slug, match: hit.match });
     else fresh.push(cluster);
   }
 
@@ -681,10 +719,12 @@ export function triage(items, options = {}) {
       clusters: clusters.length,
       shortlist: shortlist.length,
       covered: covered.length,
+      archiveReview: archiveReview.length,
       dropped: dropped.length,
     },
     shortlist,
     covered,
+    archive_review: archiveReview,
     dropped: [
       ...dropped,
       ...covered.map((cluster) => ({
@@ -754,7 +794,8 @@ export function run(argv = process.argv.slice(2)) {
   const { stats } = result;
   console.log(
     `${stats.input} candidates -> ${stats.clusters} stories (${stats.dropped} dropped, ` +
-      `${stats.kept} in window, ${stats.covered} already published), shortlist ${stats.shortlist}`,
+      `${stats.kept} in window, ${stats.covered} already published, ` +
+      `${stats.archiveReview} need archive review), shortlist ${stats.shortlist}`,
   );
   for (const cluster of result.shortlist.slice(0, 12)) {
     const retold = cluster.retold.length > 0 ? ` (+${cluster.retold.length} retold)` : "";
@@ -762,6 +803,9 @@ export function run(argv = process.argv.slice(2)) {
   }
   for (const cluster of result.covered.slice(0, 6)) {
     console.log(`  covered  ${cluster.title} -> ${cluster.covered_by} (${cluster.match})`);
+  }
+  for (const cluster of result.archive_review) {
+    console.log(`  review   ${cluster.title} -> ${cluster.archive_review.slug}`);
   }
   if (flags.out) console.log(`Wrote ${flags.out}`);
   return result;
