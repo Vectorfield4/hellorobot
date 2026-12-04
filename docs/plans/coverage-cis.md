@@ -2,7 +2,7 @@
 
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
-Обновлено: **2026-12-04**. Чеклист дополнен результатами CIS-прогона и проверкой первоисточника Eco Drip Lux. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
+Обновлено: **2026-12-05**. Чеклист дополнен результатами CIS-прогона 13 лент и проверкой первоисточника Eco Drip Lux. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
 ## 1. Что считаем СНГ

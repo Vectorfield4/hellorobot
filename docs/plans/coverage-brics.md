@@ -2,7 +2,7 @@
 
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
-Обновлено: **2026-12-04**. Чеклист учитывает девятистрановой прогон и follow-up. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
+Обновлено: **2026-12-05**. Чеклист учитывает девятистрановой прогон, проверку очереди и событийный backlog review. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
 ## 1. Состав БРИКС в 2026 году

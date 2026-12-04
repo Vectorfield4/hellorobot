@@ -2,7 +2,7 @@
 
 Regional editorial rule: verify dates on publisher pages, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local articles/ archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
-Обновлено: **2026-12-04**. Чеклисты учитывают региональный прогон 9 стран и последующие проверки. Локальные черновики не опубликованы; дата среза архивной таблицы указана отдельно.
+Обновлено: **2026-12-05**. Чеклисты учитывают два региональных прогона 9 стран, японско-китайский baseline и последующие проверки. Локальные черновики не опубликованы; дата среза архивной таблицы указана отдельно.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
 ## 1. Что считаем Азией
