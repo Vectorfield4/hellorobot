@@ -21,6 +21,14 @@ The December content target is evidence-led rather than quota-led. No article is
 ### January — make coverage repeatable
 
 - Run the Asia country lane separately from the Japanese/Chinese language lane; keep each run capped and inspect its retry metadata.
+- Use `scripts/asia-lane.mjs`'s existing selectors for both runs: the default `ja`/`zh` language pool comes from `scripts/sources.json`, while country runs require explicit country codes from `scripts/sources-regional.json`. Keep separate date-stamped candidate and retry metadata for each run.
+
+```bash
+# Japanese / Chinese publisher lane
+node scripts/asia-lane.mjs --sources scripts/sources.json --date 2027-01-05 --cap 60
+# Country-scoped Asia lane
+node scripts/asia-lane.mjs --sources scripts/sources-regional.json --countries IN,MY,SG,TW,TH,ID,PH,IL,TR --date 2027-01-05 --cap 60
+```
 - Add stable publisher feeds only after a live probe and a relevance check; leave blocked or low-yield sources on a watchlist.
 - Publish qualifying local stories for the coverage gaps in India, Malaysia, Singapore, Taiwan and Israel when evidence exists.
 - Continue treating WooCommerce as working; WooCommerce and order checks remain out of scope.
