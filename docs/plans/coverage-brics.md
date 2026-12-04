@@ -194,6 +194,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | 18 | IN | AIIMS Delhi: робот-ассистированная DBS при болезни Паркинсона | `https://indianexpress.com/article/cities/delhi/parkinsons-handbrake-how-aiims-surgeons-used-ai-to-map-the-brains-faulty-signals-10982941/` | один общий черновик Азии: `articles/aiims-robotic-guided-dbs-parkinsons-india.ru.md`; публикации Indian Express, PTI/ThePrint и The Tribune подтверждают операцию. Не создавать копию; national-first атрибутировано PTI, долгосрочное клиническое превосходство не заявлено |
 | 19 | BR | Ferraz Máquinas ввела роботизированный паллетайзер на площадке Leitepéu | `https://pt.allpetfood.net/entrada/ferraz-maquinas-implanta-rob-paletizador-na-leitepeu-56984` | All Pet Food, 2026-12-03, и сама Leitepéu подтверждают внедрение; черновик `articles/ferraz-leitepeu-robotic-palletizer.ru.md` прошёл архивную дедупликацию. Темп 12–14 мешков/мин атрибутирован компаниям; число одновременно формируемых палет исключено из-за расхождения источников |
 | 20 | IN | Vedanta Lanjigarh: сообщается об установке уборочного робота PUDU в здании O&M электростанции | `https://odishanewslens.com/english/webpage/detailnews/6123/9` | страница Odisha News Lens датирована 2026-11-28; поиск обнаружил схожий материал Sambad с датой в индексе 2026-12-01, но прямое открытие Sambad недоступно и дата не проверена на странице. Два доступных текста почти дословно повторяют корпоративную формулировку. Отдельная первичная публикация Vedanta и независимое описание эксплуатации не найдены; в локальном архиве совпадения нет, оставить watch item, черновик пока не создавать |
+| 21 | BR | ABDI / Indústria 5.0: выставочная экспозиция семи роботов, включая WEG WMR | `https://www.abdi.com.br/ilhas-roboticas-do-industria-5-0-o-encontro-da-nova-industria-brasil/` | поисковый результат официального сайта сообщает о мероприятии 7–9 декабря и демонстрации роботов, но страницу не удалось открыть напрямую, дата на странице не перепроверена. Это выставка, не внедрение; после 9 декабря проверить доступность первоисточника и искать только отдельные подтверждённые внедрения/измеренные пилоты, сам показ не превращать в статью |
 
 ## 6. Гейты
 
@@ -210,6 +211,8 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [x] Google News discovery queries or native feeds are configured for IN, BR, ZA, AE, ID, SA and EG.
 - [ ] The 25% BRICS archive share is an indicative benchmark, not an article quota. The Nov 28, 2026 baseline is 21 of 111 articles (RU and CN); recalculate in March 2027 with the reporting period and denominator stated.
 - [ ] Keep source URLs on publishers or primary sources; Google News remains discovery only. Verify each new article against the local archive and editorial gates.
+
+Upcoming event watch (2026-12-05): ABDI's official-site search result lists an Indústria 5.0 / Nova Indústria Brasil robot exhibition for Dec 7–9, including a seven-robot display and WEG's WMR. Direct access to the page failed on Dec 5, so its on-page date and details still need confirmation. Track only as an event follow-up; after Dec 9, look for a separate, named deployment or measured pilot, and exclude demonstrations from deployment coverage.
 
 ## 8. Свежий прогон регионального lane (2026-12-04)
 
