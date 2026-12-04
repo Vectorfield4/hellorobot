@@ -5,7 +5,7 @@
 - Record the 2026-12-04 six-country feed run in `docs/research/cis-lane-2026-12-04.md`.
 - Eco Drip Lux draft is ready from the 2026-12-02 Uzbekistan Ministry of Economy and Finance report; the 3.5x output figure is attributed to the ministry, not presented as independently measured. Primary-source URL and archive dedupe are recorded in the CIS checklist.
 - Identify one primary source each for industrial or medical robotics in RU, BY, KZ and UZ; do not expand coverage with aggregator-only material.
-- Belarus lead to watch, not draft: a Nov 29 report attributes 20% productivity growth and 40+ robots at Horizont's Minsk computer plant to a STV segment. The original publisher/source page is unresolved and available copies repeat the same report; require the primary story with a body of at least 300 words or independent corroboration before advancing it.
+- Belarus lead to watch, not draft: BELTA's Nov 29 story states 20% productivity growth and 40+ robots at Horizont's Minsk computer plant, but explicitly attributes the figures to an STV broadcast. Its short text matches the KV.by repost, while the STV link resolves only to the homepage. The local archive has no event match; neither independent corroboration nor an accessible primary story with a body of at least 300 words was found.
 - Recheck Armenia and Moldova publishers for successful recent feeds. Keep Tajikistan and Turkmenistan on manual discovery until a source passes a recent-item check.
 - Review candidate country sources and story leads before adding them to `scripts/sources.json` or drafting.
 
