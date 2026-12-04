@@ -62,6 +62,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 ### Бразилия
 - [x] проверить Exame, InfoMoney, Startups.com.br как ленты (все 200, но 0 роботов в проверенном окне)
 - [x] добавить Google News BR: `q=robótica`, `hl=pt-BR`, `gl=BR` — 200, 100 записей; региональный прогон 2026-12-04 выполнен
+- [x] Q1 research watchlist: Diário Oficial do Amazonas от 2026-10-26 публикует соглашение от 2026-10-21 между Universidade do Estado do Amazonas и AMZ AI Robotics об учреждении лаборатории Avancus для исследования, разработки, экспериментирования и валидации гуманоидных и четвероногих роботов и образовательного ИИ. Поиск по локальному `articles/` совпадений не дал. Это подтверждает договор о сотрудничестве, но не завершённое исследование или измеренный пилот; к февралю проверить запуск лаборатории и наличие опубликованных результатов, черновик до этого не создавать.
 - [ ] найти локальный сюжет: робототехника в агро, логистике или образовании
 - [ ] статья: пока нет проверенного первоисточника
 
@@ -185,6 +186,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | 11 | UZ (партнёр) | Eco Drip Lux: сварочные роботы KUKA и рост выпуска систем полива по данным министерства | `https://gov.uz/oz/imv/news/view/255362` | готов черновик в CIS-очереди; цифра атрибутирована источнику, отдельную копию для БРИКС не создавать |
 | 12 | RU | роботизированный склад ТЕХНОНИКОЛЬ в Серпухове начал работу 1 декабря; целевые метрики компании не представлены как достигнутые | `https://www.tn.ru/about/press/news/na-zavode-steklovolokna-tekhnonikol-v-serpukhove-zapustili-bespilotnye-pogruzchiki/`; подтверждение: `https://mii.mosreg.ru/sobytiya/novosti-ministerstva/robotizaciya-sklada-v-podmoskove-pozvolit-uvelichit-proizvoditelnost-truda-v-2-5-raza` | единый черновик в CIS-очереди; обе даты страницы и локальный архив проверены, отдельную копию не создавать |
 | 13 | IN | Patil Automation / MII Robotics: заказ на роботизированную линию сварки артиллерийского снаряда, ₹9.40 crore, срок до марта 2027 | `https://nsearchives.nseindia.com/corporate/PAL_02122026133340_PO_order_Intimation_PAL.pdf` | наблюдение; buyer назван только как Indian Mid-Size Company, поставка ещё впереди, черновик не создавать |
+| 14 | BR | UEA / AMZ AI Robotics: лаборатория Avancus для исследования и валидации образовательных роботов; проверить запуск и результаты к февралю | `https://diario.imprensaoficial.am.gov.br/portal/edicoes/download/18256#page=47` | соглашение от 2026-10-21 опубликовано в Diário Oficial 2026-10-26; локальный архив пуст по сюжету; watchlist, не свежая публикация и не завершённый пилот |
 
 ## 6. Гейты
 
