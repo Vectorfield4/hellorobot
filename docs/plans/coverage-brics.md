@@ -209,7 +209,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 
 - [ ] Report qualifying coverage for IN, BR, ZA, AE and ID by a stated period. A country with no qualifying article remains a documented gap/watchlist item; there is no per-country article quota.
 - [x] Google News discovery queries or native feeds are configured for IN, BR, ZA, AE, ID, SA and EG.
-- [ ] The 25% BRICS archive share is an indicative benchmark, not an article quota. The Nov 28, 2026 baseline is 21 of 111 articles (RU and CN); recalculate in March 2027 with the reporting period and denominator stated.
+- [ ] The 25% BRICS archive share is an indicative benchmark, not an article quota. Baseline: 21 of 111 article files for 2026-03-24–2026-11-28, classified approximately by `source_url` host (RU and CN). For the March 31, 2027 snapshot, use the inclusive `date` range 2026-03-24–2027-03-31; denominator is all unique `.ru.md` article files in that interval, including drafts to match the baseline, and report draft/published counts separately. Keep this host-based share distinct from qualifying story coverage by event country.
 - [ ] Keep source URLs on publishers or primary sources; Google News remains discovery only. Verify each new article against the local archive and editorial gates.
 
 Upcoming event watch (verified on the publisher page 2026-12-05): ABDI's Dec 2 release schedules a press demonstration for Dec 6 at 15:00 and the Indústria 5.0 / Nova Indústria Brasil event for Dec 7–9. It lists seven robots, including WEG's WMR. This is an event only; after Dec 9, look for separate, named deployments or measured pilots and exclude demonstrations from deployment coverage.
