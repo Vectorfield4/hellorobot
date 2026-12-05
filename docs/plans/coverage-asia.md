@@ -237,7 +237,7 @@ The regional discovery lane is now implemented. Candidate relevance, publisher r
 
 - [ ] Report qualifying stories by country with a stated date range; zero qualifying stories remains a coverage gap/watchlist item, not a reason to lower the editorial bar or manufacture an article quota.
 - [x] `asia-lane` covers both ja/zh and country-scoped queries through the separate regional feed file.
-- [ ] The 40% archive share is an indicative portfolio benchmark, not an article or country acceptance quota. Baseline: 32 of 111 article files for 2026-03-24–2026-11-28, classified approximately by `source_url` host. For the March 31, 2027 snapshot, use the inclusive `date` range 2026-03-24–2027-03-31; denominator is all unique `.ru.md` article files in that interval, including drafts to match the baseline, and report draft/published counts separately. Keep this host-based share distinct from qualifying story coverage by event country.
+- [ ] The 40% archive share is an indicative portfolio benchmark, not an article or country acceptance quota. Baseline: 32 of 111 article files for 2026-03-24–2026-11-28 (101 published, 10 drafts), classified approximately by `source_url` host. For the March 31, 2027 snapshot, use the inclusive `date` range 2026-03-24–2027-03-31; denominator is all unique `.ru.md` article files in that interval, including drafts to match the baseline, and report draft/published counts separately. Keep this host-based share distinct from qualifying story coverage by event country.
 - [x] Archive `source_url` scan found no articles sourced directly from `news.google.com`; discovery links are not used as article sources.
 
 ## 9. Свежий прогон регионального lane (2026-12-04)
