@@ -180,6 +180,10 @@ The 13 configured feeds across RU, BY, KZ, UZ, KG and AZ returned 702 candidates
 
 ## 8. Coverage reporting and closure
 
+### Dec 5 follow-up: Severstal Robot Supermarket
+
+IT Russia's page dated 2026-12-03 describes the test site at Cherepovets with 13 manipulators. Vedomosti independently reported the same launch on 2026-11-26, which puts the event outside the Nov 29–Dec 5 freshness window. The projected 12-to-8-month integration cycle and roughly RUB 80m three-year savings are company estimates, not measured outcomes. Local archive search found no matching article. Keep the lead for a later operating result or separate deployment; do not create a December draft. Sources are recorded in `docs/article-sources.md`.
+
 - [ ] Report qualifying coverage for RU, BY, KZ, UZ, KG and AZ by a stated period. A country with no qualifying article remains a documented gap/watchlist item; there is no per-country article quota.
 - [x] Armenia remains on the watchlist; Moldova has a working low-priority RSS feed and also remains on the watchlist.
 - [ ] The 10% CIS archive share is an indicative benchmark, not an article quota. Baseline: 3 of 111 article files for 2026-03-24–2026-11-28 (101 published, 10 drafts), classified approximately by `source_url` host. For the March 31, 2027 snapshot, use the inclusive `date` range 2026-03-24–2027-03-31; denominator is all unique `.ru.md` article files in that interval, including drafts to match the baseline, and report draft/published counts separately. Keep this host-based share distinct from qualifying story coverage by event country.

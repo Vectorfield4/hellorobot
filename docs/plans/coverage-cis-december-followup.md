@@ -13,6 +13,8 @@
 
 ## Q1 2027
 
+- Dec 5 Russia watch: IT Russia's Dec 3 page describes Severstal's operating Robot Supermarket test site at Cherepovets, with 13 arms. Vedomosti's Nov 26 report confirms this is the same launch, outside the Nov 29–Dec 5 freshness window. The projected 12-to-8-month integration cycle and roughly RUB 80m three-year savings are company estimates, not measured outcomes. Local archive search found no match; keep as a follow-up lead, not a December draft.
+
 - January: repair source coverage and rerun the six-country lane; record per-country usable story yield.
 - February: verify one industrial, education or medical robotics case from each country where primary evidence exists; draft only stories meeting the article source and uniqueness gates.
 - March: assess whether feed additions improve relevant story yield; prune sources that produce mostly unrelated or repeated items and set the next quarter's coverage priorities.
