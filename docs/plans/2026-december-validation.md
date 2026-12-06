@@ -1,6 +1,6 @@
 # Hellorobot: project validation and next-stage decision
 
-Updated: 2026-12-04. Supports TaskCraft HELL-7–HELL-12. This is an evidence record; unknowns remain unknown.
+Updated: 2026-12-06. Supports TaskCraft HELL-7–HELL-12 and replacement measurement task HELL-14. This is an evidence record; unknowns remain unknown.
 
 ## HELL-7 — project profile
 
@@ -24,6 +24,8 @@ No funding conversation or proposal is active. The available usage baseline and 
 
 ## HELL-11 — acquisition and use measurement
 
+The planned HELL-11 TaskCraft issue is missing from the project. Its measurement work is tracked in replacement issue HELL-14, created 2026-12-06 and linked as a blocker for HELL-12. The metric specification below remains the accepted scope.
+
 The candidate hypothesis is that the Agile ONE SN SEO changes improve qualified organic discovery. Baseline: 3 non-robot search visits in the 90-day period ending 2026-12-03. This is a weak signal, not proof of channel fit.
 
 The standard release v1.15.0 completed and was pushed on **2026-12-04**. The 28-day measurement window starts on that release date and runs without a separate production check. Use counter 113824202, filter `ym:s:isRobot=='No'`, full accuracy, and last-significant attribution. Preselected measures: search visits, landing pages, aggregate page depth, and returning-user sessions. Treat page depth as an aggregate first-action proxy, not evidence that an individual returned.
@@ -35,7 +37,7 @@ Read out after 28 full days, earliest **2027-01-01**. Operational decision thres
 **Hypothesis:** the reviewed Agile ONE SN SEO changes improve qualified organic discovery without reducing article usefulness.
 
 - **Start:** 2026-12-04, the successful release date.
-- **Observation:** 28 full days using HELL-11's non-robot filter and preselected measures; earliest readout 2027-01-01.
+- **Observation:** 28 full days using the HELL-14 non-robot filter and preselected measures; earliest readout 2027-01-01.
 - **Spend:** 0 RUB. Do not add expenses without a justified calculation and funding source.
 - **Decision:** record continue, change, or stop after the window. No separate site check is required.
 - **Owner/capacity:** unknown; do not invent an assignment or estimate.
@@ -48,3 +50,4 @@ Source: read-only Yandex Metrica counter 113824202 (`hellorobot`, hellorobot.ru)
 
 - 2026-12-04: remove reader/buyer interviews and WooCommerce/order checks from active scope; keep unknown resources explicit; maintain planned spend at 0 RUB without an evidenced cost and funding source.
 - 2026-12-04: v1.15.0 release succeeded and was pushed on `main`; this release status starts the HELL-11/12 28-day measurement window. No separate production check.
+- 2026-12-06: TaskCraft search confirmed that HELL-11 is absent. Created HELL-14 with the approved measurement window, filter, metrics and decision threshold, set it in progress, and linked it to block HELL-12 until the January readout.
