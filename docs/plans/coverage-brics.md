@@ -203,6 +203,8 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | 24 | CN | Horizon Robotics Lab: HoloMotion-2 на Unitree G1 | `https://www.horizon.auto/news/technology/490` | Страница Horizon датирована 2026-12-02; технический отчёт опубликован на arXiv 2026-11-30. Авторы сообщают о 80% успеха для доставки воды из холодильника и 85% для переноса одежды (по 20 попыток), а также о других лабораторных демонстрациях. Черновик `articles/horizon-holomotion-2-unitree-g1-tests.ru.md` атрибутирует результаты исследователям и отмечает размер выборки, отсутствие независимой репликации и коммерческого внедрения. Локальный draft gate пометил опубликованный план Hongshan/Unitree для ручной проверки по общей сущности Unitree; это отдельные событие, источник и дата, дубля нет. Не дублировать статью о HoloBoxing: это отдельное исследование и набор результатов. |
 | 25 | IN | Humro: заказ на 103 автономных погрузчика (MAIA, ATLAS, HERMES) | `https://nsearchives.nseindia.com/corporate/AFFORDABLE_04112026114038_Reg30RaaSorder_intimation_Press_Release.pdf` | Affordable Robotic & Automation сообщила 2026-11-04 о заказе на US$5.47 млн и поставке в течение текущего финансового года. Клиент и география не раскрыты; нет подтверждения поставки, ввода в эксплуатацию или измеренного результата. В локальном архиве совпадений нет. Вне декабрьского окна: только Q1 watch, без черновика; вернуться за поставкой, оператором, площадкой и фактическими задачами. |
 
+| 26 | BR | WEG Physical AI: proof of concept цифрового двойника роботизированных ячеек; постоянная лаборатория Physical AI Lab | `https://www.abdi.com.br/projeto-apoiado-pela-abdi-leva-weg-ao-1o-lugar-em-premio-nacional-de-inovacao/`; `https://developers.weg.net/institutional/BR/pt/news/premios/weg-e-destaque-no-premio-inovativos-1` | ABDI, 2026-11-12, и WEG, 2026-10-23, описывают proof of concept для виртуального моделирования и проверки роботизированных ячеек до физической установки; после проекта WEG создала постоянную лабораторию. Измеренных результатов, клиентского внедрения или физической установки источники не подтверждают. Вне декабрьского окна; Q1 watch на именованную площадку и измеримый результат. В локальном архиве совпадения нет; черновик и автоматическая лента не добавлены. |
+
 ## 6. Гейты
 
 - [ ] Сюжет, а не пресс-релиз: есть факт, цифра и название организации.
@@ -213,6 +215,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 - [ ] Тело источника не короче 300 слов или подтверждено вторым источником.
 
 ## 7. Coverage reporting and closure
+
 
 - [ ] Report qualifying coverage for IN, BR, ZA, AE and ID by a stated period. A country with no qualifying article remains a documented gap/watchlist item; there is no per-country article quota.
 - [x] Google News discovery queries or native feeds are configured for IN, BR, ZA, AE, ID, SA and EG.
