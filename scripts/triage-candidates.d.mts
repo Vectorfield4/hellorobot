@@ -47,6 +47,8 @@ export interface KnownArticle {
   title: string;
   slug: string;
   url: string | null;
+  status: string | null;
+  date: string | null;
 }
 
 export interface DraftVerdict {

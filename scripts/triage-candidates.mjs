@@ -444,7 +444,7 @@ export function canonicalUrl(url) {
 }
 
 /**
- * The archive: every article already published. A story that is two days old but
+ * The local article archive, including drafts. A story that is two days old but
  * arrives today as a translated retelling is not fresh news, and URL matching
  * misses it because the retelling has its own address.
  */
@@ -465,6 +465,8 @@ export function knownFromArticles(dir) {
       title,
       slug: frontmatterField(raw, "slug") ?? name.replace(/\.ru\.md$/, ""),
       url: frontmatterField(raw, "source_url"),
+      status: frontmatterField(raw, "status"),
+      date: frontmatterField(raw, "date"),
     });
   }
   return entries;
@@ -480,8 +482,8 @@ function frontmatterField(raw, key) {
 /**
  * The last gate before publishing. A candidate is compared in the language it
  * arrived in, where a retelling may keep nothing of the original. A draft is
- * compared in the language it will be read in, against titles already published:
- * that is where a translated retelling of an old story finally shows up.
+ * compared in the language it will be read in, against the local archive: that is
+ * where a translated retelling of an existing story finally shows up.
  */
 export function checkDraft(file, articlesDir = "articles") {
   const raw = readFileSync(file, "utf8");

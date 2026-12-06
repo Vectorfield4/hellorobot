@@ -420,8 +420,11 @@ Per source it counts `items`, `fresh`, `stories`, `surfaced`, `cited`, `publishe
 `hostAttributed`, and proposes
 `weight = clamp(0.6, 1.2, 0.6 + 2.0 × publishedRate)` with
 `publishedRate = surfaced / stories`; a source with zero fresh items is unmeasured and
-keeps its weight. `apply` rewrites only the number after `"weight":`, is idempotent, and
-prints the before → after table; drop `--dry-run` to write.
+keeps its weight. Only frontmatter `status: published` articles count, and when the
+shortlist has a date window the article's source publication date must fall inside
+that window. Drafts remain available for archive dedupe but cannot raise feed yield.
+`apply` rewrites only the number after `"weight":`, is idempotent, and prints the
+before → after table; drop `--dry-run` to write.
 
 Attribution is per published article, strongest evidence first:
 

@@ -118,33 +118,35 @@ function hostOf(url) {
 }
 
 /**
- * Every published article we can see: the frontmatter archive (`source_url` plus
- * the Russian title, which is what a story match needs) and the daily log, which
- * records the slug of a post even after the frontmatter was forgotten. A log entry
- * borrows the title of its archive file when there is one; two records of the same
- * story collapse into one, keyed by canonical URL.
+ * Only articles explicitly marked `status: published` count as outcomes. With a
+ * dated run, the article's source publication date must also fall inside the run
+ * window. Drafts remain in the local archive for duplicate checks, but are not
+ * published yield. Daily logs may restore a missing source URL only for a slug
+ * whose archive record confirms publication. Duplicate URLs collapse to one.
  */
 export function readPublishedArticles({ articles = null, collected = null } = {}) {
   const bySlug = new Map();
   if (articles) {
-    for (const entry of knownFromArticles(resolve(articles))) bySlug.set(entry.slug, entry);
+    for (const entry of knownFromArticles(resolve(articles))) {
+      if (entry.status === "published") bySlug.set(entry.slug, entry);
+    }
   }
 
   const byUrl = new Map();
-  const add = (url, title, slug) => {
+  const add = (url, title, slug, date) => {
     const key = canonicalUrl(url) || url;
     if (!key || byUrl.has(key)) return;
-    byUrl.set(key, { title: title ?? null, url, slug: slug ?? null });
+    byUrl.set(key, { title: title ?? null, url, slug: slug ?? null, date: date ?? null });
   };
   for (const entry of bySlug.values()) {
-    if (entry.url) add(entry.url, entry.title, entry.slug);
+    if (entry.url) add(entry.url, entry.title, entry.slug, entry.date);
   }
   if (collected) {
     for (const log of listLogs(resolve(collected))) {
       for (const item of log.items ?? []) {
         if (!item.source_url) continue;
         const known = item.slug ? bySlug.get(item.slug) : null;
-        add(item.source_url, known?.title ?? null, item.slug ?? null);
+        if (known) add(item.source_url, known.title, item.slug, known.date);
       }
     }
   }
@@ -306,11 +308,21 @@ export function measureYield({
     }
   }
 
+  const inWindow = (date) => {
+    if (!window.from && !window.to) return true;
+    const time = Date.parse(date);
+    if (Number.isNaN(time)) return false;
+    if (window.from && time < Date.parse(`${window.from}T00:00:00Z`)) return false;
+    if (window.to && time > Date.parse(`${window.to}T23:59:59Z`)) return false;
+    return true;
+  };
   const published = [
-    ...(articles ?? []).map((article) => ({
-      title: article.title ?? null,
-      url: article.url ?? "",
-    })),
+    ...(articles ?? [])
+      .filter((article) => inWindow(article.date))
+      .map((article) => ({
+        title: article.title ?? null,
+        url: article.url ?? "",
+      })),
     ...(publishedUrls ?? []).map((url) => ({ title: null, url })),
   ];
 
