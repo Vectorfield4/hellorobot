@@ -55,7 +55,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [x] MONOist ロボット, ロボスタ, デンソーウェーブ + Google News ja
 - [x] 10 статей
 - [x] сюжет: лицо робота с 65 искусственными мышцами, Университет Токио (26.11.2026)
-- [ ] проверить первоисточник (статья/пресс-релиз университета), а не пересказ
+- [x] Первичная работа найдена: статья авторов на arXiv от 2026-11-24, `https://arxiv.org/abs/2611.32413`. Это исследовательский прототип: из 47 целевых FACS action units авторы воспроизвели 40 без силиконовой кожи и 30 после её установки. 65 — число wire-driven TPU muscle components, а не клиническая/эксплуатационная метрика. Дата старше окна 2026-11-30—12-06; оставить как Q1 research watch, без декабрьского черновика.
 - [ ] следующий сюжет: Donut Robotics cinnamon 1 — только если есть новый факт
 - [ ] вести глоссарий ja: 具身智能, 出货量
 - [x] 2026-12-06: Ina Valley Net and abn dated their reports on 2026-12-01 and independently confirm two Kawasaki FORRO robots at Ina Central Hospital. Added Ina Valley Net to manual discovery sources and an archive-cleared draft/queue row 29; measured operating results remain unavailable.
@@ -186,7 +186,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | # | Страна | Сюжет | Первоисточник | Статус |
 |---|---|---|---|---|
 | 1 | MY | Telekom Malaysia + AGIBOT + Swancor | `https://www.businesstoday.com.my/2026/11/27/tm-may-soon-offer-robotic-solutions-for-homes-and-businesses` | 🟨 черновик написан |
-| 2 | JP | лицо робота с 65 искусственными мышцами | `https://xab.info/en/posts/university-of-tokyo-robot-human-face-65-muscles` | ⬜ к проверке первоисточника |
+| 2 | JP | лицевой робот с анатомической системой мышц | `https://arxiv.org/abs/2611.32413` | первичная статья от 2026-11-24; 40/47 FACS action units без кожи и 30/47 с силиконовой кожей; 65 wire-driven TPU muscle components; вне декабрьского семидневного окна, оставить в Q1 research watch без черновика |
 | 3 | IN | Humyn Labs: $47 млн | `https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/` | наблюдение: материал от 18.11 старше 7-дневного окна; финансирование и сбор данных не являются внедрением робота |
 | 4 | TW | Foxconn/Quanta/Delta: роботы и компоненты | Google News TW, ссылки раскрыты | поиск 2026-12-04 завершён; годного внедрения не найдено, продолжить в следующем прогоне |
 | 5 | SG | складская и портовая робототехника | Google News SG | поиск 2026-12-04 завершён; годного внедрения не найдено, продолжить в следующем прогоне |

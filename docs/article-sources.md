@@ -437,3 +437,4 @@ while its `surfaced` is the honest number; the weight is fed by `surfaced` for t
 reason. The report ends with the articles no story could claim, each marked `[host]`
 (only the host rule explains it) or `[none]` (nothing does), so a bad credit is visible
 rather than averaged away.
+Manual Japan research source verified 2026-12-06: Shun Kaneko et al., “A Face Robot which Imitates Human Musculoskeletal Skin System and Its Evaluation on Basic Movement of Facial Expression,” arXiv:2611.32413, https://arxiv.org/abs/2611.32413, posted Nov 24, 2026. Primary paper reports 65 wire-driven TPU muscle components and qualitative reproduction of 40/47 target FACS action units without silicone skin and 30/47 after skin attachment. This is a research prototype, not an operating deployment; its date is outside the Nov 30–Dec 6 freshness window, so keep it for Q1 follow-up and do not draft as December coverage.
