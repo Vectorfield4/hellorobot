@@ -1,7 +1,7 @@
 ---
 title: "Робот DEEP Robotics проверяет 200 точек на фабрике Nestlé в Таиланде"
 slug: deep-robotics-x30-nestle-rayong-inspection
-date: 2026-12-04
+date: 2026-11-29
 tags: ["робототехника", "промышленность", "Таиланд", "инспекция"]
 source_url: https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/deep-robotics-robot-dog-automates-200-inspection-points-at-nestle-fact-1522614
 status: draft

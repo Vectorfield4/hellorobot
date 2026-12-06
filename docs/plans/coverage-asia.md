@@ -113,7 +113,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 ### Таиланд
 - [x] Bangkok Post — 200, 0 записей в RSS; проверить профильную ленту позже, общий RSS пустой.
 - [x] Google News TH — 200, 100 записей; региональный прогон 2026-12-04 выполнен.
-- [x] DEEP Robotics сообщила 2026-11-29 о ежедневных обходах X30 на 200 контрольных точках фабрики Nestlé в Районге. Черновик `articles/deep-robotics-x30-nestle-rayong-inspection.ru.md` проходит локальный story-dedupe gate. Внедрение, клиент и эффект атрибутированы компании; Nestlé не подтверждала проект публично, измеренного результата нет.
+- [x] DEEP Robotics сообщила 2026-11-29 о ежедневных обходах X30 на 200 контрольных точках фабрики Nestlé в Районге. Страница издателя подтверждает дату; frontmatter исправлен на 2026-11-29. Черновик `articles/deep-robotics-x30-nestle-rayong-inspection.ru.md` проходит локальный story-dedupe gate. Внедрение, клиент и эффект атрибутированы компании; Nestlé не подтверждала проект публично, измеренного результата нет. Дата вне окна 2026-11-30—2026-12-06, поэтому в свежую тайскую выборку не включать.
 - [ ] низкий приоритет
 
 ### Индонезия
@@ -192,7 +192,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 | 5 | SG | складская и портовая робототехника | Google News SG | поиск 2026-12-04 завершён; годного внедрения не найдено, продолжить в следующем прогоне |
 | 6 | IL | робот Ottonomy в Sheba | `https://www.sec.gov/Archives/edgar/data/1782265/000149315226052829/ex99-1.htm` | черновик с датой источника 2026-11-17; старше семидневного окна, в декабрьское покрытие не засчитывать |
 | 7 | TR | промышленные кейсы | Google News TR | поиск завершён; грантовый призыв 2026-11-23 — не внедрение и вне окна, новых квалифицирующих сюжетов не найдено |
-| 8 | TH | X30: обход 200 точек на фабрике Nestlé в Районге | `https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/deep-robotics-robot-dog-automates-200-inspection-points-at-nestle-fact-1522614` | черновик готов, локальный dedupe gate пройден; внедрение и эффект атрибутированы DEEP Robotics |
+| 8 | TH | X30: обход 200 точек на фабрике Nestlé в Районге | `https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/deep-robotics-robot-dog-automates-200-inspection-points-at-nestle-fact-1522614` | источник датирован 2026-11-29, frontmatter исправлен; вне окна 2026-11-30—2026-12-06, не считать свежим покрытием; локальный dedupe gate пройден, внедрение и эффект атрибутированы DEEP Robotics |
 | 9 | ID | SHURUI применили у шести пациентов Primaya | `https://www.marketeers.com/primaya-hospital-hadirkan-teknologi-bedah-robotik-satu-sayatan-sudah-digunakan-pada-6-pasien/` | черновик готов, локальный dedupe gate пройден; данные об исходах лечения не заявлены |
 | 10 | PH | дополнительное локальное внедрение, если появится | Google News PH | продолжить поиск в следующем прогоне; LISA brief в строке 12 не подтверждает рутинное внедрение |
 | 11 | IN | IIT / Mehta Family Foundation: план Robotics и Physical AI | `https://mehtafamilyfoundation.org/mehta-family-foundation-announces-initiative-to-build-indias-next-generation-of-talent-in-robotics-physical-ai-and-space-technology/` | local archive has no match; keep the multi-year education plan in observation, not as an operating deployment
