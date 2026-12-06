@@ -216,6 +216,10 @@ Upcoming event watch (verified on the publisher page 2026-12-06): ABDI's Dec 2 r
 
 ## 8. Свежий прогон регионального lane (2026-12-04)
 
+### Dec 6 India follow-up: Vedanta Lanjigarh PUDU robot
+
+Odisha News Lens and Pragativadi both date their reports Nov 28 and reproduce the same company-style statement. AlCircle's Dec 1 report adds no operating evidence. A targeted search of Vedanta's official releases found no matching announcement, and PUDU's public material does not identify this customer. No local archive match. Keep queue row 20 watch-only; do not draft without a primary operator statement or independent on-site reporting.
+
 - [x] Добавлены country-scoped Google News запросы в `scripts/sources-regional.json` для IN, BR, ZA, AE, SA, EG, ET, IR и ID.
 - [x] 566 кандидатов за первый проход; лента Египта восстановилась на одном повторе; в общий cap вошли 60 кандидатов.
 - [x] Story triage оставил 47 сюжетов за семидневное окно и исключил 13 кандидатов.
