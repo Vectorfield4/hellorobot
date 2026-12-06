@@ -1,5 +1,7 @@
 # Article sources
 
+Manual Japan research source added 2026-12-06: University of Electro-Communications (UEC), primary release dated 2026-12-04 on the water-hydraulic, electronics-free remote robotic hand, https://www.uec.ac.jp/about/publicity/news_release/2026/pdf/20261204_8137.pdf. The paper is on arXiv (submitted 2026-11-29) and accepted at Humanoids 2026: https://arxiv.org/abs/2611.39716. Reported demonstrations and measurements are research results; 144 N was measured at 7.5 MPa, above the intended 5 MPa design operating point, and the egg-contact demonstration was not a controlled comparison. No radiation or water-resistance test was reported. Manual discovery source; no automated feed/parser was verified.
+
 Robotics news candidates are collected **without API keys** by the `news-fetcher`
 skill — the engine lives in the global skills repo, this repository owns only the
 source list.
