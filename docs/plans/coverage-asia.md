@@ -58,6 +58,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [ ] проверить первоисточник (статья/пресс-релиз университета), а не пересказ
 - [ ] следующий сюжет: Donut Robotics cinnamon 1 — только если есть новый факт
 - [ ] вести глоссарий ja: 具身智能, 出货量
+- [x] 2026-12-06: Ina Valley Net and abn dated their reports on 2026-12-01 and independently confirm two Kawasaki FORRO robots at Ina Central Hospital. Added Ina Valley Net to manual discovery sources and an archive-cleared draft/queue row 29; measured operating results remain unavailable.
 
 ### Южная Корея
 - [x] Google News ko, Rainbow Robotics
