@@ -178,6 +178,10 @@ Q1 watch: Media-Polesye's 2026-10-27 local report says two robotic BELAZ haul tr
 
 The 13 configured feeds across RU, BY, KZ, UZ, KG and AZ returned 702 candidates; the cap retained 60 with no retries. Story triage returned 60 clusters, all within the Nov 29–Dec 5 window, with no archive matches. Manual review of all 60 cluster titles found no fresh local robotics deployment or measured pilot. A separate source review then found the official Clasa Viitorului Nov 30 results page for SumoBot Moldova; after the participant-school corroboration and local archive check, one caveated draft was added as educational robotics coverage, not as a deployment or measured pilot. Keep the Horizont, Moldova feed-yield and other country watchlist limits explicit. Raw and triage files are local ignored artifacts (`candidates-cis-2026-12-05*`, `cis-triage-2026-12-05.json`).
 
+### Dec 6 regional rerun
+
+The 14 configured CIS source feeds returned 691 candidates for the Nov 30–Dec 6 window. Triage formed 673 story clusters (689 items in-window), with no local archive matches or items needing manual archive review. Manual review of the capped 60-item shortlist found no fresh local civilian robotics deployment, measured pilot or named research result that met the editorial gates; military drone headlines were excluded under the existing scope rule. No new source was validated in this run, so the source configuration remains unchanged. Raw candidates and triage JSON remain in local temporary artifacts.
+
 ## 8. Coverage reporting and closure
 
 ### Dec 5 follow-up: Severstal Robot Supermarket
