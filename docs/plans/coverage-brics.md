@@ -2,7 +2,7 @@
 
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
-Обновлено: **2026-12-05**. Чеклист учитывает девятистрановой прогон, проверку очереди и событийный backlog review. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
+Обновлено: **2026-12-06**. Чеклист учитывает девятистрановой прогон, проверку очереди и событийный backlog review. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
 ## 1. Состав БРИКС в 2026 году
@@ -195,6 +195,7 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 | 19 | BR | Ferraz Máquinas ввела роботизированный паллетайзер на площадке Leitepéu | `https://pt.allpetfood.net/entrada/ferraz-maquinas-implanta-rob-paletizador-na-leitepeu-56984` | All Pet Food, 2026-12-03, и сама Leitepéu подтверждают внедрение; черновик `articles/ferraz-leitepeu-robotic-palletizer.ru.md` прошёл архивную дедупликацию. Темп 12–14 мешков/мин атрибутирован компаниям; число одновременно формируемых палет исключено из-за расхождения источников |
 | 20 | IN | Vedanta Lanjigarh: сообщается об установке уборочного робота PUDU в здании O&M электростанции | `https://odishanewslens.com/english/webpage/detailnews/6123/9` | страница Odisha News Lens датирована 2026-11-28; поиск обнаружил схожий материал Sambad с датой в индексе 2026-12-01, но прямое открытие Sambad недоступно и дата не проверена на странице. Два доступных текста почти дословно повторяют корпоративную формулировку. Отдельная первичная публикация Vedanta и независимое описание эксплуатации не найдены; в локальном архиве совпадения нет, оставить watch item, черновик пока не создавать |
 | 21 | BR | ABDI / Indústria 5.0: выставочная экспозиция семи роботов, включая WEG WMR | `https://www.abdi.com.br/ilhas-roboticas-do-industria-5-0-o-encontro-da-nova-industria-brasil/` | на официальной странице дата публикации — 2026-12-02; пресс-показ назначен на 6 декабря, 15:00 по времени Бразилиа (18:00 UTC), конференция — 7–9 декабря. WEG WMR и другие роботы будут демонстрироваться на мероприятии; это не подтверждение внедрения. После 9 декабря проверить результаты события и искать только отдельные подтверждённые внедрения/измеренные пилоты |
+| 22 | IN | Intuitive: соглашение с Тамилнадом о заводе da Vinci 5 в Орагадаме | `https://dipr.tn.gov.in/dipr_api/v1/uploads/tn_govt_press_release/DIPR-PR_No.1144-Hon_ble_CM_Press_Release_-_Industries_Dept_-_Intuitive_Company_MoU_-English__Date_30.11.2026.pdf`; подтверждение: `https://www.business-standard.com/companies/news/intuitive-surgical-to-invest-820-crore-in-tamil-nadu-robotics-unit-126113000468_1.html`; Reuters: `https://kelo.com/2026/11/30/intuitive-to-invest-88-million-to-build-first-india-factory-tamil-nadu-state-government-says/` | черновик `articles/intuitive-tamil-nadu-da-vinci-manufacturing-mou.ru.md` прошёл локальную дедупликацию. Это план по MoU, не работающий завод; 820+ крор — заявленные инвестиции на пять лет, не уже вложенные средства. Срок ввода 2028 приводит Business Standard, официальный релиз графика не задаёт |
 
 ## 6. Гейты
 
@@ -219,6 +220,10 @@ Upcoming event watch (verified on the publisher page 2026-12-06): ABDI's Dec 2 r
 ### Dec 6 India follow-up: Vedanta Lanjigarh PUDU robot
 
 Odisha News Lens and Pragativadi both date their reports Nov 28 and reproduce the same company-style statement. AlCircle's Dec 1 report adds no operating evidence. A targeted search of Vedanta's official releases found no matching announcement, and PUDU's public material does not identify this customer. No local archive match. Keep queue row 20 watch-only; do not draft without a primary operator statement or independent on-site reporting.
+
+### Dec 6 India follow-up: Intuitive / Tamil Nadu manufacturing MoU
+
+Tamil Nadu DIPR press release No. 1144 is dated Nov 30 and says the state and Intuitive signed an MoU for a proposed facility at SIPCOT Medical Devices Park in Oragadam. It specifies proposed investment above ₹820 crore over five years and planned initial production of da Vinci 5 systems. Business Standard independently reports the agreement and says operation is expected in 2028; Reuters also reports the MoU and cautions that investment agreements do not prove capital spending. Local archive search found only the unrelated Nov 28 da Vinci 5 installation at Jakarta's Harapan Kita hospital. Draft `articles/intuitive-tamil-nadu-da-vinci-manufacturing-mou.ru.md` covers the agreement as a plan, attributes the 2028 expectation, and makes no claim that construction, investment, hiring or production has started. DIPR's one-off release is added for manual discovery; no automated feed or parser was tested.
 
 - [x] Добавлены country-scoped Google News запросы в `scripts/sources-regional.json` для IN, BR, ZA, AE, SA, EG, ET, IR и ID.
 - [x] 566 кандидатов за первый проход; лента Египта восстановилась на одном повторе; в общий cap вошли 60 кандидатов.
