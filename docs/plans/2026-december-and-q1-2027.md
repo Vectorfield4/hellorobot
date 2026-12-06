@@ -63,6 +63,7 @@ node scripts/asia-lane.mjs --sources scripts/sources-regional.json --countries I
 
 ## Current state and limits
 
+- Dec 6 Russia source review: IT Russia's Dec 1 report on 34 Rosatom automation projects follows the Nov 18–20 robotics forum; Atommedia's primary presentation release is dated Nov 23. The 0.8m person-hour figure is company-reported and no project-level method is provided; the Petrozavodskmash example and its projected 1,500 annual norm-hour saving were reported in September. Local archive search found no matching article. Logged as context, not a fresh December story or draft; source dates and URLs are in `docs/article-sources.md`.
 - Dec 5 Russia source check found IT Russia's Dec 3 page about Severstal's Robot Supermarket test site at Cherepovets (13 manipulators). Vedomosti's Nov 26 report identifies it as the same launch, outside the Nov 29–Dec 5 freshness window. The 12-to-8-month cycle and ~RUB 80m projected savings are company estimates, not achieved measurements; local archive search found no match, but no December draft was created. Both pages are recorded as manual discovery sources for a later status/result check.
 
 - `scripts/asia-lane.mjs` supports country selection, and `scripts/sources-regional.json` holds country-scoped Google News discovery feeds. Invoke with `node scripts/asia-lane.mjs --sources scripts/sources-regional.json --countries IN,MY` (change the codes as needed).

@@ -17,6 +17,8 @@ global mount, and `--sources` always names the file explicitly.
 
 ## Sources
 
+Manual Russia source review added 2026-12-06: IT Russia's Dec 1 report on Rosatom's 34 industrial automation projects, https://itrussia.media/ru/article/robotov-na-potok-rosatom-rasskazal-o-34-proektah-avtomatizatsii-30-11-2026; the company's Atommedia primary release for the same forum presentation is dated Nov 23, https://atommedia.online/press-releases/rosatom-predstavil-na-rossiyskoy-nedele-robotizatsii-rezultaty-rabot-po-povysheniyu-proizvoditelnost/. The forum ran Nov 18–20. IT Russia adds no new deployment result; its Petrozavodskmash robot example and projected 1,500 annual norm-hour saving were reported in September. Keep for context/follow-up, not a fresh December story. No automated feed/parser was verified.
+
 Manual discovery sources added 2026-12-05: IT Russia's Dec 3 report on Severstal's Robot Supermarket test site, https://it-russia.world/ru/article/ot-3d-modeli-do-tseha-severstal-sokraschaet-put-robota-na-proizvodstvo-02-12-2026, and Vedomosti's independent Nov 26 report on the same launch, https://spb.vedomosti.ru/technology/news/2026/11/26/1415519-chermk-zapustili-laboratoriyu-dlya-testirovaniya. The earlier event date puts it outside the Dec 5 freshness window; keep for follow-up, not a December story. No automated feed/parser was verified.
 
 Manual primary source added 2026-12-05: СТВ's original Horizont robotics report (2026-11-29), https://ctv.by/news/obshestvo/ot-umnyh-cehov-do-bespilotnyh-tramvaev-kak-roboty-i-ii-menyayut-belorusskie-zavody. Not an automated feed; the short report leaves the claimed 20% productivity increase without a baseline or measurement method.
