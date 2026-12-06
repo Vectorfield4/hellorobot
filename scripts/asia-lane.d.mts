@@ -63,5 +63,14 @@ export function capCandidates(
 export function emptySources(sources: SourceLike[], items: CappedItem[]): SourceLike[];
 export function dedupeByUrl(items: CappedItem[]): CappedItem[];
 export function fetchLane(sources: SourceLike[], runner: LaneRunner): FetchedLane;
-export function defaultRunner(options: { researchDir: string; date: string }): LaneRunner;
+export function defaultRunner(options: {
+  researchDir: string;
+  date: string;
+  runId?: string;
+}): LaneRunner;
+export function defaultRunner(options: {
+  researchDir: string;
+  runId: string;
+  date?: string;
+}): LaneRunner;
 export function run(argv?: string[], deps?: { runner?: LaneRunner | null }): LaneRun;

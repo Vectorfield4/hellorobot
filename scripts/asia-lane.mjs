@@ -18,14 +18,14 @@
 //   node scripts/asia-lane.mjs [--date 2026-10-27] [--cap 60]
 //   node scripts/asia-lane.mjs --sources scripts/sources-regional.json --countries IN,MY
 //
-// Output: docs/research/candidates-asia-<date>.json (the capped pool),
-// docs/research/candidates-asia-<date>.raw.json (the first, uncapped fetch),
-// docs/research/candidates-asia-<date>.retry.raw.json (the retry, when one ran)
-// and docs/research/candidates-asia-<date>.meta.json (what was retried, what came
+// Output: docs/research/candidates-<run-id>.json (the capped pool),
+// docs/research/candidates-<run-id>.raw.json (the first, uncapped fetch),
+// docs/research/candidates-<run-id>-retry.raw.json (the retry, when one ran)
+// and docs/research/candidates-<run-id>.meta.json (what was retried, what came
 // back, what stayed empty). The pool itself stays a bare array — triage,
 // published-check and source-yield all read it as one — so the retry record goes
-// to the sibling file. sources.json is not touched: the filtered list goes to
-// docs/research/sources-asia.json.
+// to the sibling file. sources.json is not touched: each filtered list is saved
+// with the same run id, so same-day lane runs stay separate.
 
 import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, realpathSync, unlinkSync, writeFileSync } from "node:fs";
@@ -201,11 +201,11 @@ export function fetchLane(sources, runner) {
  * read what it wrote. `pass` names the files, so the retry never overwrites the
  * first fetch and both stay inspectable afterwards.
  */
-export function defaultRunner({ researchDir, date }) {
+export function defaultRunner({ researchDir, date, runId = `asia-${date}` }) {
   return ({ sources, pass }) => {
     const tag = pass === 1 ? "" : "-retry";
-    const listPath = join(researchDir, `sources-asia${tag}.json`);
-    const outPath = join(researchDir, `candidates-asia-${date}${tag}.raw.json`);
+    const listPath = join(researchDir, `sources-${runId}${tag}.json`);
+    const outPath = join(researchDir, `candidates-${runId}${tag}.raw.json`);
     writeFileSync(listPath, `${JSON.stringify(sources, null, 2)}\n`, "utf8");
     try {
       unlinkSync(outPath);
@@ -239,6 +239,16 @@ export function run(argv = process.argv.slice(2), { runner = null } = {}) {
 
   const sources = JSON.parse(readFileSync(sourcesPath, "utf8"));
   const requestedCountries = flags.countries?.split(",") ?? null;
+  const countryCodes = requestedCountries
+    ? [
+        ...new Set(
+          requestedCountries.map((country) => country.trim().toUpperCase()).filter(Boolean),
+        ),
+      ].sort()
+    : null;
+  const runId = requestedCountries
+    ? `asia-${date}-country-${countryCodes.map((country) => country.toLowerCase()).join("-")}`
+    : `asia-${date}-ja-zh`;
   const asia = requestedCountries
     ? countrySources(sources, requestedCountries)
     : asiaSources(sources);
@@ -262,17 +272,18 @@ export function run(argv = process.argv.slice(2), { runner = null } = {}) {
   console.log(
     `${asia.length} sources in the lane${requestedCountries ? ` (${requestedCountries.join(", ")})` : " (ja/zh)"}`,
   );
-  const lane = fetchLane(asia, runner ?? defaultRunner({ researchDir, date }));
+  const lane = fetchLane(asia, runner ?? defaultRunner({ researchDir, runId }));
   const capped = capCandidates(lane.items, { cap });
 
-  const out = join(researchDir, `candidates-asia-${date}.json`);
-  const metaOut = join(researchDir, `candidates-asia-${date}.meta.json`);
+  const out = join(researchDir, `candidates-${runId}.json`);
+  const metaOut = join(researchDir, `candidates-${runId}.meta.json`);
   writeFileSync(out, `${JSON.stringify(capped.items, null, 2)}\n`, "utf8");
   writeFileSync(
     metaOut,
     `${JSON.stringify(
       {
         date,
+        runId,
         cap,
         lane: asia.map((source) => source.name),
         countries: [...new Set(asia.map((source) => source.country).filter(Boolean))].sort(),

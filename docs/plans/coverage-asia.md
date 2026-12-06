@@ -230,7 +230,7 @@ The regional discovery lane is now implemented. Candidate relevance, publisher r
 
 ## 7. Гейты
 
-- [x] Japanese/Chinese language feed is isolated from other languages and country runs: `asia-lane.mjs` selects only `ja`/`zh`; separate Dec 5 runs use distinct `sources.json` and `sources-regional.json` pools with independent caps.
+- [x] Japanese/Chinese language feed is isolated from other languages and country runs: `asia-lane.mjs` selects only `ja`/`zh`; date-stamped output stems include the lane and selected country codes so same-day runs cannot overwrite one another.
 - [ ] Дата у HTML-лент подтверждается на странице статьи, а не по позиции.
 - [ ] Для Google News сначала раскрывается издатель, потом парсится тело.
 - [ ] Не писать статью из выставочного анонса без работающего продукта.
@@ -318,9 +318,13 @@ The separate Shimizu Construction / XNOVA item is a distinct event from Mitsubis
 
 ## Third country-scoped rerun (2026-12-06)
 
-All nine feeds (IN, MY, SG, TW, TH, ID, PH, IL, TR) returned 592 items across the first pass and one retry; Google News (TR) recovered on retry after an initial 429. The round-robin cap retained 60. Triage for Nov 30–Dec 6 produced 54 story clusters, 59 in-window entries, no exact archive matches, and one entity-only archive match sent to review. Manual review resolved the Unitree company-name collision against `hongshan-unitree-shanyu-chuang-plan` as an unrelated funding-market roundup; the shortlist remains 40.
+All nine feeds (IN, MY, SG, TW, TH, ID, PH, IL, TR) returned 595 items in the recovered, lane-specific run; all answered on the first pass. The round-robin cap retained 60. Triage for Nov 30–Dec 6 produced 53 story clusters, 58 in-window entries, no exact archive matches and no archive-review cases; the shortlist contains 40.
 
-No new candidate passed the combined regional, freshness, source and editorial gates. The India Continental Controls / Micropolis UGV deal is the same planned prototype contract already on BRICS watch row 23, with no delivery or commissioning result. The Indonesia ARDIA / WEGO item repeats the Dec 4 MoU for future centres and manufacturing. The Turkish KOÜ item focuses on a future ship-based telesurgery goal; the research paper it references is dated Nov 25 on Springer, outside this run's seven-day window, and describes dockside simulations rather than patient surgery. Other prominent results were funding, product pricing, competitions, demonstrations or non-local stories. No source was validated for addition to the feed configuration. Raw candidates and triage remain in `docs/research/candidates-asia-2026-12-06*` and `docs/research/asia-triage-country-rerun-2026-12-06.json`.
+No new candidate passed the combined regional, freshness, source and editorial gates. The India Continental Controls / Micropolis UGV deal is the same planned prototype contract already on BRICS watch row 23, with no delivery or commissioning result. The Indonesia ARDIA / WEGO item repeats the Dec 4 MoU for future centres and manufacturing. The Turkish KOÜ item focuses on a future ship-based telesurgery goal; the research paper it references is dated Nov 25 on Springer, outside this run's seven-day window, and describes dockside simulations rather than patient surgery. Other prominent results were funding, product pricing, competitions, demonstrations or non-local stories. No source was validated for addition to the feed configuration. Country candidates are in `docs/research/candidates-asia-2026-12-06-country-id-il-in-my-ph-sg-th-tr-tw.json`; country triage is `docs/research/asia-triage-country-rerun-2026-12-06.json`.
+
+## Separate Japanese / Chinese rerun (2026-12-06)
+
+The 10 `ja`/`zh` feeds returned 556 items; the lane cap retained 60. Triage for Nov 30–Dec 6 produced 59 story clusters, all 60 candidates in-window, three published-archive matches and eight entity-only archive reviews; the shortlist contains 40. The three published matches are Qiyuan OneModel, the China robotics-trends article and the Da Vinci robotics startup bankruptcy report. Manual review resolved PUDU D5 as the same glacier-expedition story already in the local draft and Tesla's Q3/Optimus item as the same Q3 report already published. The other six matches are entity-only collisions or out-of-scope/stale results: an unrelated U.S. Asylon contract, an unresolved Google News Gemini retelling, unrelated OpenAI/Anthropic items, an undated 2025 Quasi delivery report, and a broad Science Robotics anniversary review. No fresh local deployment or measured pilot passed the gates; Yaskawa and NSK product announcements do not establish operating results. No source-list changes were warranted. Raw candidates and metadata: `docs/research/candidates-asia-2026-12-06-ja-zh*`; triage: `docs/research/asia-triage-ja-zh-rerun-2026-12-06.json`.
 
 ## 17. India follow-up (2026-12-06)
 
