@@ -205,6 +205,8 @@ Regional editorial rule: verify the date on the publisher page, use Google News 
 
 | 26 | BR | WEG Physical AI: proof of concept цифрового двойника роботизированных ячеек; постоянная лаборатория Physical AI Lab | `https://www.abdi.com.br/projeto-apoiado-pela-abdi-leva-weg-ao-1o-lugar-em-premio-nacional-de-inovacao/`; `https://developers.weg.net/institutional/BR/pt/news/premios/weg-e-destaque-no-premio-inovativos-1` | ABDI, 2026-11-12, и WEG, 2026-10-23, описывают proof of concept для виртуального моделирования и проверки роботизированных ячеек до физической установки; после проекта WEG создала постоянную лабораторию. Измеренных результатов, клиентского внедрения или физической установки источники не подтверждают. Вне декабрьского окна; Q1 watch на именованную площадку и измеримый результат. В локальном архиве совпадения нет; черновик и автоматическая лента не добавлены. |
 
+| 27 | BR | UEA / AMZ AI Robotics: humanoid AMZ S1, представленный как EduBot и включённый в работу EST/UEA | `https://uea.edu.br/index.php/2026/11/06/est-uea-promove-workshop-de-robotica-humanoide-e-inteligencia-artificial/` | UEA, 2026-11-06, сообщает, что EduBot (AMZ S1) представлен на I Workshop Robotech-In и стал частью повседневной работы EST/UEA. Источник говорит о будущем внедрении лаборатории Avancus, а не о её запуске; измеренных учебных результатов нет. Событие отличается от соглашения и фабричного плана в row 14. Дата вне декабрьского окна; локальный архив не содержит совпадения. Q1 watch: проверить конкретное использование робота и результаты в учебной работе; не делать вывод об эффективности без измерений, черновик не создавать. |
+
 ## 6. Гейты
 
 - [ ] Сюжет, а не пресс-релиз: есть факт, цифра и название организации.
