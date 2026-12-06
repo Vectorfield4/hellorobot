@@ -2,7 +2,7 @@
 
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
-Обновлено: **2026-12-05**. Чеклист дополнен результатами CIS-прогона 13 лент, источниками для RU/KZ/UZ и повторной проверкой исходного сюжета BY на СТВ. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
+Обновлено: **2026-12-06**. Чеклист дополнен результатами CIS-прогона 13 лент, источниками для RU/KZ/UZ, повторной проверкой исходного сюжета BY на СТВ и свежим разбором источников RU. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
 ## 1. Что считаем СНГ
@@ -183,6 +183,10 @@ The 13 configured feeds across RU, BY, KZ, UZ, KG and AZ returned 702 candidates
 ### Dec 5 follow-up: Severstal Robot Supermarket
 
 IT Russia's page dated 2026-12-03 describes the test site at Cherepovets with 13 manipulators. Vedomosti independently reported the same launch on 2026-11-26, which puts the event outside the Nov 29–Dec 5 freshness window. The projected 12-to-8-month integration cycle and roughly RUB 80m three-year savings are company estimates, not measured outcomes. Local archive search found no matching article. Keep the lead for a later operating result or separate deployment; do not create a December draft. Sources are recorded in `docs/article-sources.md`.
+
+### Dec 6 follow-up: Rosatom forum claims
+
+IT Russia's Dec 1 page reports 34 industrial automation projects presented at the Russian Robotics Week forum (Nov 18–20). The company's Atommedia release for the presentation is dated Nov 23, so the underlying announcement is outside the seven-day window. The reported 0.8 million person-hours is a company figure without project-level methodology; the Petrozavodskmash example and its projected 1,500 annual norm-hour saving were already reported in September. Local archive search found no matching article, but the new report adds no fresh deployment or measured result. Keep it as context and do not draft from it. Both sources are recorded in `docs/article-sources.md`.
 
 - [ ] Report qualifying coverage for RU, BY, KZ, UZ, KG and AZ by a stated period. A country with no qualifying article remains a documented gap/watchlist item; there is no per-country article quota.
 - [x] Armenia remains on the watchlist; Moldova has a working low-priority RSS feed and also remains on the watchlist.

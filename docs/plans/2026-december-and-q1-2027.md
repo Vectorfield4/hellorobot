@@ -1,6 +1,6 @@
 # Hellorobot: December 2026 and Q1 2027 delivery plan
 
-Updated: 2026-12-05. Task source: TaskCraft epic HELL-1 and children HELL-2–HELL-6, plus project-level HELL-7–HELL-12.
+Updated: 2026-12-06. Task source: TaskCraft epic HELL-1 and children HELL-2–HELL-6, plus project-level HELL-7–HELL-12.
 
 ## December 2026
 
