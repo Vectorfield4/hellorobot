@@ -1,7 +1,7 @@
 ---
 title: "На заводе ТЕХНОНИКОЛЬ в Серпухове заработал роботизированный склад"
 slug: technonicol-serpukhov-autonomous-forklifts
-date: 2026-12-01
+date: 2026-12-03
 tags: ["робототехника", "промышленность", "Россия", "логистика"]
 source_url: https://www.tn.ru/about/press/news/na-zavode-steklovolokna-tekhnonikol-v-serpukhove-zapustili-bespilotnye-pogruzchiki/
 status: draft
