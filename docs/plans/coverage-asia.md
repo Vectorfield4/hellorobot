@@ -57,7 +57,7 @@ Regional editorial rule: verify dates on publisher pages, use Google News only f
 - [x] сюжет: лицо робота с 65 искусственными мышцами, Университет Токио (26.11.2026)
 - [x] Первичная работа найдена: статья авторов на arXiv от 2026-11-24, `https://arxiv.org/abs/2611.32413`. Это исследовательский прототип: из 47 целевых FACS action units авторы воспроизвели 40 без силиконовой кожи и 30 после её установки. 65 — число wire-driven TPU muscle components, а не клиническая/эксплуатационная метрика. Дата старше окна 2026-11-30—12-06; оставить как Q1 research watch, без декабрьского черновика.
 - [ ] следующий сюжет: Donut Robotics cinnamon 1 — только если есть новый факт
-- [ ] вести глоссарий ja: 具身智能, 出货量
+- [x] JA/ZH глоссарий проверен 2026-12-06: китайское 具身智能 в японском тексте передавать как エンボディドAI (объяснение: ИИ с физическим телом, взаимодействующий со средой); не переносить китайский термин без пометы. Для японской статистики роботов использовать 出荷台数, если речь о количестве машин, и 出荷額 — о денежной стоимости; китайское 出货量 оставлять для китайских источников и сверять единицы по таблице. Проверены [японское объяснение термина](https://mypage.otsuka-shokai.co.jp/contents/business-oyakudachi/words/embodied-ai.html), [японский разбор китайского термина](https://www.world-economic-review.jp/impact/article4348.html) и [статистика JARA с отдельными показателями количества и стоимости](https://www.jara.jp/data/press/2026/260601.html).
 - [x] 2026-12-06: Ina Valley Net and abn dated their reports on 2026-12-01 and independently confirm two Kawasaki FORRO robots at Ina Central Hospital. Added Ina Valley Net to manual discovery sources and an archive-cleared draft/queue row 29; measured operating results remain unavailable.
 
 ### Южная Корея
