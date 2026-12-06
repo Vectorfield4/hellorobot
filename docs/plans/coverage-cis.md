@@ -186,7 +186,7 @@ The 14 configured CIS source feeds returned 691 candidates for the Nov 30–Dec 
 
 ### Dec 5 follow-up: Severstal Robot Supermarket
 
-IT Russia's page dated 2026-12-03 describes the test site at Cherepovets with 13 manipulators. Vedomosti independently reported the same launch on 2026-11-26, which puts the event outside the Nov 29–Dec 5 freshness window. The projected 12-to-8-month integration cycle and roughly RUB 80m three-year savings are company estimates, not measured outcomes. Local archive search found no matching article. Keep the lead for a later operating result or separate deployment; do not create a December draft. Sources are recorded in `docs/article-sources.md`.
+IT Russia's page dated 2026-12-03 describes the test site at Cherepovets with 13 manipulators. The Ministry of Industry and Trade's CRP primary release is dated Nov 27; Vedomosti independently reported the same launch on Nov 26. The source pages corroborate the launch, but the event is outside the Nov 30–Dec 6 freshness window. The projected 12-to-8-month integration cycle and roughly RUB 80m three-year savings are company estimates, not measured outcomes. Local archive search found no matching article. Keep the lead for a later operating result or separate deployment; do not create a December draft. Sources are recorded in `docs/article-sources.md`.
 
 ### Dec 6 follow-up: Rosatom forum claims
 
