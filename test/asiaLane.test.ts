@@ -205,9 +205,11 @@ describe("run", () => {
         },
       );
 
-      const pool = JSON.parse(readFileSync(join(dir, "candidates-asia-2026-10-27.json"), "utf8"));
+      const pool = JSON.parse(
+        readFileSync(join(dir, "candidates-asia-2026-10-27-ja-zh.json"), "utf8"),
+      );
       const meta = JSON.parse(
-        readFileSync(join(dir, "candidates-asia-2026-10-27.meta.json"), "utf8"),
+        readFileSync(join(dir, "candidates-asia-2026-10-27-ja-zh.meta.json"), "utf8"),
       );
 
       expect(Array.isArray(pool)).toBe(true);

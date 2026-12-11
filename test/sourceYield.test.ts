@@ -173,6 +173,7 @@ describe("attribution", () => {
         {
           title: "Bedrock Robotics закрыла $600 млн при оценке $4,1 млрд",
           url: "https://thenextweb.com/news/bedrock-robotics-600m-series-c",
+          date: "2026-10-26",
         },
       ],
     });
@@ -220,6 +221,7 @@ describe("attribution", () => {
         {
           title: "Нечто, чего кластер по заголовку не знает",
           url: "https://www.therobotreport.com/bedrock-robotics-600m/",
+          date: "2026-10-26",
         },
       ],
     });
@@ -290,14 +292,16 @@ describe("attribution", () => {
         ],
       },
       articles: [
-        { title: "Eka raises $150M", url: "https://www.therobotreport.com/a" },
+        { title: "Eka raises $150M", url: "https://www.therobotreport.com/a", date: "2026-10-26" },
         {
           title: "A welding cell buyer's guide",
           url: "https://www.therobotreport.com/welding-guide",
+          date: "2026-10-26",
         },
         {
           title: "OMRON to acquire OnLogic",
           url: "https://www.therobotreport.com/omron-acquires-onlogic",
+          date: "2026-10-26",
         },
       ],
     });
@@ -316,7 +320,13 @@ describe("attribution", () => {
     const report = measureYield({
       candidates: [candidate("The Robot Report", "https://www.therobotreport.com/a")],
       shortlist: { window: { from: "2026-10-26", to: "2026-10-27" }, shortlist: [] },
-      articles: [{ title: "Anthropic counted the robots", url: "https://www.01net.com/x" }],
+      articles: [
+        {
+          title: "Anthropic counted the robots",
+          url: "https://www.01net.com/x",
+          date: "2026-10-26",
+        },
+      ],
     });
 
     expect(report.totals.unattributed).toBe(1);
