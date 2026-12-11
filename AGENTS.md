@@ -42,6 +42,14 @@ is looser: arXiv carries `skipDays: Saturday, Sunday` and ships an empty channel
 most press centres hold releases until Monday. A run on a Saturday night sees roughly
 the same candidate count as a weekday but half of it already stale.
 
+Plan each publication run against a rolling window from **one calendar month before
+the current day through the current day, inclusive**. Recompute both dates for every
+run using the project timezone (`Europe/Moscow`); do not hard-code a date. This is the
+news publication window, not a separate evergreen-content queue. Dropshipping media
+support belongs in this same robotics news flow: connect a story to a relevant catalog
+product only when the story and product genuinely match, and never publish or select a
+story just to fill a product slot.
+
 The number is a target, never a quota. If fewer stories clear the gates, publish fewer
 and report the shortfall — never fill a batch by lowering the bar.
 
