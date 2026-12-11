@@ -1,0 +1,1007 @@
+{
+  "version": 1,
+  "source": "hellorobot",
+  "generatedAt": "2026-12-11T23:39:49.393Z",
+  "items": [
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjE=",
+      "lang": "ru",
+      "title": "Xiaomi Robotics-1: гуманоид в квартире — 30 минут, 3 комнаты, 50+ задач",
+      "excerpt": "Xiaomi запустила пробную эксплуатацию системы на базе модели Xiaomi-Robotics-1 в молодёжном общежитии компании. Робот автономно планирует и выполняет задачи по уборке и организации пространства: раскладывает предметы на",
+      "publishedAt": "2026-11-02T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/xiaomi-robotics-1-apartment-trial/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjI=",
+      "lang": "ru",
+      "title": "HD Hyundai Robotics сократила решение проблем программирования роботов на 63% с помощью ИИ",
+      "excerpt": "HD Hyundai Robotics объявила, что благодаря сотрудничеству с Palantir Technologies и использованию ИИ-агентов среднее время решения проблем с программами роботов сократилось с 21,5 до 7,9 дня — примерно на 63%. ИИ анали",
+      "publishedAt": "2026-11-02T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/hd-hyundai-robotics-ai-programming/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjM=",
+      "lang": "ru",
+      "title": "PointPilot: манипуляция через предсказание точечного потока 3D-объектов",
+      "excerpt": "Обобщение остаётся центральной проблемой робототехники: политики должны справляться с вариациями среды — разными воплощениями роботов, позами камер, раскладками сцены. Авторы PointPilot предлагают подход, который сдвига",
+      "publishedAt": "2026-11-02T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/pointpilot-manipulation-point-flow/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNTc=",
+      "lang": "ru",
+      "title": "EVS: как распределить сварку труб и фланцев между роботом и оператором",
+      "excerpt": "Роботизированная сварка трубных узлов с фланцами начинается не с выбора модели робота, а с разбора того, какие швы можно повторять из цикла в цикл. EVS предлагает рассматривать сборку стык за стыком: часть соединений от",
+      "publishedAt": "2026-11-02T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/evs-pipe-flange-welding/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNzA=",
+      "lang": "ru",
+      "title": "Pudu Robotics выпустила TOMO S — газонокосилку с автозаточкой ножей",
+      "excerpt": "Pudu Robotics, известная коммерческими сервисными роботами, вышла на рынок бытового ухода за газоном с серией PUDU TOMO S. Главная заявленная особенность — автоматическая заточка вращающихся ножей: система SharpLoop сам",
+      "publishedAt": "2026-11-02T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/pudu-tomo-s-mower/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNzE=",
+      "lang": "ru",
+      "title": "Agile Robots представила Agile ONE SN — гуманоида для исследований с поддержкой NVIDIA",
+      "excerpt": "Agile ONE SN, исследовательский гуманоид Agile Robots и NVIDIA: 71 степень свободы, тактильные руки и старт продаж в начале 2027 года.",
+      "publishedAt": "2026-11-02T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/agile-one-sn-humanoid-agile-robots/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjA=",
+      "lang": "ru",
+      "title": "Robotnik: мобильные роботы в ритейле и автоматизация инвентаризации",
+      "excerpt": "Мобильные роботы в розничной торговле решают задачу, которая плохо поддаётся ручному труду: регулярный и точный учёт товаров на полках. Robotnik описывает применение автономных мобильных платформ для инвентаризации и со",
+      "publishedAt": "2026-11-01T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/robotnik-retail-mobile-robots/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjc=",
+      "lang": "ru",
+      "title": "MiraiBit стала дистрибьютором Agile Robots и Franka Robotics в Японии",
+      "excerpt": "Компания MiraiBit заключила соглашение о дистрибуции с Agile Robots SE (Мюнхен) и входящей в её группу Franka Robotics GmbH. По условиям договора MiraiBit становится дистрибьютором всех продуктов обеих компаний на терри",
+      "publishedAt": "2026-11-01T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/mirabit-agile-robots-franka-distribution/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjQ=",
+      "lang": "ru",
+      "title": "Открытые данные: 120 гуманоидов с ценами и характеристиками, и что реально платили лаборатории",
+      "excerpt": "HumanoidStore — независимый каталог гуманоидных роботов — опубликовал свои данные в открытом виде под лицензией CC BY 4.0. Каталог содержит 120 моделей с ценами и техническими характеристиками, а также информацию о том,",
+      "publishedAt": "2026-11-01T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/open-data-120-humanoid-robots/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjY=",
+      "lang": "ru",
+      "title": "Сколько стоит автономная мобильная тележка AMR: цена, скрытые расходы и окупаемость",
+      "excerpt": "Большинство транспортных AMR стоят при покупке от 25 до 80 тысяч долларов за робота, а подписка по модели RaaS обходится примерно в 1–4 тысячи долларов в месяц на машину. Тележки Quasi Robotics Model C2 начинаются от 15",
+      "publishedAt": "2026-11-01T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/quasi-amr-cart-cost/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNTg=",
+      "lang": "ru",
+      "title": "EVS: разбор сбоев при завинчивании — от захвата винта до посадки",
+      "excerpt": "При автоматизированном завинчивании сбои редко происходят «в никуда»: они привязаны к конкретному этапу — захвату винта, входу в отверстие или посадке. EVS предлагает разбирать процесс по этим этапам и фиксировать, где",
+      "publishedAt": "2026-11-01T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/evs-screwdriving-faults/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjU=",
+      "lang": "ru",
+      "title": "28 уязвимостей нулевого дня за два дня: что AI-скорость обнаружения значит для робототехники",
+      "excerpt": "VicOne обнаружила первоначальный набор из 28 уязвимостей нулевого дня менее чем за два дня с помощью ИИ-ассистированного исследования программного обеспечения и инструментов, поддерживающих экосистему физического ИИ. Ср",
+      "publishedAt": "2026-10-31T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/zero-day-findings-robotics-security/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNTk=",
+      "lang": "ru",
+      "title": "3M и межсоединения в робототехнике: инженерия под движение, плотность и аптайм",
+      "excerpt": "Современная робототехника предъявляет к межсоединениям требования, которые раньше были несовместимы: компактность, гибкость при движении и надёжность в течение всего срока службы. 3M описывает эту задачу как инженерную",
+      "publishedAt": "2026-10-31T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/3m-interconnect-challenge-robotics/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjg=",
+      "lang": "ru",
+      "title": "RLWRLD показала на KDDI SUMMIT 2026 упаковку мелких предметов пятипалой рукой",
+      "excerpt": "RLWRLD представила на KDDI SUMMIT 2026 живую демонстрацию: робот с пятипалой рукой, близкой по ловкости к человеческой, выполнял операции отгрузки на складе с помощью собственной базовой модели RLDX-1.",
+      "publishedAt": "2026-10-29T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/rlwrl-d-5finger-packing-kddi/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNjk=",
+      "lang": "ru",
+      "title": "AGIBOT предложила метрику Worken: сколько полезной работы реально выполняют роботы",
+      "excerpt": "AGIBOT предложила на AGIBOT Innovation Day 2026 в Шанхае метрику Worken — рамку для измерения количества полезной работы, которую роботы выполняют в реальной среде. Название — словослияние Work и Token. Вместо подсчёта",
+      "publishedAt": "2026-10-29T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/agibot-worken-metric/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMzc=",
+      "lang": "ru",
+      "title": "NVIDIA обновила Isaac и представила гуманоидную платформу Agile ONE SN",
+      "excerpt": "На конференции GTC в Берлине NVIDIA масштабно обновила открытую платформу разработки роботов Isaac: выпущены эталонная гуманоидная аппаратная платформа, новый рантайм, инструменты симуляции, открытые датасеты и рабочие процессы. По словам CEO Дженсена Хуанга, «момент ChatGPT» для…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/nvidia-isaac-agile-one-humanoid/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMzE=",
+      "lang": "ru",
+      "title": "Dream Labs привлекла $90 млн и открыла Dream API: «мозг» для любого робота",
+      "excerpt": "Стартап Dream Labs из Сан-Франциско объявил о привлечении $90 млн посевого раунда и запуске Dream API — публичного интерфейса, который превращает видеопоток с камеры робота и текстовую инструкцию на обычном английском языке в моторные команды. При этом робот может быть тем, с кот…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/dream-labs-90m-dream-api/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMzg=",
+      "lang": "ru",
+      "title": "ANYbotics начала поставки ANYmal X — четвероногого робота для взрывоопасных сред",
+      "excerpt": "Швейцарская ANYbotics начала поставки ANYmal X — четвероногого робота, сертифицированного для работы во взрывоопасных средах. Машина предназначена для инспекции и мониторинга на нефтехимических предприятиях, газовых терминалах и других объектах, где присутствие человека связано с…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/anybotics-anymal-x-explosive-atmospheres/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMzI=",
+      "lang": "ru",
+      "title": "Warp Sciences вышла из стелса: роботы для автоматизации исследований лекарств",
+      "excerpt": "Компания Warp Sciences вышла из режима скрытой работы и представила платформу, которая применяет робототехнику к ранним стадиям разработки лекарств. По словам основателей, цель — автоматизировать лабораторную рутину, которая сегодня съедает большую часть времени учёных, и позволи…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/warp-sciences-robotics-drug-research/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMzk=",
+      "lang": "ru",
+      "title": "Embotech и BMW переместили 1 млн автомобилей с помощью автоматизированного вождения",
+      "excerpt": "Швейцарская компания Embotech и BMW достигли рубежа в 1 млн перемещённых автомобилей с использованием технологии автоматизированного вождения. Система применяется на производственных и логистических площадках BMW для перемещения готовых машин между зонами сборки, хранения и отгру…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/embotech-bmw-1m-vehicles-automated-driving/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMzM=",
+      "lang": "ru",
+      "title": "Machenta привлекла $40 млн: обучение роботов в симуляции без сбора реальных данных",
+      "excerpt": "Лондонский стартап Machenta, основанный в 2025 году выходцами из Имперского колледжа Лондона, объявил о привлечении $40 млн посевого раунда, который возглавили Creandum и Union Square Ventures. Компания строит фундаментальную модель для роботов, позволяющую научить машину новой з…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/machenta-40m-simulation-robot-learning/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMzQ=",
+      "lang": "ru",
+      "title": "Финансирование робототехнических стартапов выросло на 185%: Китай и США впереди",
+      "excerpt": "Глобальные венчурные инвестиции в робототехнические стартапы в третьем квартале 2026 года составили $9,9 млрд — более чем вдвое больше $4,3 млрд годом ранее, по данным Crunchbase. Это очередной квартал с инвестициями около $10 млрд и выше. Финансирование сектора робототехники за …",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/q3-2026-robotics-funding-185-percent/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMzU=",
+      "lang": "ru",
+      "title": "FANUC представила «AI Masterless Vision»: робот распознаёт новые объекты без настройки и обучения",
+      "excerpt": "Компания FANUC разработала систему физического ИИ «AI Masterless Vision» («ИИ-зрение без мастер-образца»), которая позволяет роботу видеть и понимать объекты так же, как человек, и действовать без предварительной настройки и обучения. Компания опубликовала видеоролик на официальн…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/fanuc-ai-masterless-vision/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMzY=",
+      "lang": "ru",
+      "title": "Comau и Automha показали комплексную автоматизацию пищевой промышленности на Cibus Tec 2026",
+      "excerpt": "На выставке Cibus Tec 2026 в Парме (павильон 2, стенд K038, 27–30 октября) компании Comau и Automha представили комплекс портфеля интегрированных решений для пищевой и напиточной промышленности. Вместе с Invent группа демонстрирует, как сквозные возможности связывают весь произво…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/comau-automha-food-beverage-automation/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNDA=",
+      "lang": "ru",
+      "title": "Xpanner представила автономный сваебой для строительства солнечных электростанций",
+      "excerpt": "Компания Xpanner запустила автономный сваебой, предназначенный для строительства солнечных электростанций. Машина автоматизирует установку свай — фундаментных элементов, на которых монтируются панели, — одну из самых трудоёмких и повторяющихся операций при возведении солнечных па…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/xpanner-autonomous-pile-driver-solar/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNDE=",
+      "lang": "ru",
+      "title": "Заказы на роботов в Северной Америке выросли на 24,8% в III квартале 2026 года",
+      "excerpt": "Заказы на роботов в Северной Америке выросли на 24,8% в третьем квартале 2026 года, сообщает Ассоциация развития автоматизации (A3). Рост заказов отражает ускорение внедрения робототехники в производстве и логистике на фоне нехватки рабочей силы и роста спроса на автоматизацию. …",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/north-american-robot-orders-q3-2026/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozNDI=",
+      "lang": "ru",
+      "title": "Warp Science привлекла $215 млн: бывший руководитель науки OpenAI автоматизирует мокрые лаборатории",
+      "excerpt": "Кевин Вейл, бывший руководитель научного направления OpenAI, запустил Warp Science — стартап, который автоматизирует лабораторную работу в рамках разработки лекарств. Компания привлекла $215 млн при оценке $865 млн, по словам Вейла, объявившего о запуске и финансировании в социал…",
+      "publishedAt": "2026-10-28T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/warp-science-wet-lab-automation/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMDc=",
+      "lang": "ru",
+      "title": "TOPPAN, SoftBank и Asahi Kasei создают материалы будущего на квантовых компьютерах",
+      "excerpt": "Шесть японских компаний — TOPPAN Holdings, Aisin, Asahi Kasei, SoftBank, AGC и DIC — объявили 28 октября 2026 года о начале совместного исследования по созданию платформы разработки материалов с использованием квантовых",
+      "publishedAt": "2026-10-27T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/toppan-quantum-ai-battery-materials/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMDI=",
+      "lang": "ru",
+      "title": "红杉中国 и Unitree создают «杉宇·创计划» для инвестиций в ранние embodied AI-проекты",
+      "excerpt": "28 октября 2026 года Red Sequoia China (红杉中国) и Unitree Technology (宇树科技) объявили о создании совместной инициативы «杉宇·创计划» (ShanYu·Chuang Plan), ориентированной на поиск и финансирование ранних проектов в области embo",
+      "publishedAt": "2026-10-27T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/hongshan-unitree-shanyu-chuang-plan/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyODQ=",
+      "lang": "ru",
+      "title": "Бокс за семь минут: HoloBoxing дообучает гуманоида на одной видеокарте",
+      "excerpt": "Команда HoloMotion из Horizon Robotics выложила на arXiv работу о том, как научить гуманоида боксировать за семь минут дообучения на одной видеокарте RTX 4090.",
+      "publishedAt": "2026-10-27T01:09:01.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/holoboxing-humanoid-boxing/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyODM=",
+      "lang": "ru",
+      "title": "Comau ставит Jetson в контроллеры роботов и переносит модели в Isaac Sim",
+      "excerpt": "Итальянский производитель Comau переводит свои роботы на вычислительную платформу Nvidia. Об этом компания сообщила 26 октября.",
+      "publishedAt": "2026-10-27T01:08:57.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/comau-nvidia-industrial-ai/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyODI=",
+      "lang": "ru",
+      "title": "Alibaba показала Λ-0: 62,5% успеха на Unitree G1 и открытый код",
+      "excerpt": "Подразделение Amap и Token Hub компании Alibaba показали модель Λ-0 (Lambda-0), которая учит гуманоида согласованному движению всего тела и работе двумя руками сразу.",
+      "publishedAt": "2026-10-27T01:08:54.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/alibaba-lambda-0-humanoid/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyODE=",
+      "lang": "ru",
+      "title": "Körber купила долю в NAiSE: одна система управления для 28 с лишним марок тележек",
+      "excerpt": "22 октября немецкий концерн Körber купил миноритарную долю в NAiSE GmbH. Сумму и размер пакета стороны не раскрыли. Смысл сделки в другом: NAiSE делает систему, которая управляет смешанным парком техники на одном складе.",
+      "publishedAt": "2026-10-27T01:08:50.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/koerber-naise-fleet-control/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyODA=",
+      "lang": "ru",
+      "title": "UCSF и Conceivable откроют центр автоматизации ЭКО: роботы возьмут двести ручных шагов",
+      "excerpt": "26 октября Центр репродуктивного здоровья Калифорнийского университета в Сан-Франциско и компания Conceivable Life Sciences объявили о создании исследовательского центра по автоматизации лабораторной части ЭКО.",
+      "publishedAt": "2026-10-27T01:08:47.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/ucsf-ivf-robotics-center/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNzk=",
+      "lang": "ru",
+      "title": "Topstar поставила двурукого робота на протирку оптики: ±0,05 мм и два рабочих места вместо одного",
+      "excerpt": "Китайский производитель Topstar показал рабочее место, где двурукий робот протирает оптическое стекло. Задача выглядит бытовой только до первого брака: на оптике царапина означает выбраковку детали, а сама операция до си…",
+      "publishedAt": "2026-10-27T01:08:44.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/topstar-optical-workshop/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNzg=",
+      "lang": "ru",
+      "title": "«Драконий коготь»: дрон с рукой и кистью выиграл тендер State Grid на обход линий",
+      "excerpt": "Китайская Shenmou выиграла проект State Grid по высокостабильным дронам для работ в воздухе. Аппарат Драконий коготь собран из трёх частей: сам дрон, манипулятор и многопальцевая кисть.",
+      "publishedAt": "2026-10-27T01:08:40.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/dragon-claw-state-grid/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNzc=",
+      "lang": "ru",
+      "title": "Wonik Robotics вложит 100 млрд вон в завод гуманоидов в Ванчжу",
+      "excerpt": "26 октября провинция Чолла-Пукто, уезд Ванчжу и Wonik Robotics подписали соглашение о строительстве роботизированного производства.",
+      "publishedAt": "2026-10-27T01:08:37.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/wonik-wanju-100bn-plant/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNzY=",
+      "lang": "ru",
+      "title": "Qiyuan выпустила 5000-й персональный робот: один аппарат каждые 2,5 минуты",
+      "excerpt": "25 октября китайская Qiyuan Robotics выпустила 5000-й персональный робот. Отсчёт идёт от старта продаж двух моделей, Q1 и T1, 20 сентября.",
+      "publishedAt": "2026-10-27T01:08:33.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/qiyuan-robotics-5000-units/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNzU=",
+      "lang": "ru",
+      "title": "ROKAE отгрузила 10 000 силовых рук для гуманоидов, их взяли в работу больше 80 компаний",
+      "excerpt": "26 октября ROKAE Robotics сообщила, что суммарные поставки рук с силовым управлением для гуманоидных роботов достигли 10 000 штук. Юбилейный комплект собрали в сентябре 2026 года на заводе компании в провинции Шаньдун.",
+      "publishedAt": "2026-10-27T01:08:30.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/rokae-10000-force-control-arms/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTk=",
+      "lang": "ru",
+      "title": "JPMorgan развернул оценку Unitree на 180 градусов: цель 995 юаней вместо 300",
+      "excerpt": "JPMorgan поднял рейтинг Unitree Robotics (688836.SH) сразу на две ступени — с ниже рынка до выше рынка — и увеличил целевую цену с 300 до 995 юаней к декабрю 2027 года.",
+      "publishedAt": "2026-10-26T23:30:50.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/unitree-shares-jpmorgan-upgrade/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTg=",
+      "lang": "ru",
+      "title": "72% китайских заказчиков хотят гуманоида дешевле 100 тысяч юаней — опрос Morgan Stanley",
+      "excerpt": "Спрос на гуманоидов в Китае не упал, но отодвинулся. В опросе Morgan Stanley (платформа AlphaWise, сентябрь 2026 года, 94 руководителя из промышленных, производственных и сервисных компаний) 64% респондентов назвали свои…",
+      "publishedAt": "2026-10-26T23:30:46.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/morgan-stanley-humanoid-price-survey/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTc=",
+      "lang": "ru",
+      "title": "Лаборатория в Ноттингеме сама смешивает, обжигает и достаёт образцы: робот ищет покрытия для турбин",
+      "excerpt": "В Университете Ноттингема собрали самодвижущуюся лабораторию: установка сама отвешивает и смешивает химические компоненты, отправляет образец в высокотемпературную печь, а потом достаёт его и передаёт на измерения.",
+      "publishedAt": "2026-10-26T23:30:43.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/ai-robotic-lab-heat-resistant-coatings/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTY=",
+      "lang": "ru",
+      "title": "Samsung нашла, как учить робота точной сборке на «плохих» данных",
+      "excerpt": "Команда Samsung RX Lab-China предложила метод ε4P, который позволяет обучать робота точным сборочным операциям на данных, которые обычно считаются непригодными.",
+      "publishedAt": "2026-10-26T23:30:40.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/samsung-eps4p-imperfect-data/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTU=",
+      "lang": "ru",
+      "title": "Роботы узнали форму помещения, обмениваясь одним числом с соседями",
+      "excerpt": "Группа маленьких роботов, каждый из которых не знает, где находится, и не видит стен, определила форму площадки, на которой стоит. Ни карты, ни локализации, ни общей сети: только обмен числами с ближайшими соседями.",
+      "publishedAt": "2026-10-26T23:30:36.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/robot-swarm-sound-localization/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTQ=",
+      "lang": "ru",
+      "title": "Unitree показала H2-X: прыжок через машину, подъём автомобиля и остановка человека с ножом",
+      "excerpt": "21 октября Unitree выложила демонстрационное видео H2-X Kung Fu Legend Guardian. В нём человекоподобный робот перепрыгивает автомобиль, спрыгивает с высоты, приподнимает кузов машины, чтобы освободить лежащего под ним че…",
+      "publishedAt": "2026-10-26T23:30:34.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/unitree-h2-x-security-rescue/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTM=",
+      "lang": "ru",
+      "title": "Простату удалили на расстоянии 35 миль: первая в США телеоперация между двумя больницами",
+      "excerpt": "В воскресенье хирург в штате Флорида провёл операцию пациенту, который находился в больнице в 35 милях от него. Врач Випул Патель, основатель и медицинский директор Global Robotics Institute в AdventHealth Celebration по…",
+      "publishedAt": "2026-10-26T23:30:30.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/remote-robotic-surgery-35-miles/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTI=",
+      "lang": "ru",
+      "title": "GXO ставит Digit ещё на два склада — после 100 тысяч перенесённых контейнеров",
+      "excerpt": "GXO Logistics расширяет партнёрство с Agility Robotics: гуманоиды Digit появятся ещё на двух площадках — в Стейтсвилле, штат Северная Каролина, и в Лебаноне, штат Теннесси.",
+      "publishedAt": "2026-10-26T23:30:28.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/gxo-agility-digit-expansion/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTE=",
+      "lang": "ru",
+      "title": "Schaeffler набрала заказов на компоненты гуманоидов на €400 млн",
+      "excerpt": "Портфель заказов Schaeffler в области компонентов для гуманоидных роботов вырос примерно до €400 млн. Во третьем квартале 2026 года компания подписала контракты с двумя новыми клиентами из региона Большого Китая, и это т…",
+      "publishedAt": "2026-10-26T23:30:25.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/schaeffler-humanoid-order-intake/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNTA=",
+      "lang": "ru",
+      "title": "Toyota разворачивает 400 тысяч роботов: $6,4 млрд в год на автоматизацию своих заводов",
+      "excerpt": "Toyota собирается переставить себя с позиции крупнейшего автопроизводителя на позицию робототехнического концерна. По данным Financial Times, компания планирует развернуть 400 тысяч роботов и тратить $6,4 млрд в год на а…",
+      "publishedAt": "2026-10-26T23:30:21.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/toyota-400k-robots-investment/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNDk=",
+      "lang": "ru",
+      "title": "Роботы Faraday Future переехали в отдельную компанию на Nasdaq: 2000 машин и обещание маржи",
+      "excerpt": "FF EAI Robotics Ecosystem закрыла покупку робототехнического бизнеса Faraday Future. Сделка вступила в силу 23 октября, о завершении объявили 26-го, вместе с отчётом для Комиссии по ценным бумагам США.",
+      "publishedAt": "2026-10-26T23:30:18.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/ff-eai-robotics-nasdaq/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNDg=",
+      "lang": "ru",
+      "title": "OMRON платит $675 млн за OnLogic: промышленная автоматизация докупает себе компьютер",
+      "excerpt": "OMRON покупает OnLogic за $675 млн. Японский производитель систем автоматизации забирает 100% акций компании из Вермонта, которая собирает промышленные компьютеры под заказ.",
+      "publishedAt": "2026-10-26T23:30:14.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/omron-acquires-onlogic/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNDc=",
+      "lang": "ru",
+      "title": "Qualcomm покупает PickNik — компанию, которая десять лет держит MoveIt",
+      "excerpt": "Qualcomm Technologies договорилась о покупке PickNik — небольшой компании из Боулдера, которая последние годы фактически содержит MoveIt, самый распространённый открытый фреймворк планирования движений и манипулирования.…",
+      "publishedAt": "2026-10-26T23:30:11.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/qualcomm-acquires-picknik/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNDY=",
+      "lang": "ru",
+      "title": "Bedrock Robotics закрыла $600 млн: автономные экскаваторы уже работают за деньги",
+      "excerpt": "Bedrock Robotics закрыла раунд Series C на $600 млн. Раунд совместно вели CapitalG и Emergence Capital, оценка после получения денег — $4,1 млрд, общий объём привлечённого капитала подошёл к $1 млрд.",
+      "publishedAt": "2026-10-26T23:30:07.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/bedrock-robotics-600m-series-c/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMDM=",
+      "lang": "ru",
+      "title": "KDDI и ELYZA создают ELYZA Robotics: 300 млн долларов инвестиций в physical AI к 2030 году",
+      "excerpt": "KDDI и ELYZA объявили 27 октября 2026 года о создании новой компании ELYZA Robotics, которая начала работу 1 октября 2026 года. Новая структура станет центром компетенций (CoE) группы KDDI в области physical AI: от иссл",
+      "publishedAt": "2026-10-26T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/kddi-elyza-robotics-spinout/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyNDQ=",
+      "lang": "ru",
+      "title": "Anthropic посчитала: роботы умеют 74% физической работы, но дешевле человека только на 0,3%",
+      "excerpt": "Anthropic изучила, где роботы действительно могут заменить человека, и результат получился неудобным для обеих сторон спора. Роботы уже способны выполнять 74% физических задач в США, то есть около 34% всех рабочих часов.",
+      "publishedAt": "2026-10-25T21:46:12.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/anthropic-robots-wage-economics-study/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyMzY=",
+      "lang": "ru",
+      "title": "110 гуманоидов AgiBot станцевали синхронно, и это тест на управление парком",
+      "excerpt": "110 человекоподобных роботов Expedition A3 компании AgiBot одновременно станцевали в Цзинане, административном центре провинции Шаньдун. Результат занесли в Книгу рекордов Гиннесса как самое массовое синхронное выступление гуманоидов.",
+      "publishedAt": "2026-10-25T21:40:43.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/agibot-110-humanoid-record/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyMzU=",
+      "lang": "ru",
+      "title": "Nvidia открыла Flora: разметка часа записи робота за 72 цента вместо $88",
+      "excerpt": "Лаборатория GEAR в Nvidia выложила в открытый доступ Flora — систему, которая превращает записи манипуляций человека и робота в размеченные данные для обучения. По оценке компании, обработка часа видео стоит 72 цента.",
+      "publishedAt": "2026-10-25T21:40:40.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/nvidia-flora-robot-video-annotation/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyMzQ=",
+      "lang": "ru",
+      "title": "Yaskawa обещает гуманоида через год-два: приводы свои, мозги от Tokyo Robotics",
+      "excerpt": "Японская Yaskawa Electric собирается выпустить человекоподобного робота в течение одного-двух лет. Об этом на встрече с инвесторами 9 октября сказал председатель совета директоров и президент компании Хироси Огасавара.",
+      "publishedAt": "2026-10-25T21:40:37.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/yaskawa-humanoid-robot-2027/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyMzM=",
+      "lang": "ru",
+      "title": "Promise Robotics построит 1250 домов для D.R. Horton на роботизированной фабрике",
+      "excerpt": "Торонтская Promise Robotics заключила многолетний контракт с D.R. Horton, крупнейшим застройщиком США по объёму сдачи жилья.",
+      "publishedAt": "2026-10-25T21:40:31.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/promise-robotics-dr-horton-housing/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyMzI=",
+      "lang": "ru",
+      "title": "Schaeffler открыла завод в Китае, где гуманоиды собирают приводы для гуманоидов",
+      "excerpt": "Немецкий поставщик автокомпонентов Schaeffler открыл в китайском Тайцане площадку по производству компонентов для человекоподобных роботов.",
+      "publishedAt": "2026-10-25T21:40:28.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/schaeffler-taicang-humanoid-factory/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyMzE=",
+      "lang": "ru",
+      "title": "Maven Robotics привлекла $100 млн на колёсные манипуляторы: ставка против гуманоидов",
+      "excerpt": "Калифорнийская Maven Robotics за два года прошла путь от пилота до серийных контрактов и привлекла $100 млн. Компанию основали в 2024 году, за это время она сделала четыре версии мобильных манипуляторов.",
+      "publishedAt": "2026-10-25T21:40:24.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/maven-robotics-100m-mobile-manipulators/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxOTA=",
+      "lang": "ru",
+      "title": "Eka Robotics привлекла $150 млн, чтобы робот чувствовал силу, а не копировал человека",
+      "excerpt": "Eka Robotics подняла $150 млн Series A на модель vision-force-action: робот учится чувствовать силу, а не повторять движения человека. Что стоит за заявленными 1500 операций в час и чего в цифрах нет.",
+      "publishedAt": "2026-10-24T21:40:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/eka-robotics-150m-vision-force-action/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxOTE=",
+      "lang": "ru",
+      "title": "Audi учит гуманоидов Agile Robots разбирать корзины в Ингольштадте",
+      "excerpt": "Audi испытывает гуманоидов Agile ONE на комплектации в Ингольштадте: три робота, цифровой двойник в Omniverse и миллион операций в день. Что уже работает и чего компания не раскрывает.",
+      "publishedAt": "2026-10-24T21:40:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/audi-agile-robots-humanoids-ingolstadt/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxOTI=",
+      "lang": "ru",
+      "title": "300 сотрудников Boston Dynamics просят остановить сделку с ICE на роботов Spot",
+      "excerpt": "Около 300 сотрудников Boston Dynamics просят руководство остановить поставку Spot для ICE через посредника Radeco. Позиция компании, условия запрета на вооружение и что осталось за кадром сделки на $1,3 млн.",
+      "publishedAt": "2026-10-24T21:40:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/boston-dynamics-ice-spot-employees/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxOTM=",
+      "lang": "ru",
+      "title": "Generative Bionics построит в Италии фабрику данных для гуманоидов на 5000 м²",
+      "excerpt": "Generative Bionics построит в Италии фабрику данных на 5000 м²: GENE.01 будет работать в воссозданных цехах, AMD Helios — считать. Разбираем цикл real-to-sim-to-real и аргумент суверенитета.",
+      "publishedAt": "2026-10-24T21:40:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/generative-bionics-physical-ai-data-factory/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxOTQ=",
+      "lang": "ru",
+      "title": "Bear Robotics научила гуманоида KR1 работать по демонстрациям: вывод GR00T ускорился в восемь раз",
+      "excerpt": "Bear Robotics показала KINO-2: демонстрации оператора превращаются в навыки для гуманоида KR1, а вывод GR00T на Isaac OS ускорился с 500 до 60 мс. Что известно о пилотах и чего нет в цифрах.",
+      "publishedAt": "2026-10-24T21:40:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/bear-robotics-kino-2-nvidia/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxOTU=",
+      "lang": "ru",
+      "title": "IDC: ограничения FCC срежут рынок гуманоидов в США на 58% к 2030 году",
+      "excerpt": "IDC: ограничения FCC срежут выручку гуманоидов в США на 58% к 2030 году, а потери рынка робототехники превысят $6 млрд. Что именно запретили, кто поставляет 95% машин и что это значит для покупателей.",
+      "publishedAt": "2026-10-24T21:40:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/idc-humanoid-market-fcc-58-percent/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxOTY=",
+      "lang": "ru",
+      "title": "Gritt Robotics ставит автопилот на строительную технику: 6 млн солнечных панелей за два года",
+      "excerpt": "Gritt Robotics ставит автопилот на серийную строительную технику и обещает 6 млн солнечных панелей за два года. Как устроен подход, почему выбрана солнечная энергетика и что компания не раскрывает.",
+      "publishedAt": "2026-10-24T21:40:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/gritt-robotics-solar-construction/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo0Mg==",
+      "lang": "ru",
+      "title": "Kodama привлекла $7 млн на автономные трелёвщики для лесозаготовки",
+      "excerpt": "Kodama Systems привлекла $7 млн на supervised autonomy для лесозаготовки: скиддеры под дистанционным управлением перевезли 100 тысяч тонн древесины за полгода. Разбираем экономику и ограничения модели.",
+      "publishedAt": "2026-10-23T14:57:37.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/kodama-forestry-robotics-7m/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo0MQ==",
+      "lang": "ru",
+      "title": "Gecko Robotics: ВМС США вчетверо подняли потолок контракта на роботов-инспекторов",
+      "excerpt": "ВМС США и GSA вчетверо увеличили потолок контракта Gecko Robotics: с $71 млн до более чем $300 млн за полгода. Разбираем, что сканирует Komodo, сколько экономит флот и что компания не раскрывает.",
+      "publishedAt": "2026-10-23T14:57:36.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/gecko-robotics-navy-300m-contract/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo0MA==",
+      "lang": "ru",
+      "title": "MIT показал аквабота толщиной с бумагу на живых мышечных клетках",
+      "excerpt": "Лаборатория Ritu Raman в MIT собрала плавающего робота из плёнки геля и одного слоя живых мышечных клеток. Скорость около четырёх длин тела в минуту, управление вспышками света, испытания в лабиринте.",
+      "publishedAt": "2026-10-23T14:57:35.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/mit-muscle-powered-aquabot/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo2Ng==",
+      "lang": "ru",
+      "title": "Fortescue заряжает 240-тонные самосвалы руками KUKA: 6 МВт через кабель, который человеку не поднять",
+      "excerpt": "В карьерах Пилбары, где пыль и жара выбивают технику быстрее любого конкурента, Fortescue подключила к зарядке самосвалов промышленные руки KUKA. Те самые, что обычно варят кузова на автомобильных зав",
+      "publishedAt": "2026-10-23T09:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/fortescue-kuka-robots-6mw-charging/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo2MA==",
+      "lang": "ru",
+      "title": "Барбара Маццолаи: робототехника, которая возвращает природе долг",
+      "excerpt": "Барбара Маццолаи всю карьеру обращалась к природе за вдохновением. Теперь она хочет, чтобы создаваемые ею технологии давали природе что-то взамен.",
+      "publishedAt": "2026-10-22T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/barbara-mazzolai-sustainability-robotics/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo2Mg==",
+      "lang": "ru",
+      "title": "ASPIRE: агент, который сам учится программировать роботов",
+      "excerpt": "Программирование роботов традиционно сложно: нужно организовать мультимодальное восприятие, управлять динамикой физического контакта, справляться с разнообразными конфигурациями среды и отказами. Груп",
+      "publishedAt": "2026-10-22T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/aspire-agentic-skill-discovery/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo2MQ==",
+      "lang": "ru",
+      "title": "Робототехника и автоматизация: где проходит граница и почему это важно",
+      "excerpt": "«Робототехника и автоматизация» — словосочетание, которое постоянно звучит в индустрии. Оно стоит и в названии IEEE RAS. Но что на самом деле означают эти два слова? Робототехника — подраздел автомати",
+      "publishedAt": "2026-10-22T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/robotics-and-automation-reflections/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo2Mw==",
+      "lang": "ru",
+      "title": "Mistral сделала навигационную модель на 8 млрд параметров, которой хватает одной камеры",
+      "excerpt": "Mistral выпустила Robostral Navigate, свою первую модель для навигации роботов. На вход она получает обычную RGB-картинку и текстовую инструкцию, на выходе выдаёт, куда ехать. Команды выглядят как чел",
+      "publishedAt": "2026-10-22T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/mistral-robostral-navigate/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo2NA==",
+      "lang": "ru",
+      "title": "EPFL предлагает оценивать роботов по вкладу в устойчивость, а не только по точности",
+      "excerpt": "Представьте робота, который ставит солнечные панели быстрее и точнее человека. Корпус из дорогих материалов, тяжёлая батарея, зарядка каждые несколько часов. Если затраты на сборку и эксплуатацию боль",
+      "publishedAt": "2026-10-22T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/epfl-sustainability-robotics/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo2NQ==",
+      "lang": "ru",
+      "title": "Doug Field возглавил Mind Robotics, которая строит роботов для заводов Rivian",
+      "excerpt": "Даг Филд успел поработать над электромобилями в Ford и Tesla, над автомобильным проектом Apple и был сотрудником номер один в Segway. Теперь он президент Mind Robotics, компании в области промышленног",
+      "publishedAt": "2026-10-22T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/mind-robotics-doug-field/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo3Mg==",
+      "lang": "ru",
+      "title": "Boston Dynamics возглавил Рохит Прасад, создатель Alexa",
+      "excerpt": "Рохит Прасад, 12 лет строивший Alexa и модели Nova в Amazon, возглавил Boston Dynamics с 7 октября. Теперь он отвечает за запуск Atlas на заводах Hyundai, где к 2030 году ждут 25 тысяч гуманоидов.",
+      "publishedAt": "2026-10-22T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/boston-dynamics-rohit-prasad-ceo/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo3MQ==",
+      "lang": "ru",
+      "title": "Figure показала Helix 2.5: гуманоид убирает незнакомый дом без дообучения",
+      "excerpt": "Figure привезла гуманоида в 30 незнакомых домов и попросила убрать гостиную, сложить полотенца и заправить кровать. Без дообучения Helix 2.5 справилась с 56% попыток против 9% у модели, обученной с нуля.",
+      "publishedAt": "2026-10-22T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/figure-helix-2-5-zero-shot-homes/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo3Mw==",
+      "lang": "ru",
+      "title": "Universal Robots выпустила Gen 7: коботы получили фланец под ИИ и новый контроллер",
+      "excerpt": "Universal Robots показала на IMTS седьмое поколение коботов: три новые руки, контроллер CB7 Core и фланец, который отдаёт камерам питание, данные и сигналы безопасности. Ставка сделана на physical AI и скорость внедрения.",
+      "publishedAt": "2026-10-22T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/universal-robots-gen-7-platform/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyMQ==",
+      "lang": "ru",
+      "title": "Gemini Robotics 2: целостный интеллект для роботов от стоп до кончиков пальцев",
+      "excerpt": "Google DeepMind представляет Gemini Robotics 2 — модели для целостного управления телом, ловкости рук и совместной работы роботов, с локальным запуском.",
+      "publishedAt": "2026-10-22T13:05:55.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/gemini-robotics-2-whole-body-intelligence/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxNw==",
+      "lang": "ru",
+      "title": "GM хочет, чтобы ваша машина делала за вас дела",
+      "excerpt": "General Motors видит будущий автомобиль как ассистента и автономного помощника: ИИ-ассистент OnStar AI, расширение «eyes-off»-вождения и автоматизация повседневных поручений.",
+      "publishedAt": "2026-10-22T13:05:53.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/gm-car-chores-ai/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxNQ==",
+      "lang": "ru",
+      "title": "Danu Robotics: борьба за лучшего робота-сортировщика мусора",
+      "excerpt": "Стартап из Эдинбурга делает робота H.E.R.O. для сортировки отходов: захват клешнёй, ИИ-софт и экономика, окупающая машину.",
+      "publishedAt": "2026-10-22T13:05:52.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/danu-robotics-recycling-robot/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxMw==",
+      "lang": "ru",
+      "title": "Daimon Robotics строит инфраструктуру тактильного интеллекта",
+      "excerpt": "Компания соединяет тактильные сенсоры, сбор данных, симуляцию и ИИ-модели, чтобы роботы надёжнее манипулировали объектами.",
+      "publishedAt": "2026-10-22T13:05:51.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/daimon-robotics-tactile-intelligence/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxMQ==",
+      "lang": "ru",
+      "title": "Новая рука Atlas: не похожа на человеческую, но сделана для массового производства",
+      "excerpt": "Boston Dynamics переработала кисть Atlas: 13 степеней свободы, прямой привод, без сухожилий — ради надёжности и стоимости при выпуске сотен тысяч штук.",
+      "publishedAt": "2026-10-22T13:05:50.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/atlas-robot-new-hand-mass-production/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo5",
+      "lang": "ru",
+      "title": "RoboFake: готовы ли детекторы дипфейков к человекоподобным роботам с лицом?",
+      "excerpt": "Человекоподобные роботы с лицом умеют говорить и реагировать перед камерой — новый вид атаки предъявления без единого изменённого пикселя. Готовы ли современные детекторы?",
+      "publishedAt": "2026-10-22T13:05:49.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/robofake-deepfake-detectors-humanoid-face-robots/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyOTk=",
+      "lang": "ru",
+      "title": "Восемь трендов эволюции роботов: итоги первого смотра навыков применения",
+      "excerpt": "В Пекине прошла церемония открытия первой выставки навыков применения интеллектуальных роботов, организованной Центральным телевидением Китая (CCTV). В рамках мероприятия Китайская федерация машиностроения и Исследовате",
+      "publishedAt": "2026-10-21T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/embodied-ai-eight-trends-china/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyOTY=",
+      "lang": "ru",
+      "title": "Digit 5 от Agility Robotics переходит на NVIDIA IGX Thor и готовится к промышленному масштабу",
+      "excerpt": "Agility Robotics переводит гуманоид Digit 5 на единую вычислительную платформу: онборд-вычисления робота будут стандартизованы на модулях NVIDIA IGX Thor. Об этом компания из Сейлема, штат Орегон, объявила 22 октября 20",
+      "publishedAt": "2026-10-21T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/agility-digit-5-nvidia-compute/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMDE=",
+      "lang": "ru",
+      "title": "FANUC CRX-3iA: 11-килограммовый сварочный коллаборативный робот",
+      "excerpt": "FANUC представил CRX-3iA — новый коллаборативный робот, разработанный для переноски и быстрого развёртывания. Весит он всего 11 кг, а грузоподъёмность составляет 3 кг. Аппарат предназначен для сварки крупных конструкций",
+      "publishedAt": "2026-10-21T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/fanuc-crx-3ia-cobot/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMDY=",
+      "lang": "ru",
+      "title": "Teradyne Robotics и Sereact объединяются для масштабирования physical AI в ритейле и логистике",
+      "excerpt": "Teradyne Robotics, материнская компания Universal Robots и Mobile Industrial Robots (MiR), и немецкая Sereact, разработчик ПО для physical AI, объявили о партнёрстве. Цель — ускорить внедрение адаптивной автоматизации в",
+      "publishedAt": "2026-10-21T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/teradyne-sereact-physical-ai-retail/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo4NA==",
+      "lang": "ru",
+      "title": "Tesla начала серийную сборку Optimus в Фримонте, но прибыль упала на 43%",
+      "excerpt": "Tesla начала производство гуманоида Optimus на заводе во Фримонте, штат Калифорния, в помещении, которое раньше было занято сборкой электромобилей.",
+      "publishedAt": "2026-10-21T09:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/tesla-optimus-fremont-production/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo4NQ==",
+      "lang": "ru",
+      "title": "Microduck за $399 научили ходить в Isaac Lab: 4096 копий и 1,25 млн шагов в секунду",
+      "excerpt": "NVIDIA и Hugging Face 21 октября опубликовали пошаговый разбор: как обучить походку для открытого двуногого робота Microduck в симуляции и перенести готовую политику на железо.",
+      "publishedAt": "2026-10-21T09:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/microduck-isaac-lab-walking-policy/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMDQ=",
+      "lang": "ru",
+      "title": "Мобо: Chery выпускает первого домашнего гуманоида и строит канал из 300 центров",
+      "excerpt": "21 октября 2026 года в Уху, провинция Аньхой, прошла глобальная презентация первого потребительского семейного гуманоида Mobo от компании 墨甲 (MoJia) — робототехнического подразделения Chery. На мероприятие собрались бол",
+      "publishedAt": "2026-10-20T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/mobo-robot-global-launch/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyOTU=",
+      "lang": "ru",
+      "title": "AGCO и Agility Robotics: гуманоид Digit на заводе в Хесстоне с 2027 года",
+      "excerpt": "AGCO и Agility Robotics подписали коммерческое соглашение о внедрении AI-гуманоидной автоматизации на производстве. Пилотный проект в США должен стартовать в 2027 году и начнётся с завода AGCO в Хесстоне, штат Канзас.",
+      "publishedAt": "2026-10-19T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/agco-agility-digit-hesston-pilot/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDo4Mw==",
+      "lang": "ru",
+      "title": "Agility показала Digit 5: гуманоид потяжелел до 120 кг, чтобы работать без защитной клетки",
+      "excerpt": "Agility Robotics выпустила Digit 5 — гуманоида, который должен стать первым, кто работает рядом с людьми без ограждений и при этом выдерживает полную смену.",
+      "publishedAt": "2026-10-19T09:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/agility-digit-5-safety-redesign/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoxOQ==",
+      "lang": "ru",
+      "title": "Учим роботов чувствовать: тактильное имитационное обучение на AI Worker",
+      "excerpt": "Все, кто обучал визуальные политики имитационного обучения, знают предел камер: манипуляции, богатые контактом, с деформируемыми объектами.",
+      "publishedAt": "2026-10-17T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/ai-worker-tactile-imitation-learning/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyOTg=",
+      "lang": "ru",
+      "title": "Vicarious Surgical: «убийца Da Vinci» объявил о ликвидации",
+      "excerpt": "Американская компания Vicarious Surgical, разработчик робота для минимально инвазивной хирургии, нацеленного на конкуренцию с Da Vinci, провела собрание акционеров, на котором подавляющее большинство голосов одобрило по",
+      "publishedAt": "2026-08-02T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/da-vinci-robotics-startup-bankruptcy/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDoyOTc=",
+      "lang": "ru",
+      "title": "Boston Dynamics построит в Уолтеме центр робототехники и ИИ за $100 млн",
+      "excerpt": "Boston Dynamics объявила 24 июня 2026 года о планах превратить здание площадью 323 000 кв. футов по адресу 1601 Trapelo Road (Reservoir Place) в Уолтеме в передовой центр робототехники и ИИ. Объект расположен рядом с су",
+      "publishedAt": "2026-06-23T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/boston-dynamics-waltham-expansion/",
+      "provenance": "hellorobot-live"
+    },
+    {
+      "source": "hellorobot",
+      "id": "cG9zdDozMDU=",
+      "lang": "ru",
+      "title": "OneRobotics выпустила oneModel 1.7: первый собственный world-action model показал 99% на LIBERO",
+      "excerpt": "OneRobotics (OneRobotics, 6600.HK), которую называют первой публичной компанией в сегменте семейных гуманоидов, выпустила собственный world-action model oneModel 1.7 FrontoStria-RL. Модель ориентирована на реальные дома",
+      "publishedAt": "2026-05-20T21:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/qiyuan-one-model-1-7-embodied/",
+      "provenance": "hellorobot-live"
+    }
+  ]
+}

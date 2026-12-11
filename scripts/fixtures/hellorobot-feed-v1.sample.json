@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "source": "hellorobot",
+  "generatedAt": "2026-12-09T00:00:00.000Z",
+  "items": [
+    {
+      "source": "hellorobot",
+      "id": "sample-post-id",
+      "lang": "ru",
+      "title": "Пример опубликованной статьи",
+      "excerpt": "Пример записи контракта для проверки потребителя.",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "canonicalUrl": "https://hello-robot.ru/news/sample-post/",
+      "provenance": "hellorobot-live"
+    }
+  ]
+}
