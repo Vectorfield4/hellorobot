@@ -19,6 +19,7 @@ export interface PublishedArticle {
   title?: string | null;
   url: string;
   slug?: string | null;
+  date?: string | null;
 }
 
 export interface YieldRow {
