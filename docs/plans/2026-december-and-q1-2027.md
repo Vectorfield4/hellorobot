@@ -1,6 +1,6 @@
 # Hellorobot: December 2026 and Q1 2027 delivery plan
 
-Updated: 2026-12-06. Task source: TaskCraft epic HELL-1 and children HELL-2–HELL-6, plus project-level HELL-7–HELL-12.
+Updated: 2026-12-12. Task source: TaskCraft epic HELL-1 and children HELL-2–HELL-6, HELL-13, HELL-14 and HELL-16, plus project-level HELL-7–HELL-12. HELL-15 is a separate cross-project integration task and is tracked in its own issue.
 
 ## December 2026
 
@@ -139,3 +139,10 @@ node scripts/asia-lane.mjs --sources scripts/sources-regional.json --countries I
 - Dec 6 source-yield measurement was tightened to use only `status: published` archive entries and, for dated runs, only articles whose source publication date falls in the run window. The completed country Asia, BRICS and ja/zh runs currently show 0 attributable published articles (60 capped candidates each; 58/48/60 fresh; 42/40/40 shortlisted stories). Drafts are excluded from yield, though they remain in archive dedupe. No source weights were changed; revisit after qualifying articles from these windows are published and include complete retry/run inputs.
 - Dec 6 Brazil Q1 watch: ABDI (page dated Nov 12) and WEG (Oct 23) describe WEG Physical AI, a digital-twin proof of concept for simulating and validating robotic cells, followed by WEG's permanent Physical AI Lab. Neither reports physical deployment at a named customer or measured operating results. Outside December freshness; archive search found no matching event. Added BRICS queue row 26 for Q1 follow-up; no draft or automated feed added.
 - Dec 6 Brazil Q1 follow-up: UEA's primary page dated Nov 6 reports the AMZ S1 humanoid presented as EduBot at EST/UEA's I Workshop Robotech-In and says it would become part of the school's daily routine. The same source says Lab Avancus is still planned; it reports no measured educational outcomes. Local archive search found no matching story. Added separate BRICS queue row 27, cross-referenced to the distinct partnership/factory watch in row 14; outside December freshness and no draft created.
+
+## Interim TaskCraft checkpoint — 2026-12-12
+
+- HELL-16 is In Progress. HELL-17 supplier discovery and HELL-19's December news-to-product map are Done. The manual NERA URL/CSV fallback is documented in `docs/plans/supplier-discovery-2026-12-12.md`; only the HoloMotion-2 / Unitree G1 match was confirmed in the dated product map. HELL-20 remains blocked on MarketDS schema MDS-8; HELL-18 remains blocked on HELL-20 and MarketDS reader/writer verification MDS-9.
+- HELL-2 and HELL-3 follow-ups remain scheduled for Dec 14–23. No early regional run or article was added to this checkpoint; the follow-up must use its actual run dates, source-page dates, event deduplication and body-quality gates.
+- HELL-14's 28-full-day SEO measurement window began Dec 4; the earliest readout remains Jan 1, 2027. HELL-12 remains blocked until that readout.
+- This checkpoint does not replace HELL-1's Dec 28–31 year-end reconciliation or the final Q1 queue refresh.
