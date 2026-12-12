@@ -2,6 +2,8 @@
 
 Regional editorial rule: verify dates on publisher pages, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local articles/ archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
+Publication-run window: recompute one calendar month before the current date through the current date inclusive in Europe/Moscow. Older dated run notes retain the window used for those runs.
+
 Обновлено: **2026-12-06**. Чеклисты учитывают два региональных прогона 9 стран, японско-китайский baseline и последующие проверки, включая India follow-up. Локальные черновики не опубликованы; дата среза архивной таблицы указана отдельно.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
@@ -344,3 +346,6 @@ The 10 Japanese/Chinese publishers returned 554 candidates; the lane cap retaine
 - Added three unpublished Japan drafts: [NSK QDD actuators](../../articles/nsk-humanoid-qdd-actuators-2026.ru.md) (Nov 26; 796-word primary body; market launch remains a target), [Yaskawa MOTOMAN NEXT](../../articles/yaskawa-motoman-next-dual-arm-ai-robot.ru.md) (Dec 1; 740-word primary body; sales have begun), and [Mitsui Fudosan / SEQSENSE SQ-2](../../articles/iris-ohyama-sq2-security-deployment-mitsui-fudosan.ru.md) (Dec 10; 1,677-word primary body; deployment is planned across eight sites). Each passes the local draft duplicate gate.
 - China Guohua and Indonesia Mitra Keluarga are cross-listed from the BRICS pool, not counted as separate stories.
 - No generic product tags were added: none of these exact story subjects matched a published catalog item. No source-list change or product slot influenced selection.
+
+
+Country tally for new drafts in this Dec 12 batch (2026-11-12 to 2026-12-12 window): Japan 3 (NSK, Yaskawa, Mitsui Fudosan/SEQSENSE); China 1 (Guohua, cross-listed); Indonesia 1 (Mitra Keluarga, cross-listed); no other new country drafts were added in this batch. Counts are by event country and count shared stories once; they do not replace the cumulative qualifying-coverage report.

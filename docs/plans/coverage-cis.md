@@ -2,6 +2,8 @@
 
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
+Publication-run window: recompute one calendar month before the current date through the current date inclusive in Europe/Moscow. Older dated run notes retain the window used for those runs.
+
 Обновлено: **2026-12-06**. Чеклист дополнен результатами CIS-прогона 13 лент, источниками для RU/KZ/UZ, повторной проверкой исходного сюжета BY на СТВ и свежим разбором источников RU. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
@@ -169,7 +171,7 @@ Q1 watch: Media-Polesye's 2026-10-27 local report says two robotic BELAZ haul tr
 - [ ] Дедуп по сюжету, а не по URL: `triage-candidates.mjs --known-articles articles`.
 - [ ] Тело источника не короче 300 слов или подтверждено вторым источником.
 - [ ] Военные дроны без гражданской робототехники — не сюжет для сайта.
-- [ ] Дата не старше 7 дней; политика и регуляторика — до 14 дней.
+- [x] For publication runs, calculate the rolling one-calendar-month window inclusively in Europe/Moscow; applied on 2026-12-12 for 2026-11-12 through 2026-12-12.
 - [ ] В статье есть цифра, название организации и проверяемый факт.
 - [ ] Теги совпадают с `src/shared/config/productTags.ts`.
 - [ ] `source_url` ведёт на первоисточник, а не на агрегатор.
@@ -205,3 +207,6 @@ The CIS fetcher queried 14 sources and returned 703 items. The joint CIS/BRICS/j
 - Added two unpublished, source-verified Russia drafts: [Istok/MIREA factory pilot](../../articles/istok-mirea-mobile-manipulator-factory-pilot.ru.md) (publisher page dated Dec 9; 877 words; a Fryazino experimental pilot, with planned serial production kept as future work) and [MC-21 door riveting](../../articles/yakovlev-mc21-robotic-door-riveting.ru.md) (AVSIM page dated Nov 28; 726 words; three door types, with no claimed measured productivity result). Both pass `triage-candidates.mjs draft`.
 - The Uzbekistan Eco Drip Lux / KUKA story is the already existing local draft `eco-drip-lux-kuka-irrigation-robots`; it remains one story and was not drafted again.
 - No feed configuration changed. Remaining countries and unsupported candidates stay on their existing watchlists; the March 31, 2027 archive-share snapshot remains the closure measure.
+
+
+Country tally for new drafts in this Dec 12 batch (2026-11-12 to 2026-12-12 window): Russia 2 (Istok/MIREA and MC-21); Belarus, Kazakhstan, Uzbekistan, Kyrgyzstan, Azerbaijan, Armenia, Moldova, Tajikistan and Turkmenistan 0 new drafts in this batch. This is a batch-addition count; existing drafts and earlier Q1 work remain in the archive and each country still needs a cumulative qualifying-coverage report.

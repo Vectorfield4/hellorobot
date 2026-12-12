@@ -2,6 +2,8 @@
 
 Regional editorial rule: verify the date on the publisher page, use Google News only for discovery, cite a primary source or independent confirmation, and deduplicate against the local `articles/` archive only. Unsupported items stay in observation; do not lower editorial standards to fill a country. WooCommerce, order checks, and reader/buyer interviews are out of scope.
 
+Publication-run window: recompute one calendar month before the current date through the current date inclusive in Europe/Moscow. Older dated run notes retain the window used for those runs.
+
 Обновлено: **2026-12-06**. Чеклист учитывает девятистрановой прогон, проверку очереди и событийный backlog review. Локальные черновики не опубликованы; архивные числа относятся к дате среза ниже.
 Источники правды: `scripts/sources.json`, `articles/`, `docs/article-sources.md`.
 
@@ -271,3 +273,6 @@ The nine-country fetch returned 599 items on its first pass. Egypt was retried o
 - Added the unpublished China [Guohua embodied-robotics pilot platform](../../articles/china-guohua-embodied-robotics-pilot-platform.ru.md), a Dec 7 government page with an 817-word body. The stated capacity is 5,000 units/year, not reported production; the 20,000 sq m and three-phase figures remain project plans.
 - Cross-listed the Indonesia [Mitra Keluarga ROSA Knee report](../../articles/mitra-keluarga-rosa-50-knee-operations.ru.md) once. Tek.id is dated Dec 10 and reports more than 50 procedures since Dec 2025; the same hospital-reported count appeared in two earlier retellings and is one story, not three independent confirmations. No clinical outcome or comparison claim is made.
 - Both drafts pass the local archive story-deduplication gate. No source was added to the automated feed configuration; unsupported country gaps remain open, with no quota-based selection.
+
+
+Country tally for new drafts in this Dec 12 batch (2026-11-12 to 2026-12-12 window): Indonesia 1 (Mitra Keluarga ROSA Knee); China 1 (Guohua pilot platform, cross-listed); India, Brazil, South Africa and the UAE 0 new drafts in this batch. This is not a cumulative country-coverage or archive-share result. Stories are counted once across regional plans.
