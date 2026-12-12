@@ -262,3 +262,12 @@ Manual India search on Dec 5 found local reports that Vedanta Aluminium had depl
 ### Проверка статуса черновика Lupa
 
 Черновик от 23.11 старше семидневного окна на дату прогона 04.12. MassRobotics указывает Lupa Robotics как компанию из Сан-Франциско, поэтому происхождение основателя из ЮАР само по себе не закрывает показатель местной компании или внедрения ([MassRobotics](https://www.massrobotics.org/massrobotics-announces-5th-cohort-of-healthcare-robotics-startup-catalyst-program/)). В тексте также указано, что раунд возглавил Long Journey Ventures; обзор AT Pulse утверждает, что TechCabal и более ранний материал не называют ведущего инвестора ([AT Pulse](https://www.at-pulse.com/stories/10214/)). До проверки исходной публикации TechCabal и отчёта AfROB не публиковать черновик и не учитывать его как покрытие ЮАР.
+
+
+### Early monthly run ? 2026-12-12
+
+The nine-country fetch returned 599 items on its first pass. Egypt was retried once and returned 104 items, adding no unique candidate; the pool was capped at 60. The joint regional review used 2026-11-12 through 2026-12-12. Its combined counts are recorded in `docs/plans/2026-december-and-q1-2027.md` and are not BRICS-only yield.
+
+- Added the unpublished China [Guohua embodied-robotics pilot platform](../../articles/china-guohua-embodied-robotics-pilot-platform.ru.md), a Dec 7 government page with an 817-word body. The stated capacity is 5,000 units/year, not reported production; the 20,000 sq m and three-phase figures remain project plans.
+- Cross-listed the Indonesia [Mitra Keluarga ROSA Knee report](../../articles/mitra-keluarga-rosa-50-knee-operations.ru.md) once. Tek.id is dated Dec 10 and reports more than 50 procedures since Dec 2025; the same hospital-reported count appeared in two earlier retellings and is one story, not three independent confirmations. No clinical outcome or comparison claim is made.
+- Both drafts pass the local archive story-deduplication gate. No source was added to the automated feed configuration; unsupported country gaps remain open, with no quota-based selection.

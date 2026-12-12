@@ -196,3 +196,12 @@ IT Russia's Dec 1 page reports 34 industrial automation projects presented at th
 - [x] Armenia remains on the watchlist; Moldova has a working low-priority RSS feed and also remains on the watchlist.
 - [ ] The 10% CIS archive share is an indicative benchmark, not an article quota. Baseline: 3 of 111 article files for 2026-03-24–2026-11-28 (101 published, 10 drafts), classified approximately by `source_url` host. For the March 31, 2027 snapshot, use the inclusive `date` range 2026-03-24–2027-03-31; denominator is all unique `.ru.md` article files in that interval, including drafts to match the baseline, and report draft/published counts separately. Keep this host-based share distinct from qualifying story coverage by event country.
 - [ ] Continue the existing source, date, archive-deduplication and editorial checks for each new candidate; do not close unsupported country items.
+
+
+### Early monthly run ? 2026-12-12
+
+The CIS fetcher queried 14 sources and returned 703 items. The joint CIS/BRICS/ja-zh candidate review used the rolling window 2026-11-12 through 2026-12-12; joint counts are recorded in `docs/plans/2026-december-and-q1-2027.md` and are not attributed to an individual country.
+
+- Added two unpublished, source-verified Russia drafts: [Istok/MIREA factory pilot](../../articles/istok-mirea-mobile-manipulator-factory-pilot.ru.md) (publisher page dated Dec 9; 877 words; a Fryazino experimental pilot, with planned serial production kept as future work) and [MC-21 door riveting](../../articles/yakovlev-mc21-robotic-door-riveting.ru.md) (AVSIM page dated Nov 28; 726 words; three door types, with no claimed measured productivity result). Both pass `triage-candidates.mjs draft`.
+- The Uzbekistan Eco Drip Lux / KUKA story is the already existing local draft `eco-drip-lux-kuka-irrigation-robots`; it remains one story and was not drafted again.
+- No feed configuration changed. Remaining countries and unsupported candidates stay on their existing watchlists; the March 31, 2027 archive-share snapshot remains the closure measure.

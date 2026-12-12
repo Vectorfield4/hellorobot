@@ -335,3 +335,12 @@ Tamil Nadu DIPR press release No. 1144 is dated Nov 30 and confirms an MoU with 
 ## 16. Taiwan follow-up (2026-12-05)
 
 PMC's Dec 3 report on 和技精密's paper-roll loading system is fresh within the seven-day window and comes from the center that executed the government-supported development project. The on-page account says a European customer bought the first machine and the loading task now takes one worker instead of two. It also says unloading remains under test and gives no measured productivity or safety results. The parser extracted 2,734 words and confirmed the page date. Local event-level archive dedupe found no match. Draft `articles/heji-precision-robotic-roll-loading-taiwan.ru.md` keeps the project details attributed to PMC and distinguishes reported operation from measured outcome. No additional feed source was needed from this single case.
+
+
+## Early ja/zh and regional cross-list ? 2026-12-12
+
+The 10 Japanese/Chinese publishers returned 554 candidates; the lane cap retained 60 and no publisher retry was needed. Review used the rolling window 2026-11-12 through 2026-12-12. The joint regional candidate and archive counts are in `docs/plans/2026-december-and-q1-2027.md`; they are not assigned to a single country.
+
+- Added three unpublished Japan drafts: [NSK QDD actuators](../../articles/nsk-humanoid-qdd-actuators-2026.ru.md) (Nov 26; 796-word primary body; market launch remains a target), [Yaskawa MOTOMAN NEXT](../../articles/yaskawa-motoman-next-dual-arm-ai-robot.ru.md) (Dec 1; 740-word primary body; sales have begun), and [Mitsui Fudosan / SEQSENSE SQ-2](../../articles/iris-ohyama-sq2-security-deployment-mitsui-fudosan.ru.md) (Dec 10; 1,677-word primary body; deployment is planned across eight sites). Each passes the local draft duplicate gate.
+- China Guohua and Indonesia Mitra Keluarga are cross-listed from the BRICS pool, not counted as separate stories.
+- No generic product tags were added: none of these exact story subjects matched a published catalog item. No source-list change or product slot influenced selection.
