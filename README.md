@@ -20,7 +20,8 @@ order form talk to WordPress at request time.
 ## Stack
 
 - Astro 7 (SSG) + React 19 + TypeScript 5 (strict)
-- Biome 2 (lint/format), Vitest 3 (tests)
+- Biome 2 (lint/format), Vitest 5 (tests)
+- Node.js 24 or newer (`package.json` engine requirement)
 - Posts via WPGraphQL at build time; products via Store API; demo product fixtures in dev
 
 ## Commands
@@ -29,6 +30,9 @@ order form talk to WordPress at request time.
 - `npm run build` — type-check and build
 - `npm run test` — run tests
 - `npm run lint` / `npm run format` — Biome
+
+See [docs/development.md](docs/development.md) for the verification order, build data modes,
+CI and deployment triggers, and commit hooks.
 
 ## Catalog
 
@@ -79,9 +83,10 @@ node scripts/content-snapshot.mjs
 
 ### Products into WooCommerce
 
-```bash
-# the shop tree lives in the global skills repo, not in this project
-/add-products                    # or: node "$env:USERPROFILE/.config/opencode/skills/content/shop-audit/scripts/audit.mjs"
+Run `/add-products` in the agent interface, or execute the shared shop audit from PowerShell:
+
+```powershell
+node "$env:USERPROFILE/.config/opencode/skills/content/shop-audit/scripts/audit.mjs"
 ```
 
 The tree audits article tags, harvests brand catalogues, maps models to blog tags, gates on
@@ -101,7 +106,7 @@ Article publishing uses the local `wp-publish` skill and the WordPress REST API.
 Set `HELLOROBOT_APP_PASSWORD` to an application password for the WP admin user
 (username `admin` by default):
 
-```bash
+```powershell
 # Windows (user-level)
 [Environment]::SetEnvironmentVariable("HELLOROBOT_APP_PASSWORD", "xxxx xxxx xxxx xxxx", "User")
 ```
@@ -109,10 +114,12 @@ Set `HELLOROBOT_APP_PASSWORD` to an application password for the WP admin user
 ## Article sources
 
 Robotics news sources we parse (no API keys): [docs/article-sources.md](docs/article-sources.md).
-The parsing code lives in the skills repo, mounted as `.opencode/skills/data`; this
-repository keeps only the source list, `scripts/sources.json`.
+The article workflow is documented in [AGENTS.md](AGENTS.md). It uses shared skills for
+candidate fetching and WordPress coverage checks, plus project-local scripts for the Asia
+lane, triage, interest scoring, and article extraction. The source list is
+`scripts/sources.json`; the shared skills are not mounted under `.opencode` in this repo.
 
-```bash
-npm run fetch:candidates                    # RSS/Atom/HN → candidates JSON
-npm run extract:article -- <url>            # article body via Mozilla Readability
+```powershell
+node scripts/asia-lane.mjs [--date YYYY-MM-DD] [--cap 60]
+node scripts/extract-article.mjs --url <url>
 ```

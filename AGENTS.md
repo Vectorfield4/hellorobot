@@ -1,5 +1,10 @@
 # hellorobot
 
+Use the shared [workspace instructions](../AGENTS.md) for the general
+development workflow and [project development guide](docs/development.md) for
+Hellorobot's commands, verification order, caches, and deployment boundaries.
+This file remains authoritative for the robotics news content pipeline.
+
 ## Stack
 Astro 7 (SSG) + React 19 + TypeScript 5 strict + Vitest + Biome 2
 
@@ -22,7 +27,7 @@ FSD + Atomic Design under `src/`.
 ## Content pipeline
 
 Articles are a single markdown file each: `articles/<slug>.ru.md`. The site serves
-one locale (`astro.config.ts`, `i18n.locales: ["ru"]`), so there is no EN mirror:
+one locale (`astro.config.mjs`, `i18n.locales: ["ru"]`), so there is no EN mirror:
 an `.en.md` file gets no route, no reader and no build consumer, and only doubles
 the tokens of every later read of the story. Do not write one.
 There is no `content/plan/`, no generation queue, no cover gate and no related entities,
@@ -96,8 +101,8 @@ Quality floor, the rules that stay no matter the target:
 
 ### 2. Find articles
 
-```bash
-node "$env:USERPROFILE/.config/opencode/skills/data/news-fetcher/scripts/fetch-candidates.mjs" \
+```powershell
+node "$env:USERPROFILE/.config/opencode/skills/data/news-fetcher/scripts/fetch-candidates.mjs" `
   --sources scripts/sources.json --out docs/research/candidates-<date>.json
 ```
 
@@ -170,8 +175,8 @@ forbid.
 
 Then the second pass, for what is live in WordPress but not yet in the archive:
 
-```bash
-node "$env:USERPROFILE/.config/opencode/skills/data/published-check/scripts/check.mjs" \
+```powershell
+node "$env:USERPROFILE/.config/opencode/skills/data/published-check/scripts/check.mjs" `
   --file docs/research/candidates-<date>.json --articles articles \
   --wp docs/research/collected.json --out docs/research/coverage-<date>.json
 ```
@@ -279,4 +284,7 @@ published, and the page count grows only after step 7. Commit the article file a
 `docs/collected/<date>.yaml` together, with `content:` or `news:`.
 
 ## Workflow
-- Commit after every change (small, focused commits). Husky bumps the patch version on each commit.
+- Follow [docs/development.md](docs/development.md) for acceptance criteria,
+  check order, and production boundaries.
+- Commit after every change in a small, focused commit. Husky bumps the patch
+  version on each commit.
