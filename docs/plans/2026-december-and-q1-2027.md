@@ -143,7 +143,7 @@ node scripts/asia-lane.mjs --sources scripts/sources-regional.json --countries I
 ## Interim TaskCraft checkpoint — 2026-12-12
 
 - HELL-16 is In Progress. HELL-17 supplier discovery and HELL-19's December news-to-product map are Done. The manual NERA URL/CSV fallback is documented in `docs/plans/supplier-discovery-2026-12-12.md`; only the HoloMotion-2 / Unitree G1 match was confirmed in the dated product map. HELL-20 remains blocked on MarketDS schema MDS-8; HELL-18 remains blocked on HELL-20 and MarketDS reader/writer verification MDS-9.
-- HELL-2 and HELL-3 follow-ups remain scheduled for Dec 14–23. No early regional run or article was added to this checkpoint; the follow-up must use its actual run dates, source-page dates, event deduplication and body-quality gates.
+- The early CIS, BRICS and ja/zh runs started Dec 12, ahead of the next planned Dec 14-23 CIS/BRICS follow-up. The early run produced seven drafts as detailed below. Any later rerun must use its actual dates and deduplicate against these stories, source pages and the local archive.
 - HELL-14's 28-full-day SEO measurement window began Dec 4; the earliest readout remains Jan 1, 2027. A provisional Dec 4-11 Metrica snapshot has 2 non-robot search visits (depth 1.0), 1 returning-user session, and a landing-page query that returned no rows with a sensitive-data flag. No path-level result is recorded. This is not the final readout; HELL-12 remains blocked until Jan 1.
 - This checkpoint does not replace HELL-1's Dec 28–31 year-end reconciliation or the final Q1 queue refresh.
 
