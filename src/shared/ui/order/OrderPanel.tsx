@@ -159,7 +159,7 @@ export default function OrderPanel({ productId, productName }: Props) {
         aria-expanded={open}
         onClick={() => setOpen(true)}
       >
-        Заказать
+        Уточнить цену и наличие
       </button>
 
       <noscript>
