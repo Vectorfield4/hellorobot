@@ -337,7 +337,7 @@ Tamil Nadu DIPR press release No. 1144 is dated Nov 30 and confirms an MoU with 
 PMC's Dec 3 report on 和技精密's paper-roll loading system is fresh within the seven-day window and comes from the center that executed the government-supported development project. The on-page account says a European customer bought the first machine and the loading task now takes one worker instead of two. It also says unloading remains under test and gives no measured productivity or safety results. The parser extracted 2,734 words and confirmed the page date. Local event-level archive dedupe found no match. Draft `articles/heji-precision-robotic-roll-loading-taiwan.ru.md` keeps the project details attributed to PMC and distinguishes reported operation from measured outcome. No additional feed source was needed from this single case.
 
 
-## Early ja/zh and regional cross-list ? 2026-12-12
+## Early ja/zh and regional cross-list - 2026-12-12
 
 The 10 Japanese/Chinese publishers returned 554 candidates; the lane cap retained 60 and no publisher retry was needed. Review used the rolling window 2026-11-12 through 2026-12-12. The joint regional candidate and archive counts are in `docs/plans/2026-december-and-q1-2027.md`; they are not assigned to a single country.
 

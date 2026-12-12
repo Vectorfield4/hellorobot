@@ -198,7 +198,7 @@ IT Russia's Dec 1 page reports 34 industrial automation projects presented at th
 - [ ] Continue the existing source, date, archive-deduplication and editorial checks for each new candidate; do not close unsupported country items.
 
 
-### Early monthly run ? 2026-12-12
+### Early monthly run - 2026-12-12
 
 The CIS fetcher queried 14 sources and returned 703 items. The joint CIS/BRICS/ja-zh candidate review used the rolling window 2026-11-12 through 2026-12-12; joint counts are recorded in `docs/plans/2026-december-and-q1-2027.md` and are not attributed to an individual country.
 
