@@ -2,14 +2,15 @@
 
 Planning window: 2026-11-12 through 2026-12-12, inclusive. The dates are the publisher dates in article frontmatter. This is a dated snapshot; recompute the rolling month for every later planning run in Europe/Moscow.
 
-Archive scan: 46 Russian article files in the window; 0 marked published and 46 marked draft.
+Archive scan: 47 Russian article files in the window; 0 marked published and 47 marked draft.
 
-A product is listed only when the story names the catalog model or its subject and use fit the story specifically. A generic tag such as robots, humanoids, or manipulators is not enough by itself. ?No matching product? leaves editorial selection unchanged.
+A product is listed only when the story names the catalog model or its subject and use fit the story specifically. A generic tag such as robots, humanoids, or manipulators is not enough by itself. A no-match result leaves editorial selection unchanged.
 
 | Date | Article | Status | Product match |
 | --- | --- | --- | --- |
 | 2026-11-17 | [FDA разрешило использовать роботизированную систему Medtronic Hugo в общей хирургии](../../articles/medtronic-hugo-general-surgery-clearance.ru.md) | draft | No matching product confirmed |
 | 2026-11-17 | [Робот Ottonomy начал работать в больнице Sheba в Израиле](../../articles/ottonomy-sheba-medical-center-israel.ru.md) | draft | No matching product confirmed |
+| 2026-11-19 | [В России утвердили ГОСТ Р 72964-2026 для учебной робототехники](../../articles/gost-r-72964-2026-educational-robotics-safety.ru.md) | draft | No matching product confirmed |
 | 2026-11-23 | [ЮАР: Lupa Robotics привлекла $1,67 млн на данные о человеческой ловкости](../../articles/lupa-robotics-south-africa-seed.ru.md) | draft | No matching product confirmed |
 | 2026-11-26 | [NSK расширила линейку актуаторов для гуманоидов и разработала привод QDD](../../articles/nsk-humanoid-qdd-actuators-2026.ru.md) | draft | No matching product confirmed |
 | 2026-11-27 | [В Казахстане заработали правила беспилотных перевозок: за машиной следит удалённый оператор](../../articles/kazakhstan-autonomous-transport-rules.ru.md) | draft | No matching product confirmed |
@@ -55,6 +56,6 @@ A product is listed only when the story names the catalog model or its subject a
 | 2026-12-10 | [Mitsui Fudosan внедрит роботов SQ-2 в охранную систему восьми объектов](../../articles/iris-ohyama-sq2-security-deployment-mitsui-fudosan.ru.md) | draft | No matching product confirmed |
 | 2026-12-10 | [Клиника Mitra Keluarga Surabaya сообщила о более чем 50 операциях с системой ROSA](../../articles/mitra-keluarga-rosa-50-knee-operations.ru.md) | draft | No matching product confirmed |
 
-Only `horizon-holomotion-2-unitree-g1-tests` maps to the catalog Unitree G1: that article reports tests on the named model. The seven Dec 12 drafts add no exact match.
+Only `horizon-holomotion-2-unitree-g1-tests` maps to the catalog Unitree G1: that article reports tests on the named model. The eight Dec 12 drafts add no exact match.
 
 Source: local article frontmatter and current Store API snapshot `src/shared/data/products.snapshot.json`. Product availability can change; confirm it again before publication.
