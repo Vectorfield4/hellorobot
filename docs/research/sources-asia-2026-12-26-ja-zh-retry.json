@@ -1,0 +1,20 @@
+[
+  {
+    "name": "中国机器人网",
+    "url": "https://www.robot-china.com/news/",
+    "type": "html-list",
+    "selector": "a[href$=\".html\"]",
+    "baseUrl": "https://www.robot-china.com/news",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.2
+  },
+  {
+    "name": "雷锋网 Leiphone",
+    "url": "https://www.leiphone.com/feed",
+    "type": "rss",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1
+  }
+]
