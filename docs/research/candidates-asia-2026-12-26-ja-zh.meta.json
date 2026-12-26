@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-26",
+  "runId": "asia-2026-12-26-ja-zh",
+  "cap": 60,
+  "lane": [
+    "Google News (ja)",
+    "Google News (zh)",
+    "MONOist ロボット",
+    "ロボスタ",
+    "デンソーウェーブ 産業用ロボット",
+    "中国机器人网",
+    "智东西 Zhidx",
+    "雷锋网 Leiphone",
+    "量子位 Qbitai",
+    "中国AGV网"
+  ],
+  "countries": [
+    "CN",
+    "JP"
+  ],
+  "fetched": 395,
+  "kept": 60,
+  "dropped": 335,
+  "retried": [
+    "中国机器人网",
+    "雷锋网 Leiphone"
+  ],
+  "recovered": [],
+  "stillEmpty": [
+    "中国机器人网",
+    "雷锋网 Leiphone"
+  ]
+}

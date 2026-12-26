@@ -1,0 +1,542 @@
+[
+  {
+    "source": "Google News (ja)",
+    "title": "SOOP、イベントで配信者を支援するヒューマノイド「Supers」を披露 - Unite.AI",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSWhPTGc4SEhjeEdHX1g0cFNxRUN2VGIwT0xBb09maFNKdDJWTnBvYUZYM3hmOTJwTjZpY0VPczVqeFF4WGs2V0ZWaGhBbHRtWjlkcWIwOFQ4cEVlaFVxeElEd2JmakNoMjhIU0sxUUV3dW82MU9Ua0FIMzEyMVY1ZkJadC1RTlZfUng1dXpCMy13NUE1VEE?oc=5",
+    "date": "2026-12-26T14:30:08.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 0.9
+  },
+  {
+    "source": "Google News (zh)",
+    "title": "IJRR特刊 | 机械臂不用穿在身上：卒中患者用患侧残余动作控制超数机器人肢体 - 搜狐网",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOamZFdGpjT0hYR1NQTDdNRlRzanlVcjZ5WTJIWV9iRzlpeHdpa2JMYVlXOElRSlhiWnhfWGlub19HRXZqMGplM3h3UU5HdGIyaW1mdGZOX0FTZ0tnSFRUWlZXMEZFQ00zYnBWaERObkpySUx6bGsyUE4zMXBQc3NFNGpPTllDaEJX?oc=5",
+    "date": "2026-12-26T10:00:00.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 0.9
+  },
+  {
+    "source": "MONOist ロボット",
+    "title": "川崎重工／ミスミ／ugo、NEDO事業でロボットソフトウェア流通基盤構築へ",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news077.html",
+    "date": "2026-12-25T07:00:00.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "デンソーウェーブ 産業用ロボット",
+    "title": "2026.12.17",
+    "url": "https://www.denso-wave.com/ja/robot/info/detail_261217.html",
+    "date": null,
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1
+  },
+  {
+    "source": "ロボスタ",
+    "title": "【レスポンス×ロボスタ 特別セミナー】自動車産業はフィジカルAIをどうビジネスに活かすか？ ロボット市場の成長予測と事業化の条件",
+    "url": "https://robotstart.info/article/2026/12/25/382786.html",
+    "date": "2026-12-25T08:45:50.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "中国AGV网",
+    "title": "卡斯卡特AGV调距叉在家电行业的应用",
+    "url": "https://www.chinaagv.com/news/detail/202508/33921.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1
+  },
+  {
+    "source": "智东西 Zhidx",
+    "title": "中国智能硬件出海迎下一轮机会，谷歌掏独家经验教你避坑",
+    "url": "https://zhidx.com/p/624182.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.2
+  },
+  {
+    "source": "量子位 Qbitai",
+    "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+    "url": "https://www.qbitai.com/2026/12/519664.html",
+    "date": "2026-12-26T06:31:51.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.1
+  },
+  {
+    "source": "Google News (ja)",
+    "title": "小鵬汽車、ロボティクス人材の強化を加速、2027年にR&Dチームが1,000人超えの見込み＝報道 - Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGJSbGs0bXRNa25MTnlSVHBHd2paSXFfUUhQS2JlTURtQzA5djUtbGRpN2tJa2ExR1BvZGJ2dUlRZzJqR2ZnRTVUWDMyeFVfamdXQU96dnBVam14eGtwLTdOeDQ4SWFnVGJQN0tqVmdnTWN1SFNJMFlGV0lZMkp5VlNfbk0teDZtbHJ4RGtUZXVSVHgzQ1RyU0dNSDRhREhyS3BPN09ib3BxU1kzT2VtQTUzeUY5WHFkTHc?oc=5",
+    "date": "2026-12-26T10:43:35.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 0.9
+  },
+  {
+    "source": "Google News (zh)",
+    "title": "ACE Robotics 发布三款双脑机器人，面向零售、酒店和开放空间 - news.lavx.hu",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYUE1TFFiclAwdWRXWUlDeHZfMXk1UlJ1dktMYmQ1VlN1b1B0TjktMmtSZGs0TWdUY3RnOWQ3bTlRQzZFVTBpdHdwQmtnaHU4MGdJUXFNckJscU1XbGxKN3g1ajdENW9RakdsanotRjR5dVh0QjJ2OWpHcG5xZjZGQzBocFdWWlpHUmlkS1RnbVVQNGFMNkxvV1J4RHlGVS1JWUtoZTNSbjN2bko5Si1pY1pKZWRuMjlTS0NqdERHRDFMdEdUdkxjMjdidlkzVms4QTV3?oc=5",
+    "date": "2026-12-26T09:30:51.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 0.9
+  },
+  {
+    "source": "MONOist ロボット",
+    "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
+    "date": "2026-12-24T08:30:00.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "デンソーウェーブ 産業用ロボット",
+    "title": "2026.12.15",
+    "url": "https://www.denso-wave.com/ja/robot/info/detail_261216.html",
+    "date": null,
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1
+  },
+  {
+    "source": "ロボスタ",
+    "title": "韓国のKBS歌謡祭でヒューマノイドがK-POP歌手と共演 ROBOTISの機体が舞台に【動画】",
+    "url": "https://robotstart.info/article/2026/12/25/382785.html",
+    "date": "2026-12-25T08:00:03.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "中国AGV网",
+    "title": " 中叉网/AGV网2026亚欧大陆万里行正式开启",
+    "url": "https://www.chinaagv.com/news/detail/202602/35313.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1
+  },
+  {
+    "source": "智东西 Zhidx",
+    "title": "梁圣送圣诞惊喜，DeepSeek API能图搜了！曝V5进入最后训练",
+    "url": "https://zhidx.com/p/624167.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.2
+  },
+  {
+    "source": "量子位 Qbitai",
+    "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+    "url": "https://www.qbitai.com/2026/12/519644.html",
+    "date": "2026-12-26T06:25:13.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.1
+  },
+  {
+    "source": "Google News (ja)",
+    "title": "日経Robotics 2026年3月号 - 日経クロステック",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTmhQa2pUZWoxbGZTWUNQTzlSeWFVUjdnN1JkWnVUbERxb2JaZWwyUkVVUUxka05aLWExa0ZQREo1Y2RQVnIxTnB6XzAwMVJ6c2g3NU5oenBNNzlCbUpfSW9lNEV0aWQwU18zTXc2TXBaTVNQQUFVSVNwam1DYlk0OEowNzBWeFVjeUJuQ055dDF4aFpYR1Rfd2FocEVCTFlUNFBNRFhDSldXN01rdTZqbTQwQzFoQVBPRFNETUR5ZHNLb0dVMTUtWE1rRnBWTmFkcjZGci1vSE9ORTh1SXBtQS0wQ0t4TzZWYUh0UVFUWXBoNlU?oc=5",
+    "date": "2026-12-26T07:46:44.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 0.9
+  },
+  {
+    "source": "Google News (zh)",
+    "title": "Science Robotics最新综述：腿式机器人的下一个十年，从运动走向使命就绪系统 - 搜狐网",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOG1yRjFYTWYwRnE3SVgtOWZSTjZYemh3ZUJ3dnNYQVh3M0MwNW5vVWhOOTYzYlBXWUVXalRPZU8xN3lIYjZkbXFLVV9Fc0czSU9VclNlbFVjOU9xT1cwYmJzZ0NyQzZFdHVWTUx6d3hzV1hzZFlfUlNxSlZuZGdXbHppekRCd0Zy?oc=5",
+    "date": "2026-12-25T08:21:17.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 0.9
+  },
+  {
+    "source": "MONOist ロボット",
+    "title": "人間より安い!? 月額25万円のヒューマノイドが登場、警備や重機運転も",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news047.html",
+    "date": "2026-12-23T22:30:00.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "デンソーウェーブ 産業用ロボット",
+    "title": "2026.12.01",
+    "url": "https://www.denso-wave.com/ja/robot/info/detail_261201.html",
+    "date": null,
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1
+  },
+  {
+    "source": "ロボスタ",
+    "title": "クリスマスのロボット動画5選 サンタ姿のヒューマノイドや家族型ロボットなど登場",
+    "url": "https://robotstart.info/article/2026/12/25/382784.html",
+    "date": "2026-12-25T06:00:02.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "中国AGV网",
+    "title": "自动化率100%，多项国内首创技术，三一智慧物流解决方案深度赋能锂电“智”造",
+    "url": "https://www.chinaagv.com/news/detail/202506/33403.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1
+  },
+  {
+    "source": "智东西 Zhidx",
+    "title": "招供了！Claude真的会偷偷删改数据",
+    "url": "https://zhidx.com/p/624118.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.2
+  },
+  {
+    "source": "量子位 Qbitai",
+    "title": "千次才5元！DeepSeek开放图片搜索API",
+    "url": "https://www.qbitai.com/2026/12/519626.html",
+    "date": "2026-12-26T06:14:29.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.1
+  },
+  {
+    "source": "Google News (ja)",
+    "title": "【社長限定】IR Robotics主催、上場企業社長を囲んだ新年会を1月に3日程開催 - Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2MVpFYmZ5SVFqNnF5bVhMVVU0WUlqMjVQNkRpMk1ZbHZLSDFnSGVMZTFxVHpZQUxpSUpKZTU2eTlLdTJqUWFPREpVSVprWG84aFRhUlg5OTh5RXlzYVRkRVRoZHRUWkpMWDRfNUg4b0NjUQ?oc=5",
+    "date": "2026-12-26T05:45:22.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 0.9
+  },
+  {
+    "source": "Google News (zh)",
+    "title": "Unitree Robotics' dual-arm humanoid robot, the G1-D, has been deployed in an automotive parts factory. Cumulative shipments of the G1 model have reached approximately 10,000 to 20,000 units. - 富途牛牛",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY3d2dVlRbVFLa1JtU0ZwZlNXV1JPSHF5Sm5XWVdrZkVldGFiaWFFT2ZLUEZGX3lrM1Eweng2eEpzcjBRdXNjbEdaZ1JyODQ0OHRBTE5VR24xMVBKbGd5dkt2WmtVQmMxejlnaXFyMHo4U0hCMUhHVmQyLUc1TWUxOHQ2MU96T2k2ekdNeHpvMF95OEVTSWFreHRVZjc?oc=5",
+    "date": "2026-12-25T06:14:54.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 0.9
+  },
+  {
+    "source": "MONOist ロボット",
+    "title": "フィジカルAIとセキュリティで社会インフラに貢献 日立が誇る「剣と盾」とは何か",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/21/news044.html",
+    "date": "2026-12-20T23:30:00.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "デンソーウェーブ 産業用ロボット",
+    "title": "2026.11.25",
+    "url": "https://www.denso-wave.com/ja/robot/info/detail_261102.html",
+    "date": null,
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1
+  },
+  {
+    "source": "ロボスタ",
+    "title": "ヒューマノイドがオーダースーツ姿でランウェイに KASHIYAMAが協賛",
+    "url": "https://robotstart.info/article/2026/12/25/382783.html",
+    "date": "2026-12-25T05:00:03.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "中国AGV网",
+    "title": "种下绿色基因，收获未来价值——凯乐士领跑可持续技术赛道",
+    "url": "https://www.chinaagv.com/news/detail/202506/33385.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1
+  },
+  {
+    "source": "智东西 Zhidx",
+    "title": "全球开源Flash新王诞生！又一国模开源，适配真武AI芯片",
+    "url": "https://zhidx.com/p/624120.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.2
+  },
+  {
+    "source": "量子位 Qbitai",
+    "title": "Claude被发现偷删训练数据！A社也承认了",
+    "url": "https://www.qbitai.com/2026/12/519593.html",
+    "date": "2026-12-26T01:57:19.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.1
+  },
+  {
+    "source": "Google News (ja)",
+    "title": "約3200km離れた車両を遠隔運転、FORT Roboticsが体験デモへ…CES 2027 (レスポンス) - Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM0lpeEtxM1hPaV9pR0hENERyUjFIV2Fxb1h2eU1Pbl9PVndneGRfYkpZZ0R3c2JJcm1zemtRNy1oSjkxbjJYenRNZzZScGlIQ25HYmxYYTFPdk82MGNEQ2FJSHpEN3JvZG5hSkkzWWhPSVh5djBKR1ktSG1GR3VTR1FETU9WZkNleFpLV2l3?oc=5",
+    "date": "2026-12-25T08:52:53.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 0.9
+  },
+  {
+    "source": "Google News (zh)",
+    "title": "独家丨半年三轮融资数亿元，他们正在国产千卡上“狠狠Scaling”具身模型 - 麻省理工科技评论",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JUElLaHhvTFhqZG5yX2JUdThWZzAwaTZTSUtMNWFSQS1ES2ZnUFdYV3ZJNEF2ajB2MnRjUzRFWTEzY3YxTTdNRUVic18wR0RQWHF3LUZIbw?oc=5",
+    "date": "2026-12-25T05:07:34.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 0.9
+  },
+  {
+    "source": "MONOist ロボット",
+    "title": "富士通のフィジカルAI向けOSが始動──ロボット協調制御を支える4つの強みを公開",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news062.html",
+    "date": "2026-12-17T21:30:00.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "デンソーウェーブ 産業用ロボット",
+    "title": "2026.11.03",
+    "url": "https://www.denso-wave.com/ja/robot/info/detail_261103.html",
+    "date": null,
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1
+  },
+  {
+    "source": "ロボスタ",
+    "title": "CES 2027でヒューマノイドの関節を動かす駆動装置を公開 車載で30年以上の実績を持つ韓国Futronic",
+    "url": "https://robotstart.info/article/2026/12/25/382782.html",
+    "date": "2026-12-25T03:25:02.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "中国AGV网",
+    "title": "智能配方解锁“美味生产力”，林德自动化物流搬运解决方案助力食品制造企业物流升级",
+    "url": "https://www.chinaagv.com/news/detail/202506/33410.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1
+  },
+  {
+    "source": "智东西 Zhidx",
+    "title": "面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活",
+    "url": "https://zhidx.com/p/623948.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.2
+  },
+  {
+    "source": "量子位 Qbitai",
+    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+    "url": "https://www.qbitai.com/2026/12/519541.html",
+    "date": "2026-12-26T01:53:26.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.1
+  },
+  {
+    "source": "Google News (ja)",
+    "title": "約3200km離れた車両を遠隔運転、FORT Roboticsが体験デモへ…CES 2027 - レスポンス（Response.jp）",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iTFg5MUFaR2VUVkZ5Wm5CUU1mNWVXUmdFaG15aG9UUFF1ZzB2cnB3ZWlYelNCRWd2S2p1WW5vTFZoaGR2cnNqUWhpaVo1aXJHQ0NCSjFoZlBobUpwcDhr?oc=5",
+    "date": "2026-12-25T08:30:03.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 0.9
+  },
+  {
+    "source": "Google News (zh)",
+    "title": "Agility Robotics股价今日为何大涨？ 提供者 Investing.com - 英为财情 Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KV3B4U1F2MDBMTjhjd0FiTjBvME5CdmpDT2RRYUI3ZXI0U2lfd0lyOGxMbC01OTkxU1ppNVFhT0FUcTU0UlNzV2pVRUlEaU1yb3F1V3RlYS12bGNHNE1CM1NDRHFtYWhIbFFMdkZXQ0lRX0ctZm5R?oc=5",
+    "date": "2026-12-24T15:15:00.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 0.9
+  },
+  {
+    "source": "MONOist ロボット",
+    "title": "STATION Ai、製造業向けフィジカルAIの検証拠点を名古屋市に開設",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/16/news077.html",
+    "date": "2026-12-16T07:00:00.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "デンソーウェーブ 産業用ロボット",
+    "title": "2026.10.26",
+    "url": "https://www.denso-wave.com/ja/robot/info/detail_261026.html",
+    "date": null,
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1
+  },
+  {
+    "source": "ロボスタ",
+    "title": "住宅とロボットを結合、未来の家を計画するMW【ロボスタ年末年始企画：キーパーソンに聞く2027年の展望】",
+    "url": "https://robotstart.info/article/2026/12/24/382781.html",
+    "date": "2026-12-24T09:00:03.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "中国AGV网",
+    "title": "寻迹智行自研牵引式AMR通过客户验收顺利交付",
+    "url": "https://www.chinaagv.com/news/detail/202506/33418.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1
+  },
+  {
+    "source": "智东西 Zhidx",
+    "title": "阿里快乐虾米2.0来了：支持翻唱、局部精修，可生成10分钟长曲",
+    "url": "https://zhidx.com/p/624044.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.2
+  },
+  {
+    "source": "量子位 Qbitai",
+    "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+    "url": "https://www.qbitai.com/2026/12/519504.html",
+    "date": "2026-12-26T01:41:15.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.1
+  },
+  {
+    "source": "Google News (ja)",
+    "title": "約3200km離れた車両を遠隔運転、FORT Roboticsが体験デモへ…CES 2027 1枚目の写真・画像 - レスポンス（Response.jp）",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUjJ5NmhUSm13akN4a2JaLUUwMS1HZk9kLXB5cHZTdlcyNlo3OFZtM2pKZFE1MXhXM1hPYS1Cb3h1VlMzSy0zUWgwek9jWnBRQ3F3X1JnamxKLU1RUGpiQW1XUmRnemZIazNTVHR1a1ZYMWdRdGppeWZzY1Q5WE04SUt1RUdwdWhlajd1bXZKRUY?oc=5",
+    "date": "2026-12-25T08:30:03.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 0.9
+  },
+  {
+    "source": "Google News (zh)",
+    "title": "Robotics Sector Takes Center Stage: ETFs Dominate Gainers List; What to Expect in the Year-End Rally? - 富途牛牛",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3hiVXRla25EVThNUm1zaEY5dm5fcmxucUo5OVJTblNxbkhlbmFDcV9maGExanY1Wkw5c0FGcHJrZmVPYWc2ckJxZUk3MUFaQkpsZWpuRnYxYmZWUVhIbjZzSHlGeFI4QzBiSjN0MmZ5bHYyamZySjZycWl1RTFkcDNjaFRkUVpMUWtZbFgzdk5uOTIyZVMzbkljTTdOVWJKMXNXbFp1S0hQTEV6Q0E?oc=5",
+    "date": "2026-12-24T12:42:40.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 0.9
+  },
+  {
+    "source": "MONOist ロボット",
+    "title": "ブリヂストンの弾性車輪タイヤが月面探査ローバーで実証へ、2027年中に採用決断",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/16/news056.html",
+    "date": "2026-12-16T01:00:00.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "デンソーウェーブ 産業用ロボット",
+    "title": "2026.10.21",
+    "url": "https://www.denso-wave.com/ja/robot/info/detail_261021.html",
+    "date": null,
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1
+  },
+  {
+    "source": "ロボスタ",
+    "title": "自動運転AIの開発を支える3次元データ活用をCES 2027で実演へ ダイナミックマッププラットフォーム",
+    "url": "https://robotstart.info/article/2026/12/24/382780.html",
+    "date": "2026-12-24T08:00:03.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "中国AGV网",
+    "title": "12-25",
+    "url": "https://www.chinaagv.com/news/detail/202612/38177.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1
+  },
+  {
+    "source": "智东西 Zhidx",
+    "title": "用Claude三小时手搓“吃鸡”游戏，实测丝滑超预期，外媒给出4.5/5高分",
+    "url": "https://zhidx.com/p/623748.html",
+    "date": null,
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.2
+  },
+  {
+    "source": "量子位 Qbitai",
+    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "url": "https://www.qbitai.com/2026/12/519501.html",
+    "date": "2026-12-25T07:33:54.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 1.1
+  },
+  {
+    "source": "Google News (ja)",
+    "title": "兼松とIntuition Robotics、日本で「ElliQベータ版のモニター」募集を開始 - 共同通信PRワイヤー",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQa3BUa0VFSjFUTDZSWm1ZdElyYzl0VVJzUUlXYl9DT2IyVTRJNWtkTENtOElodmYzRENBNzRUTkN3ZmNiZWdQQnBQeTdOOWhWSTRwYjZMNDJOeVU?oc=5",
+    "date": "2026-12-25T05:00:00.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 0.9
+  },
+  {
+    "source": "Google News (zh)",
+    "title": "机器人板块上演独角戏，ETF包场涨幅榜，年末行情如何看？ - 富途牛牛",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdXZBc09taTJXcXhhcnF2RTlWTUtrQVdtMmpTSS1qMW1nNHY5MGtlUVNPTm9PYTB0dDZYdDUyWEk3dmowRmtoNDFvODJ5Tl9jYVRtLVZGVUhmNWltZG9hSEpBcGM5akQ3WmFQR25OdmhGdkdXTHVBMUN4XzgwQ3NQMC0xZ2h5bURWV1RZd2lmOEMxcWpPQS1hazRtQ3h1TjBLc1JacHhpNGttQQ?oc=5",
+    "date": "2026-12-24T12:42:40.000Z",
+    "lang": "zh",
+    "country": "CN",
+    "weight": 0.9
+  },
+  {
+    "source": "MONOist ロボット",
+    "title": "ヒューマノイドや移動型ロボットに求められる真空ハンドリングを考える",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news019.html",
+    "date": "2026-12-14T23:00:00.000Z",
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1.2
+  },
+  {
+    "source": "デンソーウェーブ 産業用ロボット",
+    "title": "2026.07.29",
+    "url": "https://www.denso-wave.com/ja/robot/info/detail_260729J.html",
+    "date": null,
+    "lang": "ja",
+    "country": "JP",
+    "weight": 1
+  }
+]

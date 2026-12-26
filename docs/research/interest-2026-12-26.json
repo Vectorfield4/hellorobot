@@ -1,0 +1,425 @@
+[
+  {
+    "title": "Postdoc in Robotics and Geospatial AI (aerial + ground robots, ROS 2), Saint Louis University, USA",
+    "url": "https://discourse.openrobotics.org/t/postdoc-in-robotics-and-geospatial-ai-aerial-ground-robots-ros-2-saint-louis-university-usa/61435",
+    "source": "ROS Discourse",
+    "flags": [],
+    "factor": 1,
+    "date": "2026-12-24",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Kazakhstan's passenger car imports fall 32.3% in January–October 2026",
+    "url": "https://www.trend.az/casia/kazakhstan/4261588.html",
+    "source": "Trend.az",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-26",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Kyrgyzstan’s trade with Colombia increases 47.5% in nine months",
+    "url": "https://www.trend.az/casia/kyrgyzstan/4261475.html",
+    "source": "Trend.az",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-26",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Для экс-главы «Узбекнефтегаза» и бывшего министра энергетики запрашивают по 15 лет тюрьмы — президент",
+    "url": "https://www.gazeta.uz/ru/2026/12/25/court-uzb",
+    "source": "Gazeta.uz",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-25",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Зарядка до 97% за 10-12 минут даже при -30 °C. BYD открывает 3000-ю станцию Flash Charger на трассах Китая",
+    "url": "https://www.ixbt.com/news/2026/12/26/zariadka-do-97-za-10-12-minut-daze-pri-30-c-byd-otkryvaet-3000-iu-stanciiu-flash-charger-na-trassax-kitaia.html",
+    "source": "iXBT.com",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-26",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "«Звезда смерти» отдыхает: китайцы впервые свели свыше 10 000 лазерных лучей в один согласованный луч",
+    "url": "https://3dnews.ru/1153122/zvezda-smerti-otdihaet-kitaytsi-vpervie-sveli-svishe-10-000-lazernih-luchey-v-odin-soglasovanniy-luch",
+    "source": "3DNews",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-25",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "«Калашников» поставил заказчику проверенные на СВО 6Б45",
+    "url": "https://lenta.ru/news/2026/12/24/kalashnikov-postavil-zakazchiku-proverennye-na-svo-6b45",
+    "source": "Lenta.ru Наука и техника",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-24",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "«Мертвые души». В списке избирателей нашли мужчину, умершего 11 лет назад",
+    "url": "https://24.kg/article/mertvye-dushi-v-spiske-izbiratelej-nashli-muzhchinu-umershego-11-let-nazad",
+    "source": "24.kg",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-26",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "«Обычное 1 января»: праздничный трейлер гротескного хоррора Ill напомнил игрокам о приключениях после новогодней ночи",
+    "url": "https://3dnews.ru/1153109/obichnoe-1-yanvarya-prazdnichniy-treyler-grotesknogo-horrora-ill-napomnil-igrokam-o-priklyucheniyah-posle-novogodney-nochi",
+    "source": "3DNews",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-25",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "«Подойдёт не всем»: Nothing мельком показала бюджетный смартфон Phone (4c)",
+    "url": "https://3dnews.ru/1153117/podoydyot-ne-vsem-nothing-melkom-pokazala-byudgetniy-smartfon-phone-4c",
+    "source": "3DNews",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-25",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "«Это рождественское чудо»: новый амбициозный мод добавил в Dark Souls 3 поддержку трассировки пути",
+    "url": "https://3dnews.ru/1153124/eto-rogdestvenskoe-chudo-noviy-ambitsiozniy-mod-dobavil-v-dark-souls-3-poddergku-trassirovki-puti",
+    "source": "3DNews",
+    "flags": [
+      "no-robot"
+    ],
+    "factor": 0.7,
+    "date": "2026-12-25",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "ai-path: Open-source (MIT) first-principles robotics & autonomy curriculum (Math/Lie Groups, Modern C++, 3D Vision, SLAM, Control & UAVs)",
+    "url": "https://discourse.openrobotics.org/t/ai-path-open-source-mit-first-principles-robotics-autonomy-curriculum-math-lie-groups-modern-c-3d-vision-slam-control-uavs/61358",
+    "source": "ROS Discourse",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-22",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "gaitOS: a ROS 2 framework for legged robots (Go2, R1, NAO) with MuJoCo, Gazebo, vendor interface emulation and learned policies",
+    "url": "https://discourse.openrobotics.org/t/gaitos-a-ros-2-framework-for-legged-robots-go2-r1-nao-with-mujoco-gazebo-vendor-interface-emulation-and-learned-policies/61303",
+    "source": "ROS Discourse",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-21",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Palladyne AI’s SwarmOS Sets Record as 300 Drones Autonomously Collaborate to Find and Track Moving Targets",
+    "url": "https://www.palladyneai.com/press-releases/palladyne-ais-swarmos-sets-record-as-300-drones-autonomously-collaborate-to-find-and-track-moving-targets",
+    "source": "Palladyne AI",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-11-30",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Six-wheel rover with a robotic arm in ROS 2 Jazzy + Gazebo Harmonic",
+    "url": "https://discourse.openrobotics.org/t/six-wheel-rover-with-a-robotic-arm-in-ros-2-jazzy-gazebo-harmonic/61326",
+    "source": "ROS Discourse",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-21",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Tactile Sensors in Robotics: 4 Types Compared | Robotiq",
+    "url": "https://blog.robotiq.com/tactile-sensors-in-robotics",
+    "source": "Robotiq",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-21",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "This Week at Open Robotics Headquarters (2026-12-22)",
+    "url": "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-12-22/61370",
+    "source": "ROS Discourse",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-23",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Venturefizz Episode 456: Tom Ryden – Executive Director, MassRobotics",
+    "url": "https://www.massrobotics.org/venturefizz-episode-456-tom-ryden-executive-director-massrobotics",
+    "source": "MassRobotics",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-14",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "What’s New in Model C2 Software 3.4: Routes, Zones, and One-Step Robot Rollout",
+    "url": "https://www.quasi.ai/model-c2-software-3-4",
+    "source": "Quasi Robotics",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-02",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Дрон с револьверной системой и БОЗ-25 применили в Константиновке",
+    "url": "https://lenta.ru/news/2026/12/21/dron-s-revolvernoy-sistemoy-i-boz-25-primenili-v-konstantinovke",
+    "source": "Lenta.ru Наука и техника",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-21",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Необычную деталь Су-57 связали с дронами",
+    "url": "https://lenta.ru/news/2026/12/23/neobychnuyu-detal-su-57-svyazali-s-dronami",
+    "source": "Lenta.ru Наука и техника",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-23",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Российские дроны «ПВХ» доставили 500 килограммов груза за неделю",
+    "url": "https://lenta.ru/news/2026/12/22/rossiyskie-drony-pvh-dostavili-500-kilogrammov-gruza-za-nedelyu",
+    "source": "Lenta.ru Наука и техника",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-22",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Российский Ка-52 собьет дроны ВСУ четырьмя способами",
+    "url": "https://lenta.ru/news/2026/12/22/rossiyskiy-ka-52-sobiet-drony-vsu-chetyrmya-sposobami",
+    "source": "Lenta.ru Наука и техника",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-22",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "三菱電機が世界最速“奪還”、パズルキューブを0.081秒で解くロボット開発",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news065.html",
+    "source": "MONOist ロボット",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-01",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "日本精工、ヒューマノイド向け薄肉深溝玉軸受「67シリーズ」追加 省電力化に貢献",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news052.html",
+    "source": "MONOist ロボット",
+    "flags": [
+      "stale"
+    ],
+    "factor": 0.4,
+    "date": "2026-12-01",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "ABB invests $200 million in European production to support data centers and industrial electrification",
+    "url": "https://www.abb.com/global/en/news/141169/abb-invests-200-million-in-european-production-to-support-data-centers-and-industrial-electrification",
+    "source": "ABB (press releases)",
+    "flags": [
+      "no-robot",
+      "stale"
+    ],
+    "factor": 0.28,
+    "date": "2026-12-15",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Курс доллара в Узбекистане на 23 декабря упал до 12 058 сумов",
+    "url": "https://uz.kursiv.media/2026-12-22/kurs-dollara-na-23-dekabrya",
+    "source": "Kursiv Media Узбекистан",
+    "flags": [
+      "no-robot",
+      "stale"
+    ],
+    "factor": 0.28,
+    "date": "2026-12-22",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "Продажи Astro Bot превысили 4,9 миллиона копий",
+    "url": "https://lenta.ru/news/2026/12/23/astro-bot",
+    "source": "Lenta.ru Наука и техника",
+    "flags": [
+      "no-robot",
+      "stale"
+    ],
+    "factor": 0.28,
+    "date": "2026-12-23",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "«Никогда не любил кодить, но уже работаю инженером»: 17-летний школьник рассказал, как вошёл в сферу благодаря ИИ",
+    "url": "https://devby.io/news/17-letnii-shkolnik-rasskazal-kak-voshyol-v-sferu-blagodarya-ii",
+    "source": "Dev.by",
+    "flags": [
+      "no-robot",
+      "stale"
+    ],
+    "factor": 0.28,
+    "date": "2026-12-23",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  },
+  {
+    "title": "WiBotic Launches Ruggedized OC-1000-WP Onboard Charger at Humanoid Conference, Bringing 1kWWireless Charging to Harsh Environments",
+    "url": "https://www.massrobotics.org/wibotic-launches-ruggedized-oc-1000-wp-onboard-charger-at-humanoid-conference-bringing-1kwwireless-charging-to-harsh-environments",
+    "source": "MassRobotics",
+    "flags": [
+      "exec-appointment",
+      "stale"
+    ],
+    "factor": 0.2,
+    "date": "2026-12-08",
+    "dateSource": "feed",
+    "composite": null,
+    "confidence": null,
+    "route": "deterministic"
+  }
+]
